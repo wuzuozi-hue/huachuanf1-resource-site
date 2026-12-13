@@ -1,0 +1,1634 @@
+{
+  "batchId": "2026-10-23-driver-biographies",
+  "verifiedAt": "2026-10-23",
+  "sources": [
+    {
+      "id": "drv23-leclerc-f1",
+      "title": "Charles Leclerc — Biography",
+      "url": "https://www.formula1.com/en/drivers/charles-leclerc",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "locator": "Biography；仅采用2018—2022经历，动态统计不纳入本批",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文"
+    },
+    {
+      "id": "drv23-leclerc-personal",
+      "title": "Charles, the man — Private life",
+      "url": "https://charlesleclerc.com/en/the-man/",
+      "publisher": "Charles Leclerc 官方网站",
+      "accessed": "2026-10-23",
+      "locator": "Private life / The important people",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文"
+    },
+    {
+      "id": "drv23-sainz-mclaren",
+      "title": "Carlos Sainz — McLaren Heritage",
+      "url": "https://www.mclaren.com/racing/heritage/formula-1/drivers/carlos-sainz/",
+      "publisher": "McLaren Racing",
+      "accessed": "2026-10-23",
+      "locator": "早年经历及McLaren Career Span 2019—2020",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文"
+    },
+    {
+      "id": "drv23-sainz-williams",
+      "title": "Carlos Sainz — Biography",
+      "url": "https://www.williamsf1.com/drivers/72afd868-6db3-4d4d-927d-aace6e2a33ee/carlos-sainz",
+      "publisher": "Williams Racing",
+      "accessed": "2026-10-23",
+      "locator": "Biography；2019、2022、2023、2024里程碑",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文"
+    },
+    {
+      "id": "drv23-russell-mercedes",
+      "title": "George Russell — George's Milestones",
+      "url": "https://www.mercedesamgf1.com/drivers/driver/george-russell",
+      "publisher": "Mercedes-AMG PETRONAS F1 Team",
+      "accessed": "2026-10-23",
+      "locator": "George's Milestones：1998、2006、2017、2018、2019、2020、2022",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文"
+    },
+    {
+      "id": "drv23-piastri-origin",
+      "title": "Behind the visor of Oscar Piastri",
+      "url": "https://www.mclaren.com/racing/formula-1/2023/behind-the-visor-of-oscar-piastri/",
+      "publisher": "McLaren Racing",
+      "accessed": "2026-10-23",
+      "publishedAt": "2023-09-20",
+      "locator": "开篇遥控车及父亲、祖辈背景；青年赛事连续夺冠",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文"
+    },
+    {
+      "id": "drv23-piastri-career",
+      "title": "Oscar Piastri — Driver profile and achievements",
+      "url": "https://www.mclaren.com/racing/team/oscar-piastri/",
+      "publisher": "McLaren Racing",
+      "accessed": "2026-10-23",
+      "locator": "Milestones so far：2019—2024；动态胜场总数不纳入",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文"
+    },
+    {
+      "id": "drv23-piastri-crb",
+      "title": "Decision of the Contract Recognition Board 02/09/2022",
+      "url": "https://www.fia.com/news/decision-contract-recognition-board-02092022",
+      "publisher": "FIA",
+      "accessed": "2026-10-23",
+      "publishedAt": "2022-09-02",
+      "locator": "Tribunal unanimous decision；合同签署日2022-07-04，适用赛季2023及2024",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文"
+    },
+    {
+      "id": "drv23-perez-f1",
+      "title": "Sergio Perez — Biography",
+      "url": "https://www.formula1.com/en/drivers/sergio-perez",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "locator": "Biography；Sakhir 2020及2021转队背景，动态积分不纳入",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文"
+    },
+    {
+      "id": "drv23-perez-rookie",
+      "title": "Watch Sergio Perez's journey from young hotshot to Grand Prix winner in Rise of the Rookie",
+      "url": "https://www.formula1.com/en/latest/article/watch-sergio-perezs-journey-from-young-hotshot-to-grand-prix-winner-in-rise.3V0XjoqJqHowccJ2euGlNK.3V0XjoqJqHowccJ2euGlNK",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "publishedAt": "2021-04-22",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文"
+    },
+    {
+      "id": "drv23-perez-family",
+      "title": "Exclusive Sergio Perez Q&A: Marina Bay causing Force India headaches",
+      "url": "https://www.formula1.com/en/latest/article/sergio-perez-q-a-marina-bay-causing-force-india-headaches.41X3Bwofszj1JRCoXOLSbg.41X3Bwofszj1JRCoXOLSbg",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "publishedAt": "2015-09-19",
+      "locator": "关于哥哥Antonio参加NASCAR的提问与Perez本人回答",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文"
+    },
+    {
+      "id": "drv23-bottas-origin",
+      "title": "Punk rock and pizzas — Getting to know the real Valtteri Bottas",
+      "url": "https://www.formula1.com/en/latest/article/punk-rock-and-pizzas-getting-to-know-the-real-valtteri-bottas.46gSAuC9ASQrZ2rIuL1hmZ",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "publishedAt": "2020-09-27",
+      "locator": "Where were you born / Non-racing heroes / Most treasured possession",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文"
+    },
+    {
+      "id": "drv23-bottas-career",
+      "title": "Bottas to re-join Mercedes as reserve driver in 2025",
+      "url": "https://www.formula1.com/en/latest/article/breaking-ottas-to-re-join-mercedes-as-reserve-driver-in-2025.1HbXTzZnMaPYgmCjNCT4Hk",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "publishedAt": "2024-12-19",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文"
+    },
+    {
+      "id": "drv23-ricciardo-mclaren",
+      "title": "Daniel Ricciardo — McLaren Heritage",
+      "url": "https://www.mclaren.com/racing/heritage/formula-1/drivers/daniel-ricciardo/",
+      "publisher": "McLaren Racing",
+      "accessed": "2026-10-23",
+      "locator": "2011首秀、2014首胜、2018摩纳哥及2021蒙扎；不采用页面中明显异常的116th/102nd职业发车数字",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文"
+    },
+    {
+      "id": "drv23-ricciardo-family",
+      "title": "Daniel Ricciardo: The Honey Badger's confidence trick",
+      "url": "https://www.formula1.com/en/latest/article/daniel-ricciardo-the-honey-badgers-confidence-trick.3pi0CtajalimyBKeALdza4",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "locator": "父亲参加Perth当地房车赛、家庭土方业务与本人17岁迁往欧洲的直接采访",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文"
+    },
+    {
+      "id": "drv23-ricciardo-exit",
+      "title": "Ricciardo to leave RB with immediate effect as team get set for mid-season driver change",
+      "url": "https://www.formula1.com/en/latest/article/breaking-ricciardo-to-leave-rb-with-immediate-effect-as-team-get-set-for-mid.1O8CDJ6kYB9VsxpPrbqxX0",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "publishedAt": "2024-09-26",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文"
+    },
+    {
+      "id": "drv23-hulkenberg-career",
+      "title": "Nico Hulkenberg — Biography",
+      "url": "https://www.formula1.com/en/drivers/nico-hulkenberg",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "locator": "Biography：2010巴西杆位、2015勒芒、2023全职回归",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文"
+    },
+    {
+      "id": "drv23-hulkenberg-family",
+      "title": "BEYOND THE GRID: Nico Hulkenberg on his Formula 1 return with Haas, his family life, and much more",
+      "url": "https://www.formula1.com/en/latest/article/beyond-the-grid-nico-hulkenberg-on-his-formula-1-return-with-haas-his-family.1PfaBY6Qt0iFOCGnj49JWK.1PfaBY6Qt0iFOCGnj49JWK",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "publishedAt": "2023-09-06",
+      "locator": "2021成为父亲、妻女影响及三年后全职回归",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文"
+    },
+    {
+      "id": "drv23-hulkenberg-podium",
+      "title": "It's been a long time coming — Hulkenberg revels in incredible maiden F1 podium finish",
+      "url": "https://www.formula1.com/en/latest/article/its-been-a-long-time-coming-hulkenberg-revels-in-incredible-maiden-f1-podium.1Ar63yNajRYh0ssLin7sgA.1Ar63yNajRYh0ssLin7sgA",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "publishedAt": "2025-07-06",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文"
+    },
+    {
+      "id": "drv23-magnussen-family",
+      "title": "The First Time — with McLaren's Kevin Magnussen",
+      "url": "https://www.formula1.com/en/latest/article/the-first-time-with-mclarens-kevin-magnussen.1SyQtGXdVjh20dBsME3dii",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "locator": "Who was your first hero / first Grand Prix；Jan Magnussen与1997 Spa",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文"
+    },
+    {
+      "id": "drv23-magnussen-return",
+      "title": "From surprise substitutes to title-winning comebacks — F1 drivers who bounced back after dropping off the grid",
+      "url": "https://www.formula1.com/en/latest/article/from-surprise-substitutes-to-title-winning-comebacks-f1-drivers-who-bounced.2Nc0IAs8Ky5tenneDEbdkA",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "locator": "Kevin Magnussen 小节",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文"
+    },
+    {
+      "id": "drv23-magnussen-pole",
+      "title": "Magnussen vows maximum attack after clinching pole and securing P1 for Sao Paulo Sprint",
+      "url": "https://www.formula1.com/en/latest/article/magnussen-vows-maximum-attack-after-clinching-pole-and-securing-p1-for-sao.2rw6v4gnNxjH4PDYdjjq0N",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "publishedAt": "2022-11-11",
+      "locator": "当年周五排位决定冲刺发车顺序，杆位官方记入Magnussen",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文"
+    },
+    {
+      "id": "drv23-gasly-family",
+      "title": "The Making of Red Bull's Pierre Gasly",
+      "url": "https://www.formula1.com/en/latest/article/the-making-of-red-bulls-pierre-gasly.3O6poyKg3ZPUPRcnv5Tkvd.3O6poyKg3ZPUPRcnv5Tkvd",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "publishedAt": "2019-06-19",
+      "locator": "父母寻找赞助、四位哥哥、Sodi及FFSA支持",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文"
+    },
+    {
+      "id": "drv23-gasly-alpine",
+      "title": "EXCLUSIVE: Gasly on joining Alpine, leaving Red Bull family and his relationship with Ocon",
+      "url": "https://www.formula1.com/en/latest/article/exclusive-gasly-on-joining-alpine-leaving-the-red-bull-family-and-his.24Z5v9Ie3blM7TCferaea3.24Z5v9Ie3blM7TCferaea3",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "publishedAt": "2022-10-08",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文"
+    },
+    {
+      "id": "drv23-ocon-f1",
+      "title": "Esteban Ocon — Biography",
+      "url": "https://www.formula1.com/en/drivers/esteban-ocon",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "locator": "Biography：家庭牺牲、2014/2015青年冠军、2016起F1经历",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文"
+    },
+    {
+      "id": "drv23-ocon-column",
+      "title": "The Esteban Ocon Column: Journey to F1 and childhood karting battles",
+      "url": "https://www.formula1.com/en/latest/article/esteban-ocon-on-his-journey-to-f1-and-childhood-karting-battles-with.4RoyGIQzsgdkjuP3vwPxXd",
+      "publisher": "Formula 1；作者Esteban Ocon",
+      "accessed": "2026-10-23",
+      "publishedAt": "2020-05-22",
+      "locator": "You always remember your first time",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文"
+    },
+    {
+      "id": "drv23-albon-family",
+      "title": "Alexander Albon: All you need to know about Toro Rosso's F1 debutant",
+      "url": "https://www.formula1.com/en/latest/article/alexander-albon-all-you-need-to-know-about-toro-rosso's-f1-debutant.O5smEXros0CEYgGEW2KUQ",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "publishedAt": "2018-11-29",
+      "locator": "Flying the flag for Thailand；不采用原文把相隔64年说成seven decades的错误",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文"
+    },
+    {
+      "id": "drv23-albon-f1",
+      "title": "Alexander Albon — Biography",
+      "url": "https://www.formula1.com/en/drivers/alexander-albon",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "locator": "Biography；2019晋升、2021后备、2022 Williams回归",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文"
+    },
+    {
+      "id": "drv23-stroll-f1",
+      "title": "Lance Stroll — Biography",
+      "url": "https://www.formula1.com/en/drivers/lance-stroll",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "locator": "Biography：2017、2020、父亲2018财团收购",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文"
+    },
+    {
+      "id": "drv23-stroll-family",
+      "title": "NFL, motorbikes and Schumacher fandom — Getting to know the real Lance Stroll",
+      "url": "https://www.formula1.com/en/latest/article/undefined.9YmASRpfDNgw6fzV5XxnS",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "publishedAt": "2019-06-03",
+      "locator": "Lawrence时尚业背景、六岁卡丁车、在家教育",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文"
+    },
+    {
+      "id": "drv23-tsunoda-honda",
+      "title": "Yuki Tsunoda — Honda Racing profile",
+      "url": "https://honda.racing/f1/profiles/26",
+      "publisher": "Honda Racing",
+      "accessed": "2026-10-23",
+      "locator": "传记中父亲Nobuaki引导、2018 F4、2020 F2、2021首秀；页面新旧车队标题不一致，未采用其当前席位及动态统计",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文"
+    },
+    {
+      "id": "drv23-zhou-debut",
+      "title": "Zhou says scoring point on debut is something I would only have dreamed of",
+      "url": "https://www.formula1.com/en/latest/article/zhou-says-scoring-point-on-debut-is-something-i-would-only-have-dreamed-of.3vGyl6Geuvk4BGsdi6eJrQ",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "publishedAt": "2022-03-22",
+      "locator": "2022-03-20巴林正赛、首秀第十",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文"
+    },
+    {
+      "id": "drv23-zhou-personal",
+      "title": "Exploring fashion star Zhou Guanyu's style journey as he returns home to Shanghai",
+      "url": "https://www.formula1.com/en/latest/article/exploring-fashion-star-zhou-guanyus-style-journey-as-he-returns-home-to.2dOKlN2Mia9r94HAFxfRQE",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "publishedAt": "2026-03-11",
+      "locator": "Striking style in the paddock；Home race hero；母亲为时装设计师、13岁迁往Sheffield、2024主场",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文"
+    },
+    {
+      "id": "drv23-sargeant-family",
+      "title": "Williams driver Sargeant says first race on home circuit in Miami a big hurdle to climb",
+      "url": "https://www.formula1.com/en/latest/article/williams-driver-sargeant-first-race-miami-grand-prix.xS1WfTU6ohQr6fxW4DKcK",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "publishedAt": "2023-05-04",
+      "locator": "本人谈与父亲、哥哥在Homestead附近卡丁车起步；Dalton为stock car racer",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文"
+    },
+    {
+      "id": "drv23-sargeant-btg",
+      "title": "BEYOND THE GRID: Logan Sargeant on his journey to being the USA's new F1 star",
+      "url": "https://www.formula1.com/en/latest/article/beyond-the-grid-logan-sargeant-on-his-journey-to-being-the-usas-new-f1-star.2j3o8WIgKx8X6FoBH1Ih0y.2j3o8WIgKx8X6FoBH1Ih0y",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "publishedAt": "2023-05-31",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文"
+    },
+    {
+      "id": "drv23-sargeant-exit",
+      "title": "F2 racer Colapinto replaces Sargeant at Williams for rest of 2024 season",
+      "url": "https://www.formula1.com/en/latest/article/breaking-f2-racer-colapinto-replaces-sargeant-at-williams-for-rest-of-2024.2CghqWgB0vxJoZK8wWoMPj.",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "publishedAt": "2024-08-27",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文"
+    },
+    {
+      "id": "drv23-latifi-origin",
+      "title": "Mustangs, whiteboards and arrive-and-drive karting — Nicholas Latifi's weird path to F1",
+      "url": "https://www.formula1.com/en/latest/article/mustangs-whiteboards-and-arrive-and-drive-karting-nicholas-latifis-weird.4qgsOCRDevq9i1FNuCa1Ma",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "publishedAt": "2020-04-13",
+      "locator": "本人谈非赛车家庭、12岁尝试卡丁车及13岁比赛",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文"
+    },
+    {
+      "id": "drv23-latifi-exit",
+      "title": "Not how I wanted it to end — Latifi rues dramatic final race at Yas Marina",
+      "url": "https://www.formula1.com/en/latest/article/not-how-i-wanted-it-to-end-latifi-rues-dramatic-final-race-at-yas-marina-but.CcGIjobrL8QoMm4zWfFgn.CcGIjobrL8QoMm4zWfFgn",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "publishedAt": "2022-11-23",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文"
+    },
+    {
+      "id": "drv23-ericsson-origin",
+      "title": "Expectations, Confidence Grow for Ericsson in Stretch Run",
+      "url": "https://www.indycar.com/news/2021/09/09-08-ericsson",
+      "publisher": "INDYCAR",
+      "accessed": "2026-10-23",
+      "publishedAt": "2021-09-08",
+      "locator": "Kumla成长、非赛车家庭、父亲购买卡丁车、Kenny Brack指导",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文"
+    },
+    {
+      "id": "drv23-ericsson-f1",
+      "title": "Exclusive interview with Caterham rookie Marcus Ericsson",
+      "url": "https://www.formula1.com/en/latest/article/exclusive-interview-with-caterham-rookie-marcus-ericsson.6o2NmjTf2F6XUuxwYt0BLz",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "publishedAt": "2014-02-21",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文"
+    },
+    {
+      "id": "drv23-ericsson-indy",
+      "title": "Marcus Ericsson — Driver profile",
+      "url": "https://www.indycar.com/drivers/marcus-ericsson",
+      "publisher": "INDYCAR",
+      "accessed": "2026-10-23",
+      "locator": "2022 Indianapolis 500胜者及2019转入INDYCAR；不采用其遗漏2014 Caterham的F1经历概括",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文"
+    },
+    {
+      "id": "drv23-wehrlein-porsche",
+      "title": "Pascal Wehrlein — Porsche factory driver",
+      "url": "https://newsroom.porsche.com/en/motorsports/formula-e/porsche-formel-e-fahrer/formel-e-pascal-wehrlein.html",
+      "publisher": "Porsche Newsroom",
+      "accessed": "2026-10-23",
+      "locator": "The career of Pascal Wehrlein：2015—2020；父母背景；不采用动态2026总冠军叙述",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文"
+    },
+    {
+      "id": "drv23-wehrlein-home",
+      "title": "Formula E World Champion Pascal Wehrlein: Home as a Driving Force",
+      "url": "https://newsroom.porsche.com/fr_CH/2024/motorsports/porsche-pascal-wehrlein-formula-e-world-champion-home-38065.html",
+      "publisher": "Porsche Newsroom",
+      "accessed": "2026-10-23",
+      "publishedAt": "2024-12-06",
+      "locator": "Advice for a lifetime；父亲企业家及机械师、母亲来自毛里求斯；2024 Formula E冠军",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文"
+    },
+    {
+      "id": "drv23-nasr-porsche",
+      "title": "Dossier — The Joy of Being One Part of the Whole",
+      "url": "https://christophorus.porsche.com/en/2022/405/felipe-nasr.html",
+      "publisher": "Porsche Christophorus",
+      "accessed": "2026-10-23",
+      "locator": "Christophorus 405（2022）；巴西利亚家庭、2009迁意大利、Williams后备、Sauber及IMSA经历",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文"
+    },
+    {
+      "id": "drv23-kvyat-origin",
+      "title": "LIGHTS TO FLAG: Daniil Kvyat on his rollercoaster ride with Red Bull, that seat swap, and a new chapter outside F1",
+      "url": "https://www.formula1.com/en/latest/article/lights-to-flag-daniil-Kwjat-on-his-rollercoaster-ride-with-red-bull-that.29qIg4JEwuQP6E2ryMCrS7",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "publishedAt": "2024-01-07",
+      "locator": "公开开篇 From Russia to Rome to Red Bull；不转述登录门槛后的未读取内容",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文"
+    },
+    {
+      "id": "drv23-kvyat-podium",
+      "title": "New father Kvyat caps surreal weekend with surprise podium",
+      "url": "https://www.formula1.com/en/latest/article/new-father-kvyat-caps-surreal-weekend-with-surprise-podium.3FqxAhoAsEFMnQ8tQu6ePO",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "publishedAt": "2019-07-28",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文"
+    },
+    {
+      "id": "drv23-kvyat-moments",
+      "title": "From podiums to pit lane dancing — Daniil Kvyat's most memorable F1 moments",
+      "url": "https://www.formula1.com/en/latest/article/from-podiums-to-pit-lane-dancing-daniil-kvyats-most-memorable-.2jjmF5cFxWIvRRIBLV8hXq",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "locator": "Hungary 2015、China 2016小节",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文"
+    },
+    {
+      "id": "drv23-antonelli-mercedes",
+      "title": "Kimi Antonelli: Everything You Need To Know About Mercedes' 2025 F1 Driver",
+      "url": "https://www.mercedesamgf1.com/news/kimi-antonelli-everything-you-need-to-know",
+      "publisher": "Mercedes-AMG PETRONAS F1 Team",
+      "accessed": "2026-10-23",
+      "locator": "Who is Kimi Antonelli / Is Kimi Named After Kimi Raikkonen；父亲Marco及名字来源",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文"
+    },
+    {
+      "id": "drv23-antonelli-f1",
+      "title": "Kimi Antonelli — Biography",
+      "url": "https://www.formula1.com/en/drivers/kimi-antonelli",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "locator": "2022 F4、2023 Formula Regional、2024 F2、2025 Mercedes席位；不纳入动态2026积分及冠军推断",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文"
+    },
+    {
+      "id": "drv23-antonelli-china",
+      "title": "Antonelli beats Russell for maiden F1 victory in China as Hamilton takes first GP podium for Ferrari",
+      "url": "https://www.formula1.com/en/latest/article/antonelli-beats-russell-for-maiden-f1-victory-in-china-as-hamilton-takes.5aJsWCPiRhp2euZctEwEYA.5aJsWCPiRhp2euZctEwEYA",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "publishedAt": "2026-03-15",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文"
+    },
+    {
+      "id": "drv23-bearman-haas",
+      "title": "Getting to know Oliver Bearman",
+      "url": "https://www.haasf1team.com/news/getting-know-oliver-bearman",
+      "publisher": "Haas F1 Team",
+      "accessed": "2026-10-23",
+      "publishedAt": "2024-07-04",
+      "locator": "For Haas fans… / Your family has also become well known…",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文"
+    },
+    {
+      "id": "drv23-bearman-f1",
+      "title": "Oliver Bearman — Biography",
+      "url": "https://www.formula1.com/en/drivers/oliver-bearman",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "locator": "2024 Ferrari沙特代打、第七名及2025 Haas正式席位",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文"
+    },
+    {
+      "id": "drv23-hadjar-f1",
+      "title": "Isack Hadjar — Biography",
+      "url": "https://www.formula1.com/en/drivers/isack-hadjar",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "locator": "2022 F3、2024 F2、2025 Racing Bulls生涯；2026席位仅作已发生转队记录",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文"
+    },
+    {
+      "id": "drv23-hadjar-family",
+      "title": "8 moments you missed at the 2025 Abu Dhabi Grand Prix",
+      "url": "https://www.formula1.com/en/latest/article/8-moments-you-missed-at-the-2025-abu-dhabi-grand-prix.5dTkUhVjZ3XUiyt0wIDZ4b",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "locator": "Hadjar household：父亲Yassine为科学家及头盔公式的致敬意义",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文"
+    },
+    {
+      "id": "drv23-bortoleto-family",
+      "title": "BEYOND THE GRID: Bortoleto on dreaming big and his long journey to F1",
+      "url": "https://www.formula1.com/en/latest/article/beyond-the-grid-bortoleto-on-dreaming-big-and-his-long-journey-to-f1.3WrJWxW0tbgJ93yFMBgUgS",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "publishedAt": "2025-09-10",
+      "locator": "公开文字介绍；不将播客未逐段核听部分当作直接引语",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文"
+    },
+    {
+      "id": "drv23-bortoleto-f1",
+      "title": "Gabriel Bortoleto — Biography",
+      "url": "https://www.formula1.com/en/drivers/gabriel-bortoleto",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "locator": "Biography：A14管理、2023 F3/2024 F2、2025 Sauber与2026 Audi",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文"
+    },
+    {
+      "id": "drv23-lawson-personal",
+      "title": "OFF THE GRID: Take an exclusive look into the off-track life of Liam Lawson in our F1 TV series",
+      "url": "https://www.formula1.com/en/latest/article/off-the-grid-take-an-exclusive-look-into-the-off-track-life-of-liam-lawson-in-our-f1-tv-series.6Ij5uk5LE9kW3Xi7oNrAEd",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "publishedAt": "2026-07-30",
+      "locator": "家庭售房、姐妹停止国际舞蹈比赛、2018德国F4及2023—2025参赛分段；不采用中期动态得分数",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文"
+    },
+    {
+      "id": "drv23-colapinto-alpine",
+      "title": "Franco Colapinto — Alpine driver profile",
+      "url": "https://www.alpinef1.com/drivers/franco-colapinto",
+      "publisher": "BWT Alpine Formula One Team",
+      "accessed": "2026-10-23",
+      "locator": "2019西班牙F4、2024 Williams九场、2025后备转正选",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文"
+    },
+    {
+      "id": "drv23-colapinto-personal",
+      "title": "Frankly speaking: in conversation with Franco Colapinto",
+      "url": "https://www.alpinef1.com/news/frankly-speaking-in-conversation-with-franco-colapinto",
+      "publisher": "BWT Alpine Formula One Team",
+      "accessed": "2026-10-23",
+      "locator": "Growing up in Argentina；仅采用童年家庭及2018迁西班牙，不采用2027续约动态表述",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文"
+    },
+    {
+      "id": "drv23-lindblad-origin",
+      "title": "From Sandown Park to a Racing Bulls drive — Who is Arvid Lindblad?",
+      "url": "https://www.formula1.com/en/latest/article/from-sandown-park-to-a-racing-bulls-drive-who-is-red-bull-junior-arvid.3YdXs0izVCpDULrA77dxtb",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "publishedAt": "2025-12-02",
+      "locator": "Motorsport family and karting；2023 F4及2024 F3；不采用文中更新不一致的2025中期F2积分与排名",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文"
+    },
+    {
+      "id": "drv23-lindblad-personal",
+      "title": "EXCLUSIVE: The little me dreamed of this — Lindblad reflects on milestone moments of his journey to F1 in pictures",
+      "url": "https://www.formula1.com/en/latest/article/exclusive-the-little-me-dreamed-of-this-lindblad-reflects-on-the-milestone.7CTv4G9j1cjj4wa1nnPxPv.7CTv4G9j1cjj4wa1nnPxPv",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "publishedAt": "2026-03-03",
+      "locator": "父母Stefan、Anita；2020年底加入Red Bull计划；Rowland指导；2025 Silverstone FP1",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文"
+    }
+  ],
+  "profiles": [
+    {
+      "id": "profile-charles-leclerc",
+      "entityType": "driver",
+      "entityId": "charles-leclerc",
+      "title": "勒克莱尔：青年双冠与法拉利的主场胜利",
+      "summary": "在GP3和F2连续夺冠后，2018年代表Sauber进入F1，2019年升入Ferrari。",
+      "family": "父母Hervé、Pascale，以及兄弟Lorenzo、Arthur长期支持其赛车道路；本人官网明确提到家人为此作出的牺牲。本批未核实家庭资产或具体培养支出。",
+      "familyStatus": "verified-public-biography",
+      "sections": [
+        {
+          "title": "2019年的突破",
+          "text": "首个Ferrari赛季先在Spa取得F1首胜，一周后又在Monza赢下意大利大奖赛。官方传记将这两场胜利视为他与法拉利车迷建立联系的重要时刻。",
+          "sourceIds": [
+            "drv23-leclerc-f1"
+          ]
+        },
+        {
+          "title": "2022年的争冠挑战",
+          "text": "2022年取得3场胜利、11次领奖台及9个杆位。这里记录当年里程碑；生涯积分与胜场仍以本站截点统计为准。",
+          "sourceIds": [
+            "drv23-leclerc-f1"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "drv23-leclerc-f1",
+        "drv23-leclerc-personal"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "source-reviewed",
+        "technical": "not-applicable",
+        "events": "selected-records"
+      }
+    },
+    {
+      "id": "profile-carlos-sainz-jr",
+      "entityType": "driver",
+      "entityId": "carlos-sainz-jr",
+      "title": "塞恩斯：拉力世家的另一条赛车道路",
+      "summary": "受Fernando Alonso影响选择场地赛车，先后为McLaren与Ferrari取得关键成绩，2025年转入Williams。",
+      "family": "父亲Carlos Sainz是1990年和1992年世界拉力锦标赛冠军。父子参加不同赛事体系，不能把父亲的拉力冠军并入儿子的F1纪录。家庭资产及具体培养支出本批未核实。",
+      "familyStatus": "verified-public-biography",
+      "sections": [
+        {
+          "title": "McLaren阶段",
+          "text": "2019—2020年效力McLaren，两季均列车手年度第六；2019年巴西站第三名是他的首个F1领奖台。",
+          "sourceIds": [
+            "drv23-sainz-mclaren",
+            "drv23-sainz-williams"
+          ]
+        },
+        {
+          "title": "Ferrari的胜利",
+          "text": "2022年英国站取得首胜；2023年赢下新加坡站。2024年在阑尾手术后重返赛场并赢得澳大利亚站，同年又在墨西哥夺冠。",
+          "sourceIds": [
+            "drv23-sainz-williams"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "drv23-sainz-mclaren",
+        "drv23-sainz-williams"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "source-reviewed",
+        "technical": "not-applicable",
+        "events": "selected-records"
+      }
+    },
+    {
+      "id": "profile-george-russell",
+      "entityType": "driver",
+      "entityId": "george-russell",
+      "title": "拉塞尔：从青训冠军到梅赛德斯正选",
+      "summary": "2017年GP3、2018年F2连续夺冠，2019年进入Williams，2022年成为Mercedes正式车手。",
+      "family": "父母为Steve和Alison；是三个孩子中最小的一个，有姐姐Cara和哥哥Benjy。跟随参加卡丁车的哥哥接触赛道。车队官方年表提供这些家庭信息，家庭财务未核实。",
+      "familyStatus": "verified-public-biography",
+      "sections": [
+        {
+          "title": "2020年临时代打",
+          "text": "在Sakhir代替缺席的Lewis Hamilton，排位第二并长时间领跑；进站换胎混乱与后续爆胎使胜利机会落空。这次出赛应与当年Williams效力分开记录。",
+          "sourceIds": [
+            "drv23-russell-mercedes"
+          ]
+        },
+        {
+          "title": "2022年首杆与首胜",
+          "text": "加入Mercedes的第一个完整赛季，在匈牙利获得首个杆位，随后在圣保罗大奖赛取得F1首胜，率队完成一二名。",
+          "sourceIds": [
+            "drv23-russell-mercedes"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "drv23-russell-mercedes"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "source-reviewed",
+        "technical": "not-applicable",
+        "events": "selected-records"
+      }
+    },
+    {
+      "id": "profile-oscar-piastri",
+      "entityType": "driver",
+      "entityId": "oscar-piastri",
+      "title": "皮亚斯特里：三级连冠与合同裁决后的F1起步",
+      "summary": "连续赢得2019年Formula Renault Eurocup、2020年F3和2021年F2，2023年代表McLaren进入F1。",
+      "family": "在墨尔本Brighton成长，最早通过遥控车比赛体会竞速。McLaren介绍其祖辈是机械师，父亲Chris经营车辆诊断公司；本批未核实家庭净资产及投入金额。",
+      "familyStatus": "verified-public-biography",
+      "sections": [
+        {
+          "title": "合同登记争议",
+          "text": "FIA合同认可委员会于2022年9月2日公布一致裁决：认可的是2022年7月4日签订的McLaren合同，允许其在2023、2024年为该队驾驶。裁决公布日与合同签署日分别记录。",
+          "sourceIds": [
+            "drv23-piastri-crb"
+          ]
+        },
+        {
+          "title": "首个完整赛季到首胜",
+          "text": "2023年在日本取得首个大奖赛领奖台，并在卡塔尔赢得冲刺赛；2024年匈牙利站取得首个大奖赛冠军。冲刺胜利与大奖赛胜利分开统计。",
+          "sourceIds": [
+            "drv23-piastri-career"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "drv23-piastri-origin",
+        "drv23-piastri-career",
+        "drv23-piastri-crb"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "source-reviewed",
+        "technical": "not-applicable",
+        "events": "selected-records"
+      }
+    },
+    {
+      "id": "profile-sergio-perez",
+      "entityType": "driver",
+      "entityId": "sergio-perez",
+      "title": "佩雷兹：轮胎管理与等待多年的首胜",
+      "summary": "从Sauber起步，在中游车队时期建立轮胎管理与策略执行的声誉，2020年赢得首个大奖赛。",
+      "family": "来自墨西哥Guadalajara。2015年新加坡站的F1本人专访确认哥哥Antonio参加NASCAR赛事，Perez谈到希望有机会与哥哥同场比赛。父母职业与具体培养资金本批未核实。",
+      "familyStatus": "verified-public-biography",
+      "sections": [
+        {
+          "title": "晋升F1之前",
+          "text": "年幼时开始卡丁车，2010年GP2年度排名第二，随后进入Sauber。2012年马来西亚站与Alonso争夺胜利，是其早期代表表现。",
+          "sourceIds": [
+            "drv23-perez-rookie"
+          ]
+        },
+        {
+          "title": "Racing Point到Red Bull",
+          "text": "在经历McLaren、Force India及Racing Point阶段后，于2020年Sakhir站取得首胜，并获2021年Red Bull席位。官方传记强调其轮胎管理能力；这属于有出处的表现概括。",
+          "sourceIds": [
+            "drv23-perez-f1",
+            "drv23-perez-rookie"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "drv23-perez-f1",
+        "drv23-perez-rookie",
+        "drv23-perez-family"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "source-reviewed",
+        "technical": "not-applicable",
+        "events": "selected-records"
+      }
+    },
+    {
+      "id": "profile-valtteri-bottas",
+      "entityType": "driver",
+      "entityId": "valtteri-bottas",
+      "title": "博塔斯：从机械师学徒到梅赛德斯争冠阵容",
+      "summary": "从Williams成长，2017—2021年与Hamilton搭档Mercedes，其后转入Sauber体系。",
+      "family": "在芬兰Nastola成长。本人2020年采访将父母列为最重要的支持者，感谢他们从童年到职业阶段的付出；父母职业、资产及资助金额本批未核实。",
+      "familyStatus": "verified-public-biography",
+      "sections": [
+        {
+          "title": "教育与初入车队",
+          "text": "少年时到Heinola学习汽车维修，三年后于2010年成为Williams测试车手并搬到Oxford。2017年俄罗斯站首胜的头盔被他视为珍贵纪念。",
+          "sourceIds": [
+            "drv23-bottas-origin"
+          ]
+        },
+        {
+          "title": "五年Mercedes与后备回归",
+          "text": "2017—2021年在Mercedes取得10场胜利及20个杆位；2022年转入当时以Alfa Romeo名称参赛的Sauber。2024年12月19日宣布2025年以Mercedes后备身份回归。",
+          "sourceIds": [
+            "drv23-bottas-career"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "drv23-bottas-origin",
+        "drv23-bottas-career"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "source-reviewed",
+        "technical": "not-applicable",
+        "events": "selected-records"
+      }
+    },
+    {
+      "id": "profile-daniel-ricciardo",
+      "entityType": "driver",
+      "entityId": "daniel-ricciardo",
+      "title": "里卡多：晚刹超车、摩纳哥与蒙扎",
+      "summary": "2011年在HRT首秀，2014年升入Red Bull取得首胜，后来在McLaren结束车队长年的胜利等待。",
+      "family": "在澳大利亚Perth成长，父亲参加当地sports saloon赛事；本人谈到家庭经营土方业务，并表示17岁离家去欧洲比赛时才逐步学会独立生活。本批不推算家庭财富。",
+      "familyStatus": "verified-public-biography",
+      "sections": [
+        {
+          "title": "Red Bull时期",
+          "text": "2014年在加拿大取得F1首胜，同年再胜匈牙利及比利时。2018年在Monaco面对赛车动力故障仍守住胜利，是其代表赛事。",
+          "sourceIds": [
+            "drv23-ricciardo-mclaren"
+          ]
+        },
+        {
+          "title": "McLaren与第二段生涯",
+          "text": "2021年赢得意大利站，帮助McLaren自2012年以来再次赢得大奖赛。之后重返AlphaTauri/RB，RB于2024年9月26日宣布立即更换其席位，由Lawson参加余下六站。",
+          "sourceIds": [
+            "drv23-ricciardo-mclaren",
+            "drv23-ricciardo-exit"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "drv23-ricciardo-mclaren",
+        "drv23-ricciardo-family",
+        "drv23-ricciardo-exit"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "source-reviewed",
+        "technical": "not-applicable",
+        "events": "selected-records"
+      }
+    },
+    {
+      "id": "profile-nico-hulkenberg",
+      "entityType": "driver",
+      "entityId": "nico-hulkenberg",
+      "title": "霍肯伯格：跨界胜利与239次发车后的领奖台",
+      "summary": "2010年F1首季即获巴西杆位；经历多年中游车队与后备阶段，最终在2025年Silverstone取得首个F1领奖台。",
+      "family": "F1于2023年的本人播客专访介绍其2021年初为人父，并讨论妻女对生活与比赛的影响。父母职业、童年家庭经济及培养金额本批未核实。",
+      "familyStatus": "verified-public-biography",
+      "sections": [
+        {
+          "title": "F1之外的胜利",
+          "text": "2015年首次参加勒芒24小时赛即随Porsche获胜。勒芒成绩属于耐力赛，不计入其F1胜场。2023年在Haas恢复全职参赛，结束此前的后备及临时代打阶段。",
+          "sourceIds": [
+            "drv23-hulkenberg-career"
+          ]
+        },
+        {
+          "title": "2025年英国站",
+          "text": "2025年7月6日从第19位发车，在变化天气中取得第三名，完成其第239次大奖赛发车后的首个F1领奖台。此项成就不能再写成“生涯从未登台”。",
+          "sourceIds": [
+            "drv23-hulkenberg-podium"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "drv23-hulkenberg-career",
+        "drv23-hulkenberg-family",
+        "drv23-hulkenberg-podium"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "source-reviewed",
+        "technical": "not-applicable",
+        "events": "selected-records"
+      }
+    },
+    {
+      "id": "profile-kevin-magnussen",
+      "entityType": "driver",
+      "entityId": "kevin-magnussen",
+      "title": "马格努森：首秀领奖台与两次F1回归",
+      "summary": "2014年McLaren首秀即取得第二名，后来为Renault与Haas比赛，并在2022年短时间准备后重返赛场。",
+      "family": "父亲Jan Magnussen也是前F1车手。Kevin在本人采访中说父亲是童年偶像，并记得1997年在Spa观看父亲代表Stewart参赛的经历。家庭财务本批未核实。",
+      "familyStatus": "verified-public-biography",
+      "sections": [
+        {
+          "title": "分段效力经历",
+          "text": "2015年转为McLaren测试后备，2016年在Renault恢复正选；2017—2020年效力Haas，2021年离开F1，2022—2024年再度为Haas参赛。间隔年份不计为连续正选服役。",
+          "sourceIds": [
+            "drv23-magnussen-return"
+          ]
+        },
+        {
+          "title": "2022年圣保罗杆位",
+          "text": "2022年11月11日，利用Q3初段干胎窗口取得本人及Haas首个官方F1杆位。当年这场周五排位决定冲刺赛发车顺序，周日正赛发车顺序另由冲刺成绩决定。",
+          "sourceIds": [
+            "drv23-magnussen-pole"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "drv23-magnussen-family",
+        "drv23-magnussen-return",
+        "drv23-magnussen-pole"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "source-reviewed",
+        "technical": "not-applicable",
+        "events": "selected-records"
+      }
+    },
+    {
+      "id": "profile-pierre-gasly",
+      "entityType": "driver",
+      "entityId": "pierre-gasly",
+      "title": "加斯利：降级后的重建与蒙扎首胜",
+      "summary": "2019年短暂晋升Red Bull后返回其姊妹车队，随后在AlphaTauri取得2020年意大利站胜利。",
+      "family": "来自热爱赛车的Rouen家庭，有四位哥哥，其中三位曾参加国内卡丁车。父母帮助寻找赞助；本人说Sodi降低参赛成本、FFSA的青年培养支持对其国际比赛道路十分关键。未据此估算家庭财富。",
+      "familyStatus": "verified-public-biography",
+      "sections": [
+        {
+          "title": "12场之后重新起步",
+          "text": "2019年在Red Bull参加12站后被调回Toro Rosso。2022年接受F1采访时回顾了如何在姊妹车队重建信心，并在Monza取得首胜。",
+          "sourceIds": [
+            "drv23-gasly-alpine"
+          ]
+        },
+        {
+          "title": "离开Red Bull体系",
+          "text": "2022年10月公布转入Alpine的安排，2023年起搭档Esteban Ocon。这次转队结束了他接近十年的Red Bull体系经历。",
+          "sourceIds": [
+            "drv23-gasly-alpine"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "drv23-gasly-family",
+        "drv23-gasly-alpine"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "source-reviewed",
+        "technical": "not-applicable",
+        "events": "selected-records"
+      }
+    },
+    {
+      "id": "profile-esteban-ocon",
+      "entityType": "driver",
+      "entityId": "esteban-ocon",
+      "title": "奥康：房车童年、失去席位与重新赢得机会",
+      "summary": "2014年欧洲F3、2015年GP3冠军；2016年进入Manor，经历一年后备身份后重返正选并夺得大奖赛胜利。",
+      "family": "父母为支持卡丁车生涯出售住宅、暂停原有工作，以房车在赛道间生活。此为F1官方传记记载的具体家庭牺牲，不等于可量化的家庭净资产。本批未核实确切培养总额。",
+      "familyStatus": "verified-public-biography",
+      "sections": [
+        {
+          "title": "四岁接触卡丁车",
+          "text": "在2020年亲笔专栏中，Ocon回忆四岁时随父母度假第一次尝试小型卡丁车，同年圣诞获得自己的第一辆车。这是本人对早期经历的叙述。",
+          "sourceIds": [
+            "drv23-ocon-column"
+          ]
+        },
+        {
+          "title": "正选与后备分段",
+          "text": "2016年从比利时站起代表Manor，次年转Force India；2019年为Mercedes后备，2020年回到Renault正选，2021年以Alpine身份赢得首胜，2025年转入Haas。",
+          "sourceIds": [
+            "drv23-ocon-f1"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "drv23-ocon-f1",
+        "drv23-ocon-column"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "source-reviewed",
+        "technical": "not-applicable",
+        "events": "selected-records"
+      }
+    },
+    {
+      "id": "profile-alexander-albon",
+      "entityType": "driver",
+      "entityId": "alexander-albon",
+      "title": "阿尔本：重返青训体系与Williams的第二次机会",
+      "summary": "2019年进入Toro Rosso并在季中升入Red Bull；2021年担任后备，2022年随Williams恢复正选参赛。",
+      "family": "在伦敦出生，母亲来自泰国，父亲Nigel为英国赛车手，曾参加英国房车锦标赛及Porsche Carrera Cup。Albon选择代表泰国参赛。家庭财务本批未核实。",
+      "familyStatus": "verified-public-biography",
+      "sections": [
+        {
+          "title": "青年阶段的挫折",
+          "text": "2012年失去Red Bull青年计划席位，经过多年低级别赛事后于2018年末获Toro Rosso的2019年F1席位。不能把2018年的签约公告年误当作F1首秀年。",
+          "sourceIds": [
+            "drv23-albon-family"
+          ]
+        },
+        {
+          "title": "正选、后备与回归",
+          "text": "2019年季中晋升后，在该季九场Red Bull比赛中八次进入前六。2020年后失去正选，保留测试后备身份，继而在2022年重返Williams正选阵容。",
+          "sourceIds": [
+            "drv23-albon-f1"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "drv23-albon-family",
+        "drv23-albon-f1"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "source-reviewed",
+        "technical": "not-applicable",
+        "events": "selected-records"
+      }
+    },
+    {
+      "id": "profile-lance-stroll",
+      "entityType": "driver",
+      "entityId": "lance-stroll",
+      "title": "斯特罗尔：青年冠军、雨战与家族车队背景",
+      "summary": "2017年代表Williams进入F1并在Baku登台，2020年取得首个杆位；其职业经历与父亲参与车队投资的过程相交。",
+      "family": "父亲Lawrence通过时尚行业积累财富，并热爱赛车；六岁生日获得卡丁车。13岁起接受在家教育，母亲仍要求完成高中学业。未以父亲个人财富替代车队注资或车手培养支出。",
+      "familyStatus": "verified-public-biography",
+      "sections": [
+        {
+          "title": "从F3到F1",
+          "text": "2016年欧洲F3赛季取得14场胜利并夺冠；2017年新秀赛季在阿塞拜疆站获得第三，随后在雨中Monza排位后获得头排发车机会。",
+          "sourceIds": [
+            "drv23-stroll-family",
+            "drv23-stroll-f1"
+          ]
+        },
+        {
+          "title": "投资与竞赛记录分开",
+          "text": "父亲牵头的财团在2018年接手Force India资产，车队随后以Racing Point及2021年Aston Martin名义参赛。Lance的领奖台、杆位及队友对比另按正式成绩统计，不能仅由亲属关系推断成绩。",
+          "sourceIds": [
+            "drv23-stroll-f1"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "drv23-stroll-f1",
+        "drv23-stroll-family"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "source-reviewed",
+        "technical": "not-applicable",
+        "events": "selected-records"
+      }
+    },
+    {
+      "id": "profile-yuki-tsunoda",
+      "entityType": "driver",
+      "entityId": "yuki-tsunoda",
+      "title": "角田裕毅：从日本F4走向世界赛场",
+      "summary": "2018年日本F4冠军，2020年F2第三名，2021年代表AlphaTauri首秀即得分。",
+      "family": "Honda官方传记记载父亲Nobuaki在他四岁时带他到神奈川Nakai Inter Circuit接触卡丁车；2007年到富士观看日本大奖赛。父亲职业与具体经济投入本批未核实。",
+      "familyStatus": "verified-public-biography",
+      "sections": [
+        {
+          "title": "跨入欧洲赛事",
+          "text": "2016年进入单座赛车，2018年赢得日本F4后赴欧洲。2019年同时参加FIA F3及Euroformula Open，2020年F2年度第三使其迈向F1席位。",
+          "sourceIds": [
+            "drv23-tsunoda-honda"
+          ]
+        },
+        {
+          "title": "F1新秀赛季",
+          "text": "2021年巴林首秀进入积分区，同年阿布扎比取得第四名。这是固定赛季成就，不以持续更新的网页生涯最高名次替代本站截点统计。",
+          "sourceIds": [
+            "drv23-tsunoda-honda"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "drv23-tsunoda-honda"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "source-reviewed",
+        "technical": "not-applicable",
+        "events": "selected-records"
+      }
+    },
+    {
+      "id": "profile-guanyu-zhou",
+      "entityType": "driver",
+      "entityId": "guanyu-zhou",
+      "title": "周冠宇：中国F1正赛车手的起点与上海主场",
+      "summary": "2022年成为中国首位F1正赛车手，并在巴林首秀取得第十名和首个积分。",
+      "family": "F1官方人物稿记载母亲是时装设计师，他从小接触时尚；13岁迁往英国Sheffield发展赛车道路。父亲职业、家庭资产与培养金额本批未核实。",
+      "familyStatus": "verified-public-biography",
+      "sections": [
+        {
+          "title": "首秀得分",
+          "text": "2022年3月20日代表Alfa Romeo参加巴林大奖赛，克服起步阶段防熄火问题后取得第十，和第六名的Bottas共同为车队带回积分。",
+          "sourceIds": [
+            "drv23-zhou-debut"
+          ]
+        },
+        {
+          "title": "2024年上海主场",
+          "text": "2024年首次以F1正赛车手身份在家乡上海比赛，赛后在主直道停下接受观众致意。这段主场经历与其13岁离家赴英国的早期历程形成呼应。",
+          "sourceIds": [
+            "drv23-zhou-personal"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "drv23-zhou-debut",
+        "drv23-zhou-personal"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "source-reviewed",
+        "technical": "not-applicable",
+        "events": "selected-records"
+      }
+    },
+    {
+      "id": "profile-logan-sargeant",
+      "entityType": "driver",
+      "entityId": "logan-sargeant",
+      "title": "萨金特：离开佛罗里达的青年赛车之路",
+      "summary": "2022年F2年度第四后取得超级驾照，2023年进入Williams正选阵容；2024年季中被更换。",
+      "family": "在佛罗里达Fort Lauderdale成长，早期卡丁车是与父亲和哥哥共同进行的活动；哥哥Dalton参加stock car赛事。本人在2023年迈阿密采访确认这些背景，家庭资产与培养资金本批未核实。",
+      "familyStatus": "verified-public-biography",
+      "sections": [
+        {
+          "title": "欧洲青年赛事",
+          "text": "12岁离开美国发展赛车道路，2020年曾与Piastri争夺F3冠军，2022年在F2列第四。F1的2023年本人播客采访回顾了这些经历。",
+          "sourceIds": [
+            "drv23-sargeant-btg"
+          ]
+        },
+        {
+          "title": "2024年席位变化",
+          "text": "Williams于2024年8月27日宣布由Franco Colapinto自意大利站起参加余下赛季，接替Sargeant。公告日期与后续实际出赛日期分别保留。",
+          "sourceIds": [
+            "drv23-sargeant-exit"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "drv23-sargeant-family",
+        "drv23-sargeant-btg",
+        "drv23-sargeant-exit"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "source-reviewed",
+        "technical": "not-applicable",
+        "events": "selected-records"
+      }
+    },
+    {
+      "id": "profile-nicholas-latifi",
+      "entityType": "driver",
+      "entityId": "nicholas-latifi",
+      "title": "拉提菲：较晚起步的卡丁车爱好者",
+      "summary": "2020—2022年为Williams参加F1，职业路径包括卡丁车、房车及单座青年赛事。",
+      "family": "本人说自己并非来自赛车家庭；12岁在Montreal尝试租赁卡丁车，13岁在父母鼓励下首次比赛。不能把“非赛车家庭”理解为家庭经济困难，具体资产及资助额本批未核实。",
+      "familyStatus": "verified-public-biography",
+      "sections": [
+        {
+          "title": "不同寻常的起步",
+          "text": "早期将卡丁车视作爱好，David Tennyson发现其潜力并推动他参赛。他的首场汽车比赛驾驶Ford Mustang在Daytona进行，也参加过Porsche Carrera Cup。",
+          "sourceIds": [
+            "drv23-latifi-origin"
+          ]
+        },
+        {
+          "title": "三季Williams经历",
+          "text": "2021年在匈牙利取得首个积分结果；2022年阿布扎比是其第61次、也是Williams阶段最后一次正赛发车。告别采访同时提到英国站进入Q3及日本站得分等高光。",
+          "sourceIds": [
+            "drv23-latifi-exit"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "drv23-latifi-origin",
+        "drv23-latifi-exit"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "source-reviewed",
+        "technical": "not-applicable",
+        "events": "selected-records"
+      }
+    },
+    {
+      "id": "profile-marcus-ericsson",
+      "entityType": "driver",
+      "entityId": "marcus-ericsson",
+      "title": "埃里克森：从F1中游转向印第500冠军",
+      "summary": "2014年在Caterham进入F1，随后转至Sauber；2019年改赴INDYCAR，2022年赢得印第500。",
+      "family": "来自瑞典Kumla的非赛车家庭，也曾认真参与冰球；八岁尝试租赁卡丁车，九岁时父亲为其购车。15岁后获Kenny Brack指导。这些信息来自INDYCAR直接人物采访，家庭财务未核实。",
+      "familyStatus": "verified-public-biography",
+      "sections": [
+        {
+          "title": "等待正式F1席位",
+          "text": "2009年首次驾驶F1赛车，直到2014年才获Caterham正式席位，参加当年的季前测试并准备在澳大利亚首秀。测试经历与大奖赛参赛年限分别计算。",
+          "sourceIds": [
+            "drv23-ericsson-f1"
+          ]
+        },
+        {
+          "title": "跨赛事转型",
+          "text": "2019年进入美国INDYCAR，在2022年代表Chip Ganassi Racing赢得Indianapolis 500。它是转型后的重要冠军，不属于1950—1960年计入F1世锦赛的Indy 500。",
+          "sourceIds": [
+            "drv23-ericsson-indy"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "drv23-ericsson-origin",
+        "drv23-ericsson-f1",
+        "drv23-ericsson-indy"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "source-reviewed",
+        "technical": "not-applicable",
+        "events": "selected-records"
+      }
+    },
+    {
+      "id": "profile-pascal-wehrlein",
+      "entityType": "driver",
+      "entityId": "pascal-wehrlein",
+      "title": "维尔莱茵：DTM、F1与Formula E的跨界经历",
+      "summary": "2015年DTM冠军，2016、2017年分别代表Manor及Sauber参加F1，其后转向Formula E。",
+      "family": "父亲是来自德国Swabia地区的企业家和机械师，母亲来自毛里求斯。Porsche采访记载父亲长期协助比赛，并要求他学会在非最快赛车上争取胜利。家庭资产本批未核实。",
+      "familyStatus": "verified-public-biography",
+      "sections": [
+        {
+          "title": "F1正选与测试身份",
+          "text": "Porsche官方履历分列2016年Manor、2017年Sauber正选，以及Mercedes、Force India和Ferrari不同年份的测试职责。后者不等于在这些车队获得大奖赛正选席位。",
+          "sourceIds": [
+            "drv23-wehrlein-porsche"
+          ]
+        },
+        {
+          "title": "电动方程式的新阶段",
+          "text": "在Mahindra积累Formula E经历后于2020年成为Porsche厂商车手，2024年7月取得该队首个Formula E车手世界冠军；冠军赛事类别与F1 WDC明确区分。",
+          "sourceIds": [
+            "drv23-wehrlein-porsche",
+            "drv23-wehrlein-home"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "drv23-wehrlein-porsche",
+        "drv23-wehrlein-home"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "source-reviewed",
+        "technical": "not-applicable",
+        "events": "selected-records"
+      }
+    },
+    {
+      "id": "profile-felipe-nasr",
+      "entityType": "driver",
+      "entityId": "felipe-nasr",
+      "title": "纳斯尔：巴西赛车家庭与耐力赛转型",
+      "summary": "先任Williams后备，再代表Sauber参加两个F1赛季；离开F1后在IMSA和Porsche项目继续发展。",
+      "family": "1992年8月21日生于Brasília，父母为Samir、Eliane，有姐姐Flavia。父亲与叔父Amir经营赛车队，祖辈来自黎巴嫩；八岁第一次驾驶卡丁车。信息来自Porsche本人专访，家庭资产未核实。",
+      "familyStatus": "verified-public-biography",
+      "sections": [
+        {
+          "title": "从欧洲到F1",
+          "text": "2009年迁往意大利，叔父最初陪伴两个月。2014年担任Williams后备，之后为Sauber比赛两个赛季，首场Melbourne正赛即获第五。",
+          "sourceIds": [
+            "drv23-nasr-porsche"
+          ]
+        },
+        {
+          "title": "耐力赛的新起点",
+          "text": "2018年首个完整IMSA赛季即夺冠，2021年再夺冠。2022年首度代表Porsche参加Daytona 24小时赛，与Mathieu Jaminet及Matt Campbell赢得GTD PRO组别。",
+          "sourceIds": [
+            "drv23-nasr-porsche"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "drv23-nasr-porsche"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "source-reviewed",
+        "technical": "not-applicable",
+        "events": "selected-records"
+      }
+    },
+    {
+      "id": "profile-daniil-kvyat",
+      "entityType": "driver",
+      "entityId": "daniil-kvyat",
+      "title": "科维亚特：Red Bull席位起伏与霍肯海姆领奖台",
+      "summary": "在Red Bull与其姊妹队经历多次身份变化，2019年德国站从第14位发车重返领奖台。",
+      "family": "1994年生于Ufa，家庭在世纪之交迁往Moscow，他在那里第一次看到卡丁车并产生兴趣。父母职业与早期培养资金本批未核实；本批仅采用公开传记开篇。",
+      "familyStatus": "verified-public-biography",
+      "sections": [
+        {
+          "title": "早期领奖台",
+          "text": "2015年匈牙利站第二名是其首个F1领奖台，2016年中国站再取第三。两次均在Red Bull期间取得。",
+          "sourceIds": [
+            "drv23-kvyat-moments"
+          ]
+        },
+        {
+          "title": "2019年德国站",
+          "text": "2018年担任Ferrari开发车手后重返Toro Rosso；2019年7月28日在变化天气中从第14位发车获第三，是个人第三个、Toro Rosso第二个大奖赛领奖台。比赛前一天首次成为父亲。",
+          "sourceIds": [
+            "drv23-kvyat-podium"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "drv23-kvyat-origin",
+        "drv23-kvyat-podium",
+        "drv23-kvyat-moments"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "source-reviewed",
+        "technical": "not-applicable",
+        "events": "selected-records"
+      }
+    },
+    {
+      "id": "profile-kimi-antonelli",
+      "entityType": "driver",
+      "entityId": "kimi-antonelli",
+      "title": "安东内利：跳级晋升与2026年上海首胜",
+      "summary": "在F4和Formula Regional赢得冠军后跳过F3直升F2，2025年成为Mercedes正选，2026年中国站取得F1首胜。",
+      "family": "父亲Marco曾是赛车手并经营Antonelli Motorsport。Mercedes说明其全名为Andrea Kimi Antonelli，Kimi是出生时的中间名，由家庭朋友提出，并非为纪念Räikkönen而命名。家庭资产未核实。",
+      "familyStatus": "verified-public-biography",
+      "sections": [
+        {
+          "title": "从青年冠军到Mercedes",
+          "text": "2022年赢得意大利及ADAC F4，2023年赢得中东和欧洲Formula Regional冠军。2024年进入F2，Mercedes随后宣布其接替2025年离队的Hamilton。",
+          "sourceIds": [
+            "drv23-antonelli-f1"
+          ]
+        },
+        {
+          "title": "上海的里程碑",
+          "text": "2026年3月15日在上海将杆位转化为首场大奖赛胜利，领先队友Russell形成Mercedes一二名。这里记录已发生的比赛，不由阶段领先推断2026年年度冠军。",
+          "sourceIds": [
+            "drv23-antonelli-china"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "drv23-antonelli-mercedes",
+        "drv23-antonelli-f1",
+        "drv23-antonelli-china"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "source-reviewed",
+        "technical": "not-applicable",
+        "events": "selected-records"
+      }
+    },
+    {
+      "id": "profile-oliver-bearman",
+      "entityType": "driver",
+      "entityId": "oliver-bearman",
+      "title": "比尔曼：从法拉利代打到Haas正选",
+      "summary": "2024年替补Sainz代表Ferrari首秀即获第七，2025年成为Haas全职车手。",
+      "family": "本人在Haas采访中说，六岁时由母亲和叔父带去初次体验卡丁车；父亲长期陪伴比赛并帮助早期训练，弟弟也参加卡丁车。家庭职业、净资产及培养金额本批未核实。",
+      "familyStatus": "verified-public-biography",
+      "sections": [
+        {
+          "title": "青年赛事的上升阶段",
+          "text": "2021年同时夺得意大利和德国F4冠军，随后进入F3及Ferrari车手学院；2023年F2首季取得四场胜利并列年度第六。",
+          "sourceIds": [
+            "drv23-bearman-haas",
+            "drv23-bearman-f1"
+          ]
+        },
+        {
+          "title": "2024年临时机会",
+          "text": "Sainz患阑尾炎后在沙特站临时代打，放弃该周末F2出赛并在F1首秀取得第七。此后又在Magnussen禁赛期间代表Haas出赛，正式全季席位从2025年开始。",
+          "sourceIds": [
+            "drv23-bearman-f1"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "drv23-bearman-haas",
+        "drv23-bearman-f1"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "source-reviewed",
+        "technical": "not-applicable",
+        "events": "selected-records"
+      }
+    },
+    {
+      "id": "profile-isack-hadjar",
+      "entityType": "driver",
+      "entityId": "isack-hadjar",
+      "title": "哈贾尔：F2失落之后的F1突破",
+      "summary": "2024年F2年度亚军，2025年进入Racing Bulls，2026年晋升Red Bull。",
+      "family": "父亲Yassine是科学家。F1在2025年阿布扎比场外报道中说明其头盔上的物理及量子力学公式用于致敬父亲；不由父亲职业推断家庭财富。母亲职业与具体培养支出本批未核实。",
+      "familyStatus": "verified-public-biography",
+      "sections": [
+        {
+          "title": "F2争冠与失落",
+          "text": "2022年加入Red Bull青年队并在F3取得三胜、年度第四；2024年F2赢得四场比赛，但在Yas Marina收官战发车时熄火，最终无缘年度冠军。",
+          "sourceIds": [
+            "drv23-hadjar-f1"
+          ]
+        },
+        {
+          "title": "2025年新秀赛季",
+          "text": "澳大利亚首秀周末在湿滑的暖胎圈事故后未能正式发车，随后逐渐恢复并在Zandvoort取得首个领奖台。未发车的首个周末不能直接当作首场正赛发车。",
+          "sourceIds": [
+            "drv23-hadjar-f1"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "drv23-hadjar-f1",
+        "drv23-hadjar-family"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "source-reviewed",
+        "technical": "not-applicable",
+        "events": "selected-records"
+      }
+    },
+    {
+      "id": "profile-gabriel-bortoleto",
+      "entityType": "driver",
+      "entityId": "gabriel-bortoleto",
+      "title": "博托莱托：F3与F2连续新秀冠军",
+      "summary": "2023年F3、2024年F2连续夺冠，2025年加入Sauber，并随组织转型进入Audi时期。",
+      "family": "11岁离开巴西赴欧洲比赛；F1官方本人播客介绍提到父母的支持与筹措赛车费用的付出。父母职业、家庭资产及投入金额本批未核实，不将媒体常见财富标签当作事实。",
+      "familyStatus": "verified-public-biography",
+      "sections": [
+        {
+          "title": "青年双冠与管理支持",
+          "text": "在意大利F4和Formula Regional积累经验，获得Fernando Alonso旗下A14管理团队支持；2023、2024年分别在F3和F2的新秀赛季夺冠，2024年Monza F2主赛还完成从末位到胜利的逆转。",
+          "sourceIds": [
+            "drv23-bortoleto-f1"
+          ]
+        },
+        {
+          "title": "从McLaren培养计划到Sauber",
+          "text": "McLaren在已有固定F1阵容的情况下同意解除其培养协议，使他可以加入Sauber。2025年与Hülkenberg搭档，之后随车队以Audi厂商队身份进入2026年。",
+          "sourceIds": [
+            "drv23-bortoleto-f1"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "drv23-bortoleto-family",
+        "drv23-bortoleto-f1"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "source-reviewed",
+        "technical": "not-applicable",
+        "events": "selected-records"
+      }
+    },
+    {
+      "id": "profile-liam-lawson",
+      "entityType": "driver",
+      "entityId": "liam-lawson",
+      "title": "劳森：代打、等待与两场比赛后的换队",
+      "summary": "2023年临时替代受伤的Ricciardo进入F1，2024年末再获席位，2025年经历Red Bull晋升与迅速调回Racing Bulls。",
+      "family": "本人在F1采访中说父母卖掉住宅以承担卡丁车费用，姐妹也停止国际舞蹈比赛，家庭放弃部分度假活动来支持其赛车道路。具体金额与家庭资产本批未核实。",
+      "familyStatus": "verified-public-biography",
+      "sections": [
+        {
+          "title": "跨洲成长",
+          "text": "16岁迁往欧洲，2018年取得德国F4亚军，2019年进入Red Bull青年计划；2023年一边参加日本Super Formula，一边等待F1机会。",
+          "sourceIds": [
+            "drv23-lawson-personal"
+          ]
+        },
+        {
+          "title": "断续参赛与车队更换",
+          "text": "2023年Ricciardo手部受伤后获五站代打，在新加坡取得首个积分。2024年最后六站再次替代Ricciardo；2025年升入Red Bull后两场大奖赛即返回Racing Bulls。各段分别记录，后备间隔不当作连续正选服役。",
+          "sourceIds": [
+            "drv23-lawson-personal"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "drv23-lawson-personal"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "source-reviewed",
+        "technical": "not-applicable",
+        "events": "selected-records"
+      }
+    },
+    {
+      "id": "profile-franco-colapinto",
+      "entityType": "driver",
+      "entityId": "franco-colapinto",
+      "title": "科拉平托：从阿根廷青年赛事到两次季中机会",
+      "summary": "2019年西班牙F4冠军，2024年Williams季中首秀，2025年从Alpine后备转入正式比赛席位。",
+      "family": "在Buenos Aires省Pilar成长，由曾参加摩托车及汽车比赛的父亲引导接触卡丁车。Alpine本人采访提供这一背景；家庭资产、商业来源与培养费用本批未核实。",
+      "familyStatus": "verified-public-biography",
+      "sections": [
+        {
+          "title": "单座与耐力赛并行",
+          "text": "2018年赴西班牙发展，2019年以11场胜利赢得西班牙F4。2020年在Formula Renault Eurocup及Toyota Racing Series均列第三，之后也参加过WEC和勒芒系列赛。",
+          "sourceIds": [
+            "drv23-colapinto-alpine",
+            "drv23-colapinto-personal"
+          ]
+        },
+        {
+          "title": "Williams与Alpine的分段经历",
+          "text": "2024年意大利站起为Williams参加余下九站，并在阿塞拜疆与美国得分。2025年1月转入Alpine测试后备阵容，5月获正式比赛席位。公告、后备任期与实际参赛阶段应分开。",
+          "sourceIds": [
+            "drv23-colapinto-alpine"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "drv23-colapinto-alpine",
+        "drv23-colapinto-personal"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "source-reviewed",
+        "technical": "not-applicable",
+        "events": "selected-records"
+      }
+    },
+    {
+      "id": "profile-arvid-lindblad",
+      "entityType": "driver",
+      "entityId": "arvid-lindblad",
+      "title": "林德布拉德：从Surrey卡丁车到2026年F1席位",
+      "summary": "2024年F3新秀赛季赢得四场比赛，2025年晋升F2并参加Red Bull练习赛，随后获Racing Bulls的2026年席位。",
+      "family": "父亲Stefan来自瑞典，母亲Anita有印度背景，在英国Surrey成长。父亲曾短暂参加越野摩托车，祖父热爱赛车；母亲坚持学业与赛车平衡。家庭财富及具体资助额本批未核实。",
+      "familyStatus": "verified-public-biography",
+      "sections": [
+        {
+          "title": "从两轮转四轮",
+          "text": "三岁先接触越野摩托车，五岁在Daytona Sandown Park初试卡丁车；Oliver Rowland自其童年起给予指导。2020年底加入Red Bull青年计划，2021年赢得WSK Euro Series。",
+          "sourceIds": [
+            "drv23-lindblad-origin",
+            "drv23-lindblad-personal"
+          ]
+        },
+        {
+          "title": "F3突破与F1准备",
+          "text": "2024年在Bahrain F3首场冲刺赛即获胜，同年在Silverstone包揽冲刺及主赛冠军。2025年在Red Bull完成TPC测试及FP1，包括家乡Silverstone的首次F1周末驾驶；测试与正赛经历分别统计。",
+          "sourceIds": [
+            "drv23-lindblad-origin",
+            "drv23-lindblad-personal"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "drv23-lindblad-origin",
+        "drv23-lindblad-personal"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "source-reviewed",
+        "technical": "not-applicable",
+        "events": "selected-records"
+      }
+    }
+  ],
+  "personnel": [],
+  "finances": [],
+  "rules": [],
+  "lineages": [],
+  "events": []
+}

@@ -1,0 +1,2495 @@
+{
+  "batchId": "2026-10-23-teams",
+  "verifiedAt": "2026-10-23",
+  "scopeNote": "车队组织、车型、人员与交易的选摘核验摘要；不是逐年深档完成声明。赛事统计仍止于2026-10-11。精确到日只采用原始公告或可靠历史资料明确给出的日期。",
+  "sources": [
+    {
+      "id": "teams-20261023-brabham",
+      "title": "Brabham — History",
+      "url": "https://www.brabham.co.uk/history",
+      "publisher": "Brabham",
+      "accessed": "2026-10-23",
+      "locator": "1961–1967、Formula 1 Legacy章节",
+      "license": "版权所有；链接与简短事实转述，未复制原文或图片"
+    },
+    {
+      "id": "teams-20261023-brm",
+      "title": "About BRM",
+      "url": "https://www.britishracingmotors.co.uk/about-brm/",
+      "publisher": "British Racing Motors",
+      "accessed": "2026-10-23",
+      "locator": "About BRM / The Team",
+      "license": "版权所有；链接与简短事实转述，未复制原文或图片"
+    },
+    {
+      "id": "teams-20261023-cooper",
+      "title": "Cooper History",
+      "url": "https://www.coopercarcompany.com/cooper-history",
+      "publisher": "Cooper Car Company",
+      "accessed": "2026-10-23",
+      "locator": "Cooper 500、Cooper Bristol、1959与1960章节",
+      "license": "版权所有；链接与简短事实转述，未复制原文或图片"
+    },
+    {
+      "id": "teams-20261023-lotus",
+      "title": "Past — Classic Team Lotus",
+      "url": "https://classicteamlotus.co.uk/en/past/",
+      "publisher": "Classic Team Lotus",
+      "accessed": "2026-10-23",
+      "locator": "各年代目录与车型简介",
+      "license": "版权所有；链接与简短事实转述，未复制原文或图片"
+    },
+    {
+      "id": "teams-20261023-lotus-timeline",
+      "title": "Lotus — Heritage Timeline",
+      "url": "https://cloud.updates.lotuscars.com/timeline/index",
+      "publisher": "Lotus Cars",
+      "accessed": "2026-10-23",
+      "locator": "1963、1965、1978、1979条目",
+      "license": "版权所有；链接与简短事实转述，未复制原文或图片"
+    },
+    {
+      "id": "teams-20261023-jumps",
+      "title": "The biggest year-on-year performance jumps in F1 history",
+      "url": "https://www.formula1.com/en/latest/article/from-brms-rapid-rise-to-brawn-gps-sensational-surge-the-biggest-year-on-year.4vtXUNW9crw8XRAX6ZBB1t",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "locator": "BRM 1962 / Brabham 1966 / Brawn GP 2009",
+      "publishedAt": "2023-04-14",
+      "license": "版权所有；链接与简短事实转述，未复制原文或图片"
+    },
+    {
+      "id": "teams-20261023-tyrrell",
+      "title": "About Tyrrell — History",
+      "url": "https://www.teamtyrrell.com/about-tyrrell",
+      "publisher": "Team Tyrrell",
+      "accessed": "2026-10-23",
+      "locator": "1968–1973、1976、1997–1998年表",
+      "license": "版权所有；链接与简短事实转述，未复制原文或图片"
+    },
+    {
+      "id": "teams-20261023-vanwall",
+      "title": "About Us — Vanwall Vandervell",
+      "url": "https://vanwallvandervell.com/about-us/",
+      "publisher": "Vanwall Vandervell",
+      "accessed": "2026-10-23",
+      "locator": "1958赛季与Lewis-Evans段落；不采用现代品牌连续性宣传作法律谱系",
+      "license": "版权所有；链接与简短事实转述，未复制原文或图片"
+    },
+    {
+      "id": "teams-20261023-toleman",
+      "title": "Former F1 team boss Ted Toleman passes away aged 86",
+      "url": "https://www.formula1.com/en/latest/article/former-f1-team-boss-ted-toleman-passes-away-aged-86.6HpupgoYN7L7eV5Pb6lvz2",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "locator": "1984、1985与售予Benetton段落",
+      "publishedAt": "2024-04-11",
+      "license": "版权所有；链接与简短事实转述，未复制原文或图片"
+    },
+    {
+      "id": "teams-20261023-75",
+      "title": "The 75 best drivers, cars, innovations, teams and key figures in F1 history",
+      "url": "https://www.formula1.com/en/latest/article/the-75-best-drivers-cars-innovations-teams-and-key-figures-in-f1-history.6VcYXd7l9aI6fysNWtxFja.html",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "locator": "Benetton / Jordan段落",
+      "publishedAt": "2025-03-05",
+      "license": "版权所有；链接与简短事实转述，未复制原文或图片"
+    },
+    {
+      "id": "teams-20261023-benetton-sale",
+      "title": "Benetton passes its Formula 1 team to Renault",
+      "url": "https://www.benettongroup.com/en/media-press/press-releases-and-statements/benetton-passes-its-formula-1-team-to-renault/",
+      "publisher": "Benetton Group",
+      "accessed": "2026-10-23",
+      "locator": "An agreement has been signed；2000-03-16公告正文",
+      "publishedAt": "2000-03-16",
+      "license": "版权所有；链接与简短事实转述，未复制原文或图片"
+    },
+    {
+      "id": "teams-20261023-ligier",
+      "title": "Guy Ligier, 1930–2015",
+      "url": "https://www.formula1.com/en/latest/article/guy-ligier-1930-2015.rgGeCyVDKZFLnWwt6Wpyv",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "locator": "1976建队、首胜、1996末次胜利与Prost接管",
+      "publishedAt": "2015-08-24",
+      "license": "版权所有；链接与简短事实转述，未复制原文或图片"
+    },
+    {
+      "id": "teams-20261023-surtees-mclaren",
+      "title": "John Surtees — McLaren Heritage",
+      "url": "https://www.mclaren.com/racing/heritage/formula-1/drivers/john-surtees/",
+      "publisher": "McLaren Racing",
+      "accessed": "2026-10-23",
+      "locator": "1970年TS7尚未完成时使用M7C段落",
+      "license": "版权所有；链接与简短事实转述，未复制原文或图片"
+    },
+    {
+      "id": "teams-20261023-surtees-f1",
+      "title": "John Surtees — Hall of Fame",
+      "url": "https://www.formula1.com/en/information/drivers-hall-of-fame-john-surtees.7a0aXDMmG4DZeRFpzeN4vz",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "locator": "Team Surtees九赛季与1978退出段落",
+      "license": "版权所有；链接与简短事实转述，未复制原文或图片"
+    },
+    {
+      "id": "teams-20261023-hesketh",
+      "title": "About Hesketh Racing",
+      "url": "https://www.heskethracing.co.uk/about/",
+      "publisher": "Hesketh Racing",
+      "accessed": "2026-10-23",
+      "locator": "Shaun Campbell历史回顾；末段1975-11-14赞助截止与Horsley延续",
+      "license": "版权所有；链接与简短事实转述，未复制原文或图片"
+    },
+    {
+      "id": "teams-20261023-hesketh-cars",
+      "title": "The Cars — Hesketh Racing",
+      "url": "https://www.heskethracing.co.uk/the-cars/",
+      "publisher": "Hesketh Racing",
+      "accessed": "2026-10-23",
+      "locator": "308、308C、308E条目",
+      "license": "版权所有；链接与简短事实转述，未复制原文或图片"
+    },
+    {
+      "id": "teams-20261023-march",
+      "title": "Max Mosley remembered",
+      "url": "https://www.formula1.com/en/latest/article/one-of-the-most-outspoken-colourful-and-intellectual-men-in-motorsport-max.1XkFUiYjbvJIiR3mwbJngz",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "locator": "1969共同创办、March 701及客户赛车段落",
+      "publishedAt": "2021-05-24",
+      "license": "版权所有；链接与简短事实转述，未复制原文或图片"
+    },
+    {
+      "id": "teams-20261023-sauber",
+      "title": "F1 Origins: How Sauber went from family cellar to Audi partnership",
+      "url": "https://www.formula1.com/en/latest/article/f1-origins-how-sauber-went-from-family-cellar-to-audi-partnership.1yLF20NAafbsmsGOtvANOZ.1yLF20NAafbsmsGOtvANOZ",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "locator": "Peter Sauber、C1、BMW与Alfa Romeo段落",
+      "publishedAt": "2022-10-26",
+      "license": "版权所有；链接与简短事实转述，未复制原文或图片"
+    },
+    {
+      "id": "teams-20261023-haas-komatsu",
+      "title": "MoneyGram Haas F1 Team Appoints Ayao Komatsu Team Principal",
+      "url": "https://www.haasf1team.com/news/moneygram-haas-f1-team-appoints-ayao-komatsu-team-principal",
+      "publisher": "Haas F1 Team",
+      "accessed": "2026-10-23",
+      "locator": "任命生效、岗位职责、Gene Haas声明",
+      "publishedAt": "2024-01-10",
+      "license": "版权所有；链接与简短事实转述，未复制原文或图片"
+    },
+    {
+      "id": "teams-20261023-haas-model",
+      "title": "Ayao Komatsu on Haas’s new chapter and their targets for the future",
+      "url": "https://www.formula1.com/en/latest/article/ayao-komatsu-guenther-steiner-haas-team-principal-future.4OqNZMNtYAa1KaJXbTtRxr",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "locator": "美国、英国、意大利三地业务与Dallara/Ferrari合作段落",
+      "publishedAt": "2024-01-17",
+      "license": "版权所有；链接与简短事实转述，未复制原文或图片"
+    },
+    {
+      "id": "teams-20261023-force-india",
+      "title": "TAKING SHAPE: Racing Point’s Grand Plan",
+      "url": "https://www.formula1.com/en/latest/article/taking-shape-racing-points-grand-plan.337mNgmgCsWuG4cmc8s64w",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "locator": "2018-07-27管理程序；An upward trajectory章节",
+      "publishedAt": "2019-01-04",
+      "license": "版权所有；链接与简短事实转述，未复制原文或图片"
+    },
+    {
+      "id": "teams-20261023-jordan",
+      "title": "Gary Anderson on his F1 cars: The early Jordans",
+      "url": "https://www.the-race.com/formula-1/gary-anderson-on-his-f1-cars-the-early-jordans/",
+      "publisher": "The Race；Gary Anderson本人回忆",
+      "accessed": "2026-10-23",
+      "locator": "Jordan 191 / 192 / 193原设计者回忆",
+      "publishedAt": "2020-02-05",
+      "license": "版权所有；链接与简短事实转述，未复制原文或图片"
+    },
+    {
+      "id": "teams-20261023-minardi",
+      "title": "The history of the Minardi Team",
+      "url": "https://www.minardi.it/en/minardi-team-history/",
+      "publisher": "Minardi",
+      "accessed": "2026-10-23",
+      "locator": "F2与1985进军F1前的组织、复合材料和22人团队段落",
+      "license": "版权所有；链接与简短事实转述，未复制原文或图片"
+    },
+    {
+      "id": "teams-20261023-minardi-sale",
+      "title": "Minardi announces Paul Stoddart acquisition",
+      "url": "https://au.motorsport.com/f1/news/stoddard-takes-over-minardi/1857418/",
+      "publisher": "Minardi车队新闻稿；Motorsport.com存档",
+      "accessed": "2026-10-23",
+      "locator": "正文FAENZA, ITALY, January 30th, 2001；网页Edited日期并非公告日期",
+      "publishedAt": "2001-01-30",
+      "license": "版权所有；链接与简短事实转述，未复制原文或图片"
+    },
+    {
+      "id": "teams-20261023-minardi-moments",
+      "title": "5 of Minardi, Toro Rosso and AlphaTauri’s greatest F1 moments",
+      "url": "https://www.formula1.com/en/latest/article/the-ultimate-underdogs-5-of-minardi-toro-rosso-and-alphatauris-greatest-f1.2V2Gbg85o22mXHbjMkeDrN.2V2Gbg85o22mXHbjMkeDrN",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "locator": "Martini / Alonso / Webber章节",
+      "publishedAt": "2021-02-18",
+      "license": "版权所有；链接与简短事实转述，未复制原文或图片"
+    },
+    {
+      "id": "teams-20261023-toro-rosso",
+      "title": "Toro Rosso from A-Z",
+      "url": "https://www.formula1.com/en/latest/article/toro-rosso-from-a-z.94qRWgpnalObzkOr0UNGX.94qRWgpnalObzkOr0UNGX",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "locator": "A ASCANELLI / C CONSTRUCTOR / D DIETRICH MATESCHITZ / E ENGINES / M MONZA",
+      "publishedAt": "2015-03-20",
+      "license": "版权所有；链接与简短事实转述，未复制原文或图片"
+    },
+    {
+      "id": "teams-20261023-honda-buy",
+      "title": "Honda acquires all shares in BARH Ltd.",
+      "url": "https://global.honda/en/newsroom/news/2005/c051004-eng.html",
+      "publisher": "Honda Motor Co., Ltd.",
+      "accessed": "2026-10-23",
+      "locator": "正文和Editor’s note；控股公司及既有45%/55%比例",
+      "publishedAt": "2005-10-04",
+      "license": "版权所有；链接与简短事实转述，未复制原文或图片"
+    },
+    {
+      "id": "teams-20261023-honda-exit",
+      "title": "Statement by Takeo Fukui, President and CEO, Honda Motor Co., Ltd.",
+      "url": "https://global.honda/en/newsroom/news/2008/c081205eng.html",
+      "publisher": "Honda Motor Co., Ltd.",
+      "accessed": "2026-10-23",
+      "locator": "退出原因、2006起100%持有厂队、出售安排",
+      "publishedAt": "2008-12-05",
+      "license": "版权所有；链接与简短事实转述，未复制原文或图片"
+    },
+    {
+      "id": "teams-20261023-honda-sale",
+      "title": "Honda Announces Sale of the Honda Racing F1 Team",
+      "url": "https://global.honda/en/newsroom/news/2009/c090306eng.html",
+      "publisher": "Honda Motor Co., Ltd.",
+      "accessed": "2026-10-23",
+      "locator": "全部HRF1股份由Honda GP Holdings Ltd.转给Ross Brawn",
+      "publishedAt": "2009-03-06",
+      "license": "版权所有；链接与简短事实转述，未复制原文或图片"
+    },
+    {
+      "id": "teams-20261023-honda-history",
+      "title": "Retracing Honda’s F1 history",
+      "url": "https://www.formula1.com/en/latest/article/works-team-success-powering-senna-and-red-bull-triumphs-retracing-hondas-f1.505Z6Owe256nITfRFGjk9z",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "locator": "1964 RA271、1965 RA272、1967 Surtees段落",
+      "publishedAt": "2023-05-24",
+      "license": "版权所有；链接与简短事实转述，未复制原文或图片"
+    },
+    {
+      "id": "teams-20261023-prost",
+      "title": "Alain Prost — Hall of Fame",
+      "url": "https://www.formula1.com/en/information/drivers-hall-of-fame-alain-prost.6xkomcqkRL5K0HgmPX4zAH",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "locator": "1997购买Ligier及2001后经营结束段落",
+      "license": "版权所有；链接与简短事实转述，未复制原文或图片"
+    },
+    {
+      "id": "teams-20261023-shadow",
+      "title": "Paint it black: How Tony Southgate created Shadow’s first F1 car",
+      "url": "https://www.motorsportmagazine.com/archive/article/april-2010/96/paint-it-black/",
+      "publisher": "Motor Sport；Tony Southgate本人回忆",
+      "accessed": "2026-10-23",
+      "locator": "原设计者关于1972年10月加入、Don Nichols与DN1项目回忆；2010年4月号",
+      "publishedAt": "2010-04",
+      "license": "版权所有；链接与简短事实转述，未复制原文或图片"
+    },
+    {
+      "id": "teams-20261023-arrows",
+      "title": "Jackie Oliver — McLaren Heritage",
+      "url": "https://www.mclaren.com/racing/heritage/formula-1/drivers/jackie-oliver/",
+      "publisher": "McLaren Racing",
+      "accessed": "2026-10-23",
+      "locator": "1978由Shadow离职人员创立Arrows、后出售给Walkinshaw段落；原文1973误称Arrows未采用",
+      "license": "版权所有；链接与简短事实转述，未复制原文或图片"
+    },
+    {
+      "id": "teams-20261023-arrows-hill",
+      "title": "Damon Hill signs for TWR Arrows",
+      "url": "https://au.motorsport.com/f1/news/damon-hill-signs-with-arrows-for-1997/1673873/",
+      "publisher": "TWR Arrows新闻稿；Motorsport.com存档",
+      "accessed": "2026-10-23",
+      "locator": "正文TWR Arrows press release 27 September 1996",
+      "publishedAt": "1996-09-27",
+      "license": "版权所有；链接与简短事实转述，未复制原文或图片"
+    },
+    {
+      "id": "teams-20261023-audi-plan",
+      "title": "Audi accelerates preparations for successful entry into Formula 1",
+      "url": "https://www.audi-mediacenter.com/en/press-releases/audi-accelerates-preparations-for-successful-entry-into-formula-1-and-significantly-expands-its-commitment-15914/download",
+      "publisher": "Audi AG",
+      "accessed": "2026-10-23",
+      "locator": "第1页拟收购Sauber Holding AG全部股份及与Islero的协议；不等于交割证明",
+      "publishedAt": "2024-03-08",
+      "license": "版权所有；链接与简短事实转述，未复制原文或图片"
+    },
+    {
+      "id": "teams-20261023-ags",
+      "title": "Our History — AGS Formula 1",
+      "url": "https://www.agsformule1.com/history",
+      "publisher": "AGS Formule 1",
+      "accessed": "2026-10-23",
+      "locator": "Henri Julien、培训业务、2019年Willy Collignon接掌；页面写1986—1992，未采用其结束年份",
+      "license": "版权所有；链接与简短事实转述，未复制原文或图片"
+    },
+    {
+      "id": "teams-20261023-ats-wheels",
+      "title": "Brand — ATS Leichtmetallräder",
+      "url": "https://atswheels.com/home/brand/",
+      "publisher": "ATS Wheels",
+      "accessed": "2026-10-23",
+      "locator": "GESCHICHTE DER MARKE与ENGAGEMENT IM MOTORSPORT；德国ATS车队1977—1984",
+      "license": "版权所有；链接与简短事实转述，未复制原文或图片"
+    },
+    {
+      "id": "teams-20261023-coloni-interview",
+      "title": "Coloni en de olympische gedachte",
+      "url": "https://www.formule1.nl/nieuws/historisch-verhaal-coloni-en-de-olympische-gedachte/",
+      "publisher": "FORMULE 1 Magazine；Tarquini与Raphanel本人采访",
+      "accessed": "2026-10-23",
+      "locator": "技术重量、四名维修工、赞助、预排位与1989 C3段落",
+      "publishedAt": "2024-06-02",
+      "license": "版权所有；链接与简短事实转述，未复制原文或图片"
+    },
+    {
+      "id": "teams-20261023-connaught",
+      "title": "Kenneth McAlpine — BRDC Notice of Death",
+      "url": "https://brdc.co.uk/notice-of-death-kenneth-mcalpine-obe-dl-1920-2023/",
+      "publisher": "British Racing Drivers’ Club",
+      "accessed": "2026-10-23",
+      "locator": "1948董事投资、A/B车型、1955 Siracusa段落",
+      "publishedAt": "2023-04-18",
+      "license": "版权所有；链接与简短事实转述，未复制原文或图片"
+    },
+    {
+      "id": "teams-20261023-dallara",
+      "title": "Our History — BMS Scuderia Italia",
+      "url": "https://www.scuderiaitalia.it/site/en/about-us",
+      "publisher": "BMS Scuderia Italia",
+      "accessed": "2026-10-23",
+      "locator": "FORMULA 1章节：1987决定、1988 F188、Dallara与参赛队分工",
+      "license": "版权所有；链接与简短事实转述，未复制原文或图片"
+    },
+    {
+      "id": "teams-20261023-ensign",
+      "title": "Remembering Morris Nunn, 1938–2018",
+      "url": "https://racer.com/2018/07/18/remembering-morris-nunn-1938-2018",
+      "publisher": "RACER；Mo Nunn与Derek Daly本人回忆",
+      "accessed": "2026-10-23",
+      "locator": "2000年Nunn采访回顾；1971 F3、1973进军F1与1978 Daly段落",
+      "publishedAt": "2018-07-18",
+      "license": "版权所有；链接与简短事实转述，未复制原文或图片"
+    },
+    {
+      "id": "teams-20261023-fittipaldi",
+      "title": "Emerson Fittipaldi — Hall of Fame",
+      "url": "https://www.formula1.com/en/information/drivers-hall-of-fame-emerson-fittipaldi.2H5252hs7KMUh5HBXoYdoW",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "locator": "1976加盟家庭车队、Copersucar资金与1982结束",
+      "license": "版权所有；链接与简短事实转述，未复制原文或图片"
+    },
+    {
+      "id": "teams-20261023-footwork",
+      "title": "History of Mugen Formula1",
+      "url": "https://www.mugen-power.com/motorsports/f1/",
+      "publisher": "Mugen",
+      "accessed": "2026-10-23",
+      "locator": "1992—1993 Footwork、1995—1996 Ligier、1997 Prost、1998—2000 Jordan",
+      "license": "版权所有；链接与简短事实转述，未复制原文或图片"
+    },
+    {
+      "id": "teams-20261023-gordini",
+      "title": "Gordini 26 S — Collection Schlumpf",
+      "url": "https://www.citedelautomobile.com/fr/collections/gordini-26-s/",
+      "publisher": "Cité de l’Automobile / Collection Schlumpf",
+      "accessed": "2026-10-23",
+      "locator": "Code 1109；工坊整体资金与发展困境；本车为跑车，非F1单座赛车",
+      "license": "版权所有；链接与简短事实转述，未复制原文或图片"
+    },
+    {
+      "id": "teams-20261023-gordini-museum",
+      "title": "Les musées automobiles en France",
+      "url": "https://www.vie-publique.fr/files/rapport/pdf/084000102.pdf",
+      "publisher": "法国文化部门研究报告；Vie-publique存档",
+      "accessed": "2026-10-23",
+      "locator": "印刷第41页；Amédée Gordini赠予Henri Malartre的1952 Type 16大奖赛车",
+      "license": "版权所有；链接与简短事实转述，未复制原文或图片",
+      "publishedAt": "2007-03"
+    },
+    {
+      "id": "teams-20261023-hwm",
+      "title": "About Us — Our Racing History",
+      "url": "https://www.hwmastonmartin.co.uk/about-us/",
+      "publisher": "HWM Aston Martin",
+      "accessed": "2026-10-23",
+      "locator": "John Heath、George Abecassis、1950 Alta赛车与Alf Francis",
+      "license": "版权所有；链接与简短事实转述，未复制原文或图片"
+    },
+    {
+      "id": "teams-20261023-jaguar-sale",
+      "title": "Statement Red Bull zum Kauf von Jaguar Racing",
+      "url": "https://www.ots.at/presseaussendung/OTS_20041115_OTS0003/statement-red-bull-zum-kauf-von-jaguar-racing",
+      "publisher": "Red Bull原始新闻稿；APA-OTS存档",
+      "accessed": "2026-10-23",
+      "locator": "首段：2004-11-15出售、2005 Cosworth发动机、成交价保密",
+      "publishedAt": "2004-11-15",
+      "license": "版权所有；链接与简短事实转述，未复制原文或图片"
+    },
+    {
+      "id": "teams-20261023-jaguar-ford",
+      "title": "Ford in Formula One — History",
+      "url": "https://media.ford.com/content/dam/fordmedia/North%20America/US/racing/2023/F1/Ford%20in%20Formula%201%20History.pdf",
+      "publisher": "Ford Motor Company",
+      "accessed": "2026-10-23",
+      "locator": "2000—2004品牌与人员；未采用其中把出售写成2005的简化时间",
+      "license": "版权所有；链接与简短事实转述，未复制原文或图片"
+    },
+    {
+      "id": "teams-20261023-larrousse-broadley",
+      "title": "Eric Broadley tells the story of Lola Cars 1959–1989, Part 1",
+      "url": "https://www.motorsportmagazine.com/archive/article/september-1989/46/broadley-speaking/",
+      "publisher": "Motor Sport；Eric Broadley本人采访",
+      "accessed": "2026-10-23",
+      "locator": "1989年9月号；Larrousse合作、Lamborghini V12与FORCE独立组织；网页迁移日期不是采访日期",
+      "publishedAt": "1989-09",
+      "license": "版权所有；链接与简短事实转述，未复制原文或图片"
+    },
+    {
+      "id": "teams-20261023-lola",
+      "title": "Lola in Formula 1 — Heritage",
+      "url": "https://www.lola-cars.co.uk/heritage/lola-in-formula-1",
+      "publisher": "Lola Cars",
+      "accessed": "2026-10-23",
+      "locator": "1962 Mk4与Bowmaker Yeoman、1967–1968 Honda及1974 Hill客户项目",
+      "license": "版权所有；链接与简短事实转述，未复制原文或图片"
+    },
+    {
+      "id": "teams-20261023-maserati",
+      "title": "F Tribute Racing Roots",
+      "url": "https://www.maserati.com/bh/en/brand/stories-of-audacity/old-f-tributo/f-tribute-racing-roots",
+      "publisher": "Maserati",
+      "accessed": "2026-10-23",
+      "locator": "250F与Fangio；1954首胜、1957德国站追击",
+      "license": "版权所有；链接与简短事实转述，未复制原文或图片"
+    },
+    {
+      "id": "teams-20261023-osella-berg",
+      "title": "Allen Berg: The Motor Sport Interview",
+      "url": "https://www.motorsportmagazine.com/archive/article/november-2023/49/allen-berg-the-motor-sport-interview/",
+      "publisher": "Motor Sport；Allen Berg本人采访",
+      "accessed": "2026-10-23",
+      "locator": "2023年11月号；1986 Osella合同、试车不足、Monza换人及赞助困境",
+      "publishedAt": "2023-10-02",
+      "license": "版权所有；链接与简短事实转述，未复制原文或图片"
+    },
+    {
+      "id": "teams-20261023-osella-guerra",
+      "title": "My only Grand Prix — Miguel Angel Guerra",
+      "url": "https://www.motorsportmagazine.com/archive/article/january-2004/25/my-only-grand-prix/",
+      "publisher": "Motor Sport；Miguel Angel Guerra本人采访",
+      "accessed": "2026-10-23",
+      "locator": "2004年1月号；1981 FA1B地面效应、有限测试及Imola事故",
+      "publishedAt": "2004-01",
+      "license": "版权所有；链接与简短事实转述，未复制原文或图片"
+    },
+    {
+      "id": "teams-20261023-porsche",
+      "title": "Porsche Typ 804",
+      "url": "https://newsroom.porsche.com/en/press-kits/Porsche-Museum/Porsche-Typ-804.html",
+      "publisher": "Porsche AG / Porsche Museum",
+      "accessed": "2026-10-23",
+      "locator": "1962 804规格与法国、Solitude胜利；不把Solitude算世锦赛",
+      "license": "版权所有；链接与简短事实转述，未复制原文或图片"
+    },
+    {
+      "id": "teams-20261023-simtek",
+      "title": "REWIND: Wirth remembers Ratzenberger",
+      "url": "https://racer.com/2021/04/30/rewind-wirth-remembers-ratzenberger",
+      "publisher": "RACER；Nick Wirth本人采访",
+      "accessed": "2026-10-23",
+      "locator": "2014原访谈于2021重刊；BMW/Andrea Moda/Bravo项目与1994 Simtek组建",
+      "publishedAt": "2021-04-30",
+      "license": "版权所有；链接与简短事实转述，未复制原文或图片"
+    },
+    {
+      "id": "teams-20261023-super-aguri-exit",
+      "title": "Honda’s Statement Regarding Super Aguri F1 Team Announcement",
+      "url": "https://global.honda/en/newsroom/news/2008/o080506-eng.html",
+      "publisher": "Honda Motor Co., Ltd.",
+      "accessed": "2026-10-23",
+      "locator": "Honda支持、Magma谈判终止、Aguri Suzuki退出决定",
+      "publishedAt": "2008-05-06",
+      "license": "版权所有；链接与简短事实转述，未复制原文或图片"
+    },
+    {
+      "id": "teams-20261023-super-aguri-car",
+      "title": "SUPER AGURI Honda SA08",
+      "url": "https://global.honda/en/F1/machine/2008_SuperAguriSA08/",
+      "publisher": "Honda Motor Co., Ltd.",
+      "accessed": "2026-10-23",
+      "locator": "SA08来自RA107及RA108后段、RA808E、Mark Preston与赞助困境",
+      "license": "版权所有；链接与简短事实转述，未复制原文或图片"
+    },
+    {
+      "id": "teams-20261023-talbot-lago",
+      "title": "Talbot 26 C — Collection Schlumpf",
+      "url": "https://www.citedelautomobile.com/fr/collections/talbot-26-c/",
+      "publisher": "Cité de l’Automobile / Collection Schlumpf",
+      "accessed": "2026-10-23",
+      "locator": "Code 0323；底盘110009、4.5L六缸、1948参赛与Sommer/Giraud-Cabantous",
+      "license": "版权所有；链接与简短事实转述，未复制原文或图片"
+    },
+    {
+      "id": "teams-20261023-veritas",
+      "title": "Sportwagen-Entwurf von Ernst Loof — BMW Group archive",
+      "url": "https://www.press.bmwgroup.com/italy/article/attachment/T0013321IT/30197",
+      "publisher": "BMW Group",
+      "accessed": "2026-10-23",
+      "locator": "2005年4月媒体资料，印刷第4页；Veritas技术来源、BMW收购与Loof任职",
+      "publishedAt": "2005-04",
+      "license": "版权所有；链接与简短事实转述，未复制原文或图片"
+    },
+    {
+      "id": "teams-20261023-veritas-club",
+      "title": "Veritas — BMW Historic Motor Club",
+      "url": "https://www.bmwhistoricmotorclub.co.uk/cars/veritas/",
+      "publisher": "BMW Historic Motor Club（官方认可俱乐部）",
+      "accessed": "2026-10-23",
+      "locator": "1947成立、BMW 328基础及1953停止生产",
+      "license": "版权所有；链接与简短事实转述，未复制原文或图片"
+    },
+    {
+      "id": "teams-20261023-zakspeed",
+      "title": "50 Jahre Zakspeed",
+      "url": "https://www.zakspeed.de/home.html",
+      "publisher": "Zakspeed",
+      "accessed": "2026-10-23",
+      "locator": "1968 Erich Zakowski创办与1980年代自制F1赛车；不采用宣传性跨品牌比较",
+      "license": "版权所有；链接与简短事实转述，未复制原文或图片"
+    }
+  ],
+  "profiles": [
+    {
+      "id": "profile-constructor-brabham",
+      "entityType": "constructor",
+      "entityId": "brabham",
+      "title": "布拉汉姆：车手与设计师合创的冠军车队",
+      "summary": "杰克·布拉汉姆与朗·陶拉纳克把赛车工程和客户赛车业务结合；1966—1967年连续夺得车队冠军。",
+      "sections": [
+        {
+          "title": "合伙创办与Repco路线",
+          "text": "离开Cooper后，Jack Brabham与Ron Tauranac共同建立自己的品牌。1966年BT19采用Repco V8，布拉汉姆赢得以本人名字命名赛车的车手冠军；1967年Denny Hulme与BT24帮助车队再次夺取车队冠军。",
+          "sourceIds": [
+            "teams-20261023-brabham"
+          ]
+        },
+        {
+          "title": "首胜与设计分工",
+          "text": "Dan Gurney于1964-07-05在鲁昂为Brabham夺得首场世锦赛胜利。Tauranac负责的早期设计强调实用、轻量和效率；不能把车手布拉汉姆个人冠军数直接当作Brabham底盘冠军数。",
+          "sourceIds": [
+            "teams-20261023-brabham"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "teams-20261023-brabham"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "organization": "source-reviewed",
+        "technical": "selected-records",
+        "finance": "pending",
+        "personnel": "selected-records"
+      }
+    },
+    {
+      "id": "profile-constructor-brm",
+      "entityType": "constructor",
+      "entityId": "brm",
+      "title": "英国赛车汽车公司：工业支持与1962年突破",
+      "summary": "BRM以英国工业力量支持的赛车计划起家，1962年以P57与格雷厄姆·希尔赢得双料冠军。",
+      "sections": [
+        {
+          "title": "组织与所有权",
+          "text": "BRM总部设于林肯郡Bourne。品牌档案记载，Alfred Owen及其兄妹Ernest、Jean于1952年收购该组织，Owen家族随后延续对品牌历史的保管。收购金额与逐年投入尚未在本轮资料中找到。",
+          "sourceIds": [
+            "teams-20261023-brm"
+          ]
+        },
+        {
+          "title": "P57的成熟",
+          "text": "1950年代的性能与可靠性问题逐步改善；1962年更新的P57由Graham Hill与Richie Ginther驾驶，希尔四胜并夺车手冠军，BRM同时取得车队冠军。",
+          "sourceIds": [
+            "teams-20261023-jumps"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "teams-20261023-brm",
+        "teams-20261023-jumps"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "organization": "source-reviewed",
+        "technical": "selected-records",
+        "finance": "pending",
+        "personnel": "selected-records"
+      }
+    },
+    {
+      "id": "profile-constructor-cooper",
+      "entityType": "constructor",
+      "entityId": "cooper",
+      "title": "库珀：后置发动机路线改变格局",
+      "summary": "查尔斯与约翰·库珀从小排量单座赛车发展到F1，1959—1960年与杰克·布拉汉姆连续获得双料冠军。",
+      "sections": [
+        {
+          "title": "父子工坊与多级别制造",
+          "text": "Charles Cooper与John Cooper的赛车企业首先生产500cc单座赛车，再扩展到Cooper Bristol F2。品牌历史强调发动机置于车手身后的布局；本档案将这一技术路线与冠军成果关联，不将其宣传性措辞解释为汽车史上首创。",
+          "sourceIds": [
+            "teams-20261023-cooper"
+          ]
+        },
+        {
+          "title": "T51与连续冠军",
+          "text": "1959年Cooper T51与Jack Brabham赢得世界冠军，1960年再次取得车手与制造商冠军。小型制造商通过底盘布局和赛车销售参与顶级竞争，是车队发展史的重要案例。",
+          "sourceIds": [
+            "teams-20261023-cooper"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "teams-20261023-cooper"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "organization": "source-reviewed",
+        "technical": "selected-records",
+        "finance": "pending",
+        "personnel": "selected-records"
+      }
+    },
+    {
+      "id": "profile-constructor-lotus",
+      "entityType": "constructor",
+      "entityId": "lotus",
+      "title": "莲花：查普曼时代的设计创新",
+      "summary": "历史Team Lotus以单体壳、地面效应与激进概念著称；须与2010年代使用Lotus名称的组织分别统计。",
+      "sections": [
+        {
+          "title": "单体壳与冠军年代",
+          "text": "Colin Chapman领导的Team Lotus于1963年凭Jim Clark驾驶的Type 25首次拿到双料冠军；1965年Type 33再次实现双冠。1978年Type 79延续Type 78的地面效应路线，帮助车队与Mario Andretti登顶。",
+          "sourceIds": [
+            "teams-20261023-lotus-timeline"
+          ]
+        },
+        {
+          "title": "创新也伴随受挫",
+          "text": "Type 88双底盘概念引发合法性争议并遭禁止。Classic Team Lotus保存车型与原厂档案；其历史范围对应这里的lotus，而不是Enstone的lotus-f1或马来西亚的lotus-racing。",
+          "sourceIds": [
+            "teams-20261023-lotus"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "teams-20261023-lotus-timeline",
+        "teams-20261023-lotus"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "organization": "source-reviewed",
+        "technical": "selected-records",
+        "finance": "pending",
+        "personnel": "selected-records"
+      }
+    },
+    {
+      "id": "profile-constructor-matra",
+      "entityType": "constructor",
+      "entityId": "matra",
+      "title": "马特拉：底盘制造商与私人参赛队的结合",
+      "summary": "1969年冠军来自Tyrrell经营的Matra International与Matra-Ford赛车合作，不能写成Matra V12夺冠。",
+      "sections": [
+        {
+          "title": "分开看制造商与参赛组织",
+          "text": "Ken Tyrrell的Matra International于1968年在Ford与Elf支持下进入F1顶级竞争，使用Matra底盘。1969年Jackie Stewart夺车手冠军，Matra获得制造商冠军；参赛组织和底盘品牌各有独立身份。",
+          "sourceIds": [
+            "teams-20261023-tyrrell"
+          ]
+        },
+        {
+          "title": "发动机路线导致分流",
+          "text": "Matra随后推动自家V12方案，Tyrrell倾向继续使用Cosworth DFV，双方在1970年前后分开。Tyrrell先购买March 701过渡，同时准备自己的赛车。",
+          "sourceIds": [
+            "teams-20261023-tyrrell"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "teams-20261023-tyrrell"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "organization": "source-reviewed",
+        "technical": "selected-records",
+        "finance": "pending",
+        "personnel": "selected-records"
+      }
+    },
+    {
+      "id": "profile-constructor-benetton",
+      "entityType": "constructor",
+      "entityId": "benetton",
+      "title": "贝纳通：服装品牌走向双料冠军",
+      "summary": "由Toleman组织演变而来，贝纳通在1994—1995年与舒马赫夺冠，随后出售给Renault。",
+      "sections": [
+        {
+          "title": "从赞助商到冠军制造商",
+          "text": "Benetton收购Toleman后于1986年以车队身份参赛，Gerhard Berger在当年墨西哥站取得首胜。Michael Schumacher夺得1994、1995年车手冠军，车队于1995年同时拿到WCC。",
+          "sourceIds": [
+            "teams-20261023-75"
+          ]
+        },
+        {
+          "title": "出售公告的具体口径",
+          "text": "Benetton Group于2000-03-16宣布，向Renault转让F1车队的整体对价为1.2亿美元，协议前一日签署；Benetton继续赞助两年。交易价不等于2000年度赛车预算或车队获得的现金注资。",
+          "sourceIds": [
+            "teams-20261023-benetton-sale"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "teams-20261023-75",
+        "teams-20261023-benetton-sale"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "organization": "source-reviewed",
+        "technical": "selected-records",
+        "finance": "selected-records",
+        "personnel": "selected-records"
+      }
+    },
+    {
+      "id": "profile-constructor-brawn",
+      "entityType": "constructor",
+      "entityId": "brawn",
+      "title": "布朗GP：管理层接手后的单季冠军",
+      "summary": "Honda撤资后，Ross Brawn接手Brackley组织；BGP 001在2009年夺得车手与车队冠军。",
+      "sections": [
+        {
+          "title": "股份转移有明确公告",
+          "text": "Honda于2009-03-06宣布，其英国控股公司持有的HRF1全部股份已出售并转给Ross Brawn。该原始公告没有披露成交价，因此本轮不把媒体常见的象征性价格写成Honda公告披露数。",
+          "sourceIds": [
+            "teams-20261023-honda-sale"
+          ]
+        },
+        {
+          "title": "BGP 001与双层扩散器",
+          "text": "Ross Brawn与Nick Fry保住组织，采用Mercedes发动机和双层扩散器的BGP 001开季迅速领先。Jenson Button赢得车手冠军，Brawn GP赢得车队冠军；组织随后于2010年转为Mercedes厂队。",
+          "sourceIds": [
+            "teams-20261023-jumps"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "teams-20261023-honda-sale",
+        "teams-20261023-jumps"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "organization": "source-reviewed",
+        "technical": "selected-records",
+        "finance": "selected-records",
+        "personnel": "selected-records"
+      }
+    },
+    {
+      "id": "profile-constructor-vanwall",
+      "entityType": "constructor",
+      "entityId": "vanwall",
+      "title": "范沃尔：首届车队世界冠军",
+      "summary": "Tony Vandervell创建的Vanwall在1958年获得首届车队世界冠军，也经历了Lewis-Evans事故的重大打击。",
+      "sections": [
+        {
+          "title": "1958年的英国车队突破",
+          "text": "Stirling Moss、Tony Brooks与Stuart Lewis-Evans组成Vanwall阵容，车队赢下1958年首次设立的制造商冠军。车手冠军由Mike Hawthorn取得，不能因Vanwall获得WCC便把WDC也记给本队。",
+          "sourceIds": [
+            "teams-20261023-vanwall"
+          ]
+        },
+        {
+          "title": "胜利与退潮",
+          "text": "Lewis-Evans在1958年摩洛哥站事故中重伤，六天后去世。品牌历史把这场悲剧与Vandervell随后解散组织联系起来；后来的Vanwall品牌项目需另行核对法律实体，不回填为1950年代车队连续参赛。",
+          "sourceIds": [
+            "teams-20261023-vanwall"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "teams-20261023-vanwall"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "organization": "source-reviewed",
+        "technical": "pending",
+        "finance": "pending",
+        "personnel": "selected-records"
+      }
+    },
+    {
+      "id": "profile-constructor-sauber",
+      "entityType": "constructor",
+      "entityId": "sauber",
+      "title": "索伯：独立赛车工坊与厂商合作",
+      "summary": "Peter Sauber的赛车企业从1970年C1发展到F1，经历BMW、Alfa Romeo及Audi等不同合作阶段。",
+      "sections": [
+        {
+          "title": "从跑车到F1",
+          "text": "Peter Sauber在家族地下室打造赛车，C1赢得1970年瑞士跑车冠军。1986年Mercedes动力C8赢得纽博格林1000公里赛；F1计划中Mercedes一度改变决定，Sauber随后继续独立推进。",
+          "sourceIds": [
+            "teams-20261023-sauber"
+          ]
+        },
+        {
+          "title": "身份变化与Audi计划",
+          "text": "BMW合作期达到重要高峰，Robert Kubica于2008年取得胜利。Audi于2024-03-08公告计划取得Sauber Holding AG全部股份，并称已与Islero Investments达成协议。该文件是收购计划公告，不能单独用来证明交割日或投资到账金额。",
+          "sourceIds": [
+            "teams-20261023-sauber",
+            "teams-20261023-audi-plan"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "teams-20261023-sauber",
+        "teams-20261023-audi-plan"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "organization": "source-reviewed",
+        "technical": "selected-records",
+        "finance": "selected-records",
+        "personnel": "selected-records"
+      }
+    },
+    {
+      "id": "profile-constructor-haas",
+      "entityType": "constructor",
+      "entityId": "haas",
+      "title": "哈斯：跨国合作制造与工程管理转型",
+      "summary": "Gene Haas拥有的车队于2016年参赛，以三地运营和外部技术合作建立组织。",
+      "sections": [
+        {
+          "title": "赛车的协作方式",
+          "text": "2024年F1报道描述Haas分别在美国、英国和意大利运营：底盘与Dallara合作，发动机及部分部件来自Ferrari，空气动力学由自身设计团队负责。这是当时的组织描述，不能不经核验套用于全部赛季。",
+          "sourceIds": [
+            "teams-20261023-haas-model"
+          ]
+        },
+        {
+          "title": "2024年管理层更替",
+          "text": "2024-01-10，Haas宣布Ayao Komatsu即日起接替离任的Guenther Steiner任领队。Komatsu自2016年起服务车队，最初任首席比赛工程师，后任工程总监；公告将竞技表现与组织效率列为新职责重点。",
+          "sourceIds": [
+            "teams-20261023-haas-komatsu"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "teams-20261023-haas-model",
+        "teams-20261023-haas-komatsu"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "organization": "source-reviewed",
+        "technical": "selected-records",
+        "finance": "pending",
+        "personnel": "selected-records"
+      }
+    },
+    {
+      "id": "profile-constructor-force-india",
+      "entityType": "constructor",
+      "entityId": "force-india",
+      "title": "印度力量：中游跃升与2018年财务危机",
+      "summary": "以Silverstone组织为基础，Force India在2016—2017年连续获车队第四，随后进入管理程序。",
+      "sections": [
+        {
+          "title": "技术与运营骨干",
+          "text": "Vijay Mallya于2008年接掌并改名Force India。Otmar Szafnauer于2009年加入，Bob Fernley负责副领队工作，Andrew Green主导技术，Andy Stevenson负责体育事务；这些人员构成了中游竞争期的重要班底。",
+          "sourceIds": [
+            "teams-20261023-force-india"
+          ]
+        },
+        {
+          "title": "危机日期与新实体",
+          "text": "车队于2018-07-27进入管理程序，随后由Lawrence Stroll领导的财团救助。人员、资产和工厂延续，并不表示旧参赛实体的积分被新实体继承；对价、债务和赛季注资仍须分别核验。",
+          "sourceIds": [
+            "teams-20261023-force-india"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "teams-20261023-force-india"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "organization": "source-reviewed",
+        "technical": "selected-records",
+        "finance": "selected-records",
+        "personnel": "selected-records"
+      }
+    },
+    {
+      "id": "profile-constructor-jordan",
+      "entityType": "constructor",
+      "entityId": "jordan",
+      "title": "乔丹：小团队设计与1990年代突破",
+      "summary": "Eddie Jordan将青年方程式经验带入F1，1991年的Jordan 191由少数工程师分工完成。",
+      "sections": [
+        {
+          "title": "191的三位设计者",
+          "text": "Gary Anderson回忆，1991年Jordan 191由他、Andrew Green与Mark Smith协作：Green负责悬架、传动与转向，Smith负责发动机安装与变速箱，Anderson负责复合材料底盘和空气动力学，同时彼此协助。",
+          "sourceIds": [
+            "teams-20261023-jordan"
+          ]
+        },
+        {
+          "title": "首胜与成本选择",
+          "text": "1991年车队首次参加F1并给予Michael Schumacher首秀机会；1998年Damon Hill在斯帕带来首胜。Anderson也回忆1992年Yamaha V12体积和可靠性困难，但发动机协议帮助小车队继续生存。",
+          "sourceIds": [
+            "teams-20261023-75",
+            "teams-20261023-jordan"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "teams-20261023-jordan",
+        "teams-20261023-75"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "organization": "source-reviewed",
+        "technical": "selected-records",
+        "finance": "pending",
+        "personnel": "selected-records"
+      }
+    },
+    {
+      "id": "profile-constructor-minardi",
+      "entityType": "constructor",
+      "entityId": "minardi",
+      "title": "米纳尔迪：法恩扎的独立车队与新人平台",
+      "summary": "Minardi以小规模组织长期参赛，2001年Paul Stoddart收购后继续保留意大利基地与品牌。",
+      "sections": [
+        {
+          "title": "资源有限的技术跃迁",
+          "text": "在F2年代，Minardi已尝试由铆接铝材转向碳纤维、Kevlar等复合结构。创办者的历史回顾记载，筹备F1时组织约22人，缺少足以承担全部成本的大额赞助。",
+          "sourceIds": [
+            "teams-20261023-minardi"
+          ]
+        },
+        {
+          "title": "2001年的收购与车手培养",
+          "text": "2001-01-30车队公告Paul Stoddart接替Gabriele Rumi任主席与领队，Gian Carlo Minardi继续任董事；意大利与英国设施计划并行。Alonso于2001年首秀，Webber于2002年澳大利亚站第五名成为著名时刻。",
+          "sourceIds": [
+            "teams-20261023-minardi-sale",
+            "teams-20261023-minardi-moments"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "teams-20261023-minardi",
+        "teams-20261023-minardi-sale",
+        "teams-20261023-minardi-moments"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "organization": "source-reviewed",
+        "technical": "selected-records",
+        "finance": "selected-records",
+        "personnel": "selected-records"
+      }
+    },
+    {
+      "id": "profile-constructor-toro-rosso",
+      "entityType": "constructor",
+      "entityId": "toro-rosso",
+      "title": "红牛二队：由共享设计走向独立底盘",
+      "summary": "Red Bull于2005年末购买Minardi，在法恩扎建立Toro Rosso，并把车手培养纳入组织目标。",
+      "sections": [
+        {
+          "title": "引擎与设计规则变化",
+          "text": "2006年车队使用受转速和进气限制的Cosworth V10，随后改用Ferrari发动机。2010年起不能继续采用共享设计，STR5成为车队首款完全自行设计制造的赛车。",
+          "sourceIds": [
+            "teams-20261023-toro-rosso"
+          ]
+        },
+        {
+          "title": "技术负责人及首胜",
+          "text": "Giorgio Ascanelli于2007—2012年任技术总监，参与独立制造能力建设。Sebastian Vettel在2008年蒙扎雨战从杆位夺冠，是Toro Rosso身份下的历史高点。",
+          "sourceIds": [
+            "teams-20261023-toro-rosso"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "teams-20261023-toro-rosso"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "organization": "source-reviewed",
+        "technical": "selected-records",
+        "finance": "pending",
+        "personnel": "selected-records"
+      }
+    },
+    {
+      "id": "profile-constructor-honda",
+      "entityType": "constructor",
+      "entityId": "honda",
+      "title": "本田：两段厂队生涯与经济环境影响",
+      "summary": "Honda作为F1底盘制造商的厂队经历，与其长时间发动机供应业务须分开理解。",
+      "sections": [
+        {
+          "title": "1960年代的自制赛车",
+          "text": "Honda于1964年以Ronnie Bucknum驾驶RA271参加F1；1965年改进的RA272由Richie Ginther带来墨西哥站首胜，1967年John Surtees在蒙扎再胜。发动机供应给其他底盘制造商的冠军不直接计为Honda底盘冠军。",
+          "sourceIds": [
+            "teams-20261023-honda-history"
+          ]
+        },
+        {
+          "title": "全资厂队与金融危机",
+          "text": "Honda确认2006年起以全资车队参赛。2008-12-05退出公告明确援引美国次贷问题、信贷危机和全球经济收缩，宣布出售车队；2009-03-06又公告全部股份已转给Ross Brawn。",
+          "sourceIds": [
+            "teams-20261023-honda-exit",
+            "teams-20261023-honda-sale"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "teams-20261023-honda-history",
+        "teams-20261023-honda-exit",
+        "teams-20261023-honda-sale"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "organization": "source-reviewed",
+        "technical": "selected-records",
+        "finance": "selected-records",
+        "personnel": "selected-records"
+      }
+    },
+    {
+      "id": "profile-constructor-bar",
+      "entityType": "constructor",
+      "entityId": "bar",
+      "title": "英美车队：联合开发走向Honda全资接管",
+      "summary": "BAR时期的股权、发动机供应与联合底盘开发是不同关系，2005年原始公告给出了清晰区分。",
+      "sections": [
+        {
+          "title": "从供应合同到联合开发",
+          "text": "Honda于2000年与BAR签订发动机供应及联合底盘开发协议，2001年延长合同并加强联合开发，2004年进一步续约。Honda参与开发不意味着当时已全资拥有车队。",
+          "sourceIds": [
+            "teams-20261023-honda-buy"
+          ]
+        },
+        {
+          "title": "2005年的控股公司结构",
+          "text": "2005-10-04公告时，BARH Ltd.由British American Tobacco持有55%、Honda持有45%；BARH为运营车队的B.A.R Honda GP Ltd.控股公司。公告拟在年底完成余股收购，2008年Honda公告回顾确认2006起为全资厂队。",
+          "sourceIds": [
+            "teams-20261023-honda-buy",
+            "teams-20261023-honda-exit"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "teams-20261023-honda-buy",
+        "teams-20261023-honda-exit"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "organization": "source-reviewed",
+        "technical": "selected-records",
+        "finance": "selected-records",
+        "personnel": "selected-records"
+      }
+    },
+    {
+      "id": "profile-constructor-tyrrell",
+      "entityType": "constructor",
+      "entityId": "tyrrell",
+      "title": "泰瑞尔：由私人参赛队到自造冠军底盘",
+      "summary": "Ken Tyrrell先经营Matra赛车，再建立自己的制造商身份；两类纪录需要分开呈现。",
+      "sections": [
+        {
+          "title": "自造车与冠军阶段",
+          "text": "Matra合作结束后，Tyrrell于1970年先用March过渡，再推出自己的底盘。Jackie Stewart以003赢得1971年双料冠军，并以006赢得1973年车手冠军。Matra阶段的胜利仍按Matra底盘记录。",
+          "sourceIds": [
+            "teams-20261023-tyrrell"
+          ]
+        },
+        {
+          "title": "六轮实验及退场",
+          "text": "Derek Gardner的P34在1976年瑞典站由Jody Scheckter与Patrick Depailler包揽前二，是六轮F1赛车的代表成果；专用小前轮的发展成为限制因素。1990年代后期的收购及BAR新组织需按参赛资格、资产和制造商分别追踪。",
+          "sourceIds": [
+            "teams-20261023-tyrrell"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "teams-20261023-tyrrell"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "organization": "source-reviewed",
+        "technical": "selected-records",
+        "finance": "pending",
+        "personnel": "selected-records"
+      }
+    },
+    {
+      "id": "profile-constructor-ligier",
+      "entityType": "constructor",
+      "entityId": "ligier",
+      "title": "利吉尔：法国厂队抱负与摩纳哥末次胜利",
+      "summary": "Guy Ligier在1976年以自身品牌参加F1，Laffite、Depailler、Pironi与Panis留下胜利纪录。",
+      "sections": [
+        {
+          "title": "资产、车手与首胜",
+          "text": "Guy Ligier收购Matra车队资产后于1976年进入F1。Jacques Laffite在第五场比赛比利时站登上领奖台，在当年意大利站取得杆位，并在1977年瑞典站赢得首胜。",
+          "sourceIds": [
+            "teams-20261023-ligier"
+          ]
+        },
+        {
+          "title": "最后胜利与所有权变化",
+          "text": "Guy Ligier本人于1992年离开F1管理。Olivier Panis于1996年摩纳哥站结束车队十五年的胜利等待；Alain Prost随后收购并于1997年更名。资产继承不等于统计时把Ligier与Prost合并为同一底盘品牌。",
+          "sourceIds": [
+            "teams-20261023-ligier"
+          ]
+        },
+        {
+          "title": "Mugen时期的技术合作",
+          "text": "Mugen确认1995—1996年为Ligier提供V10发动机，1996年JS43与Panis赢得摩纳哥站；这属于发动机供应关系，未据此推定股权关系。",
+          "sourceIds": [
+            "teams-20261023-footwork"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "teams-20261023-ligier",
+        "teams-20261023-footwork"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "organization": "source-reviewed",
+        "technical": "selected-records",
+        "finance": "pending",
+        "personnel": "selected-records"
+      }
+    },
+    {
+      "id": "profile-constructor-toleman",
+      "entityType": "constructor",
+      "entityId": "toleman",
+      "title": "托尔曼：涡轮时代的新人和工程人才平台",
+      "summary": "Ted Toleman的车队在五个F1赛季中留下Senna的首秀、三次领奖台和Fabi的杆位。",
+      "sections": [
+        {
+          "title": "Senna与工程班底",
+          "text": "1984年新秀Ayrton Senna在雨中的摩纳哥获得第二名，并在英国与葡萄牙再次登台。Rory Byrne与Pat Symonds也在这个组织开始各自的F1工程生涯。",
+          "sourceIds": [
+            "teams-20261023-toleman"
+          ]
+        },
+        {
+          "title": "杆位与品牌转移",
+          "text": "Teo Fabi于1985年德国站取得车队唯一杆位。经过五个F1赛季后，Toleman售予Benetton，1986赛季采用新名称；这里保留Toleman与Benetton各自的制造商纪录。",
+          "sourceIds": [
+            "teams-20261023-toleman"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "teams-20261023-toleman"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "organization": "source-reviewed",
+        "technical": "selected-records",
+        "finance": "pending",
+        "personnel": "selected-records"
+      }
+    },
+    {
+      "id": "profile-constructor-march",
+      "entityType": "constructor",
+      "entityId": "march",
+      "title": "马奇：客户赛车制造与多级别扩张",
+      "summary": "March由四位合伙人在1969年建立，1970年的701兼供厂队及私人客户使用。",
+      "sections": [
+        {
+          "title": "四位合伙人与701",
+          "text": "Max Mosley、Robin Herd、Alan Rees与Graham Coaker共同创办March，名称取自各人姓名。1970年南非站，Jackie Stewart与Chris Amon驾驶March 701占据前两位发车格，展示了客户底盘业务的竞争力。",
+          "sourceIds": [
+            "teams-20261023-march"
+          ]
+        },
+        {
+          "title": "业务与人员的外溢",
+          "text": "March同时制造F2、F3、Formula Ford及Can-Am赛车，后来还制造Indy赛车。Herd负责设计，Mosley在经营与对外事务上发挥作用，并逐渐进入F1治理领域；多级别业务规模不宜直接当作F1车队预算。",
+          "sourceIds": [
+            "teams-20261023-march"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "teams-20261023-march"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "organization": "source-reviewed",
+        "technical": "selected-records",
+        "finance": "pending",
+        "personnel": "selected-records"
+      }
+    },
+    {
+      "id": "profile-constructor-surtees",
+      "entityType": "constructor",
+      "entityId": "surtees",
+      "title": "瑟蒂斯：世界冠军车手的造车事业",
+      "summary": "John Surtees经营自己的F1车队，但工程、资金与健康问题限制了长期竞争力。",
+      "sections": [
+        {
+          "title": "1970年从客户车过渡",
+          "text": "首款TS7开发慢于预期，John Surtees在1970年初先购买并驾驶前McLaren厂队M7C参赛，随后才投入自制底盘。参赛组织名称与当场使用底盘必须分别登记。",
+          "sourceIds": [
+            "teams-20261023-surtees-mclaren"
+          ]
+        },
+        {
+          "title": "领奖台与经营压力",
+          "text": "车队九个F1赛季的最佳结果为Mike Hailwood的一次第二名和一次第三名。John Surtees把精力投入赛车性能和筹资，但健康与经营困难加剧，最终于1978年离开F1。",
+          "sourceIds": [
+            "teams-20261023-surtees-f1"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "teams-20261023-surtees-mclaren",
+        "teams-20261023-surtees-f1"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "organization": "source-reviewed",
+        "technical": "selected-records",
+        "finance": "pending",
+        "personnel": "selected-records"
+      }
+    },
+    {
+      "id": "profile-constructor-hesketh",
+      "entityType": "constructor",
+      "entityId": "hesketh",
+      "title": "赫斯基：狂放形象背后的工程团队",
+      "summary": "Lord Hesketh、Anthony Horsley与Harvey Postlethwaite支持James Hunt，以308系列挑战传统强队。",
+      "sections": [
+        {
+          "title": "308的技术与成绩",
+          "text": "Postlethwaite设计的308于1974年投入比赛，Hunt赢得当年的Silverstone International Trophy非锦标赛，以及1975年荷兰大奖赛。308C继续追求更低重心、较小迎风面积与轻量化。",
+          "sourceIds": [
+            "teams-20261023-hesketh-cars"
+          ]
+        },
+        {
+          "title": "赞助不足与组织延续",
+          "text": "车队历史回顾记载，1975-11-14未能找到所需赞助后，Lord Hesketh结束原有支持，Hunt转去McLaren；Horsley后来用赞助资金继续以Hesketh名称参赛。因此1975年撤资与品牌最后参赛年份并不相同。",
+          "sourceIds": [
+            "teams-20261023-hesketh"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "teams-20261023-hesketh-cars",
+        "teams-20261023-hesketh"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "organization": "source-reviewed",
+        "technical": "selected-records",
+        "finance": "selected-records",
+        "personnel": "selected-records"
+      }
+    },
+    {
+      "id": "profile-constructor-prost",
+      "entityType": "constructor",
+      "entityId": "prost",
+      "title": "普罗斯特：四届冠军转为车队老板",
+      "summary": "Alain Prost收购Ligier后于1997年启用Prost Grand Prix名称，经营到2001赛季结束。",
+      "sections": [
+        {
+          "title": "接管与更名",
+          "text": "Alain Prost在退役后做过电视评论、McLaren顾问与测试工作，1997年购买Ligier并建立Prost Grand Prix。该阶段是车队所有者经历，应与他作为车手取得的四个世界冠军区分。",
+          "sourceIds": [
+            "teams-20261023-prost"
+          ]
+        },
+        {
+          "title": "经营结束与资料边界",
+          "text": "F1官方传记将车队困境描述为政治与财务问题交织，并记载其在2001年后结束运作。逐年债务、股东注资、赞助金额及技术岗位完整任期仍待原始公司或司法文件逐项复核。",
+          "sourceIds": [
+            "teams-20261023-prost"
+          ]
+        },
+        {
+          "title": "1997年的发动机与轮胎",
+          "text": "Mugen原厂历史确认1997年为Prost供应发动机，车队使用Bridgestone轮胎，阵容包括Panis、Trulli与中野信治。次年Prost与使用Peugeot发动机的Jordan交换动力伙伴。",
+          "sourceIds": [
+            "teams-20261023-footwork"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "teams-20261023-prost",
+        "teams-20261023-footwork"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "organization": "source-reviewed",
+        "technical": "selected-records",
+        "finance": "pending",
+        "personnel": "selected-records"
+      }
+    },
+    {
+      "id": "profile-constructor-shadow",
+      "entityType": "constructor",
+      "entityId": "shadow",
+      "title": "影子：由Can-Am团队进入F1",
+      "summary": "Don Nichols组织的Shadow在1973年进入F1，其早期设计由Tony Southgate主持。",
+      "sections": [
+        {
+          "title": "DN1项目的组建",
+          "text": "Tony Southgate回忆1972年10月加入时，F1项目以Don Nichols、Jackie Oliver、Alan Rees和他本人等小组为起点；Oliver推动在英国建立F1车队。这里采用参与设计者的项目回忆，不将其视作完整公司财务档案。",
+          "sourceIds": [
+            "teams-20261023-shadow"
+          ]
+        },
+        {
+          "title": "制造与技术人员",
+          "text": "Southgate记载，Grant Warwick与Roger Silman负责制造团队，Richard Wilshire担任采购。早期Shadow体现了跨大西洋组织、英国工程制造与Can-Am背景的结合；完整人员任期仍有待劳动或车队公告补证。",
+          "sourceIds": [
+            "teams-20261023-shadow"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "teams-20261023-shadow"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "organization": "source-reviewed",
+        "technical": "selected-records",
+        "finance": "pending",
+        "personnel": "selected-records"
+      }
+    },
+    {
+      "id": "profile-constructor-arrows",
+      "entityType": "constructor",
+      "entityId": "arrows",
+      "title": "飞箭：Shadow人员分流与Walkinshaw时期",
+      "summary": "Jackie Oliver等人从Shadow转出创立Arrows，1990年代再经历Tom Walkinshaw接掌。",
+      "sections": [
+        {
+          "title": "创办人员的来源",
+          "text": "McLaren的Jackie Oliver历史档案记载，他在Shadow转做管理后，于1978年与一批Shadow人员离开并创立Arrows，后来把车队出售给Tom Walkinshaw。此关系属于人员与业务分流，不把Shadow成绩计入Arrows。",
+          "sourceIds": [
+            "teams-20261023-arrows"
+          ]
+        },
+        {
+          "title": "1997年车手计划",
+          "text": "TWR Arrows于1996-09-27公告Damon Hill加盟1997赛季，稿中记录Hill与Walkinshaw在Leafield技术中心达成协议。公告披露竞技目标，没有披露车手薪酬、收购价格或年度投入，本档案不补造这些金额。",
+          "sourceIds": [
+            "teams-20261023-arrows-hill"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "teams-20261023-arrows",
+        "teams-20261023-arrows-hill"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "organization": "source-reviewed",
+        "technical": "pending",
+        "finance": "pending",
+        "personnel": "selected-records"
+      }
+    },
+    {
+      "id": "profile-constructor-ags",
+      "entityType": "constructor",
+      "entityId": "ags",
+      "title": "AGS：由贡法龙小队到赛车培训与历史维护",
+      "summary": "Henri Julien创办的法国赛车组织进入F1后，继续以培训和历史赛车业务保存其遗产。",
+      "sections": [
+        {
+          "title": "创办与后续经营",
+          "text": "AGS全称Automobiles Gonfaronnaises Sportives，由Henri Julien创办，总部位于Gonfaron。品牌历史页把F1参赛和后来的F1驾驶培训分开描述；训练用车与历史参赛成绩不能混算。",
+          "sourceIds": [
+            "teams-20261023-ags"
+          ]
+        },
+        {
+          "title": "2019年后的历史业务",
+          "text": "Willy Collignon于2019年8月接掌并推动重建历史赛车，品牌列举了Tarquini使用过的JH25与JH24。原始逐年公司账目和完整工程人员任期尚未在本轮找到。",
+          "sourceIds": [
+            "teams-20261023-ags"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "teams-20261023-ags"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "organization": "source-reviewed",
+        "technical": "pending",
+        "finance": "pending",
+        "personnel": "selected-records"
+      }
+    },
+    {
+      "id": "profile-constructor-ats-wheels",
+      "entityType": "constructor",
+      "entityId": "ats-wheels",
+      "title": "ATS轮毂车队：德国制造商的F1尝试",
+      "summary": "Günter Schmid创办的ATS轮毂品牌在1977—1984年运营F1车队。",
+      "sections": [
+        {
+          "title": "轮毂企业与赛车品牌",
+          "text": "ATS为Auto Technisches Spezialzubehör的缩写，起源于Bad Dürkheim的铝合金轮毂企业。品牌档案记载1970年开始采用低压铸造工艺；这是企业制造技术，不能等同于F1底盘结构。",
+          "sourceIds": [
+            "teams-20261023-ats-wheels"
+          ]
+        },
+        {
+          "title": "身份辨识",
+          "text": "官网确认1977—1984年的F1活动，并提到Hans-Joachim Stuck和Gerhard Berger。本档案使用ats-wheels稳定ID，避免与1963年意大利Automobili Turismo e Sport车队ats混同。",
+          "sourceIds": [
+            "teams-20261023-ats-wheels"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "teams-20261023-ats-wheels"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "organization": "source-reviewed",
+        "technical": "pending",
+        "finance": "pending",
+        "personnel": "selected-records"
+      }
+    },
+    {
+      "id": "profile-constructor-coloni",
+      "entityType": "constructor",
+      "entityId": "coloni",
+      "title": "科洛尼：预排位与小团队的资源瓶颈",
+      "summary": "Tarquini与Raphanel的本人回忆展示了Coloni在1980年代末有限资金、维修人数与开发周期的现实。",
+      "sections": [
+        {
+          "title": "重量、零件和制造",
+          "text": "Tarquini回忆1988年赛车明显超重，底盘和变速箱由小团队自行开发制造，季末部件寿命也成问题。这里采用其经验描述，不将回忆中的重量和预算估计当作工程称重或审计数字。",
+          "sourceIds": [
+            "teams-20261023-coloni-interview"
+          ]
+        },
+        {
+          "title": "车手、赞助与C3",
+          "text": "Raphanel回忆1989年La Cinq赞助、新车延误与仅四名维修工的比赛经历；C3在加拿大才投入。预排位出局与实际正赛出场必须分列，不能把报过名的比赛全部记作正赛发车。",
+          "sourceIds": [
+            "teams-20261023-coloni-interview"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "teams-20261023-coloni-interview"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "organization": "source-reviewed",
+        "technical": "selected-records",
+        "finance": "pending",
+        "personnel": "selected-records"
+      }
+    },
+    {
+      "id": "profile-constructor-connaught",
+      "entityType": "constructor",
+      "entityId": "connaught",
+      "title": "康诺特：私人投资支持的英国突破",
+      "summary": "Kenneth McAlpine的投入支持Rodney Clarke与Mike Oliver，把Surrey工坊发展成大奖赛制造商。",
+      "sections": [
+        {
+          "title": "组织与车型",
+          "text": "McAlpine于1948年作为董事加入并资助Continental Cars。Connaught A型是F2赛车，1954新F1规则后开发的B型改用Alta发动机与流线型车身，并于1955年投入比赛。",
+          "sourceIds": [
+            "teams-20261023-connaught"
+          ]
+        },
+        {
+          "title": "1955年的重要胜利",
+          "text": "Tony Brooks在1955年Siracusa大奖赛驾驶B型击败Maserati。该赛事属于非锦标赛，历史意义很大，但不能计入世锦赛分站胜利；BRDC也将这段成就与McAlpine的资金支持相联系。",
+          "sourceIds": [
+            "teams-20261023-connaught"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "teams-20261023-connaught"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "organization": "source-reviewed",
+        "technical": "selected-records",
+        "finance": "pending",
+        "personnel": "selected-records"
+      }
+    },
+    {
+      "id": "profile-constructor-dallara",
+      "entityType": "constructor",
+      "entityId": "dallara",
+      "title": "达拉拉：为Scuderia Italia开发F1底盘",
+      "summary": "Dallara负责设计制造、BMS Scuderia Italia负责参赛运营，两种身份应分别登记。",
+      "sections": [
+        {
+          "title": "1987决定与1988起步",
+          "text": "BMS于1987年夏决定进军F1，Giuseppe Lucchini、Vittorio Palazzani与Gian Paolo Dallara的合作推动项目。1988年由Alex Caffi驾驶单车参赛，初期用F3000车过渡，San Marino起使用F188。",
+          "sourceIds": [
+            "teams-20261023-dallara"
+          ]
+        },
+        {
+          "title": "技术与运营经验",
+          "text": "BMS的官方回顾把这段经历描述为Dallara积累技术经验、Scuderia Italia积累组织与管理经验的过程。两者的整家公司业务、F1车队成本和后续其他级别赛事收入不混作同一口径。",
+          "sourceIds": [
+            "teams-20261023-dallara"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "teams-20261023-dallara"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "organization": "source-reviewed",
+        "technical": "selected-records",
+        "finance": "pending",
+        "personnel": "selected-records"
+      }
+    },
+    {
+      "id": "profile-constructor-ensign",
+      "entityType": "constructor",
+      "entityId": "ensign",
+      "title": "恩赛因：莫·纳恩的独立制造事业",
+      "summary": "Mo Nunn从F3赛车制造转向F1，依靠少数人员与有限资金维持独立车队。",
+      "sections": [
+        {
+          "title": "由车手转向造车",
+          "text": "Nunn回忆在Lotus F3车手生涯后开始自己设计赛车，1971年以四人制造F3客户车；与Rikky von Opel合作促成1973年进入F1。F3销量属于其本人回忆，本页不把它转算F1收入。",
+          "sourceIds": [
+            "teams-20261023-ensign"
+          ]
+        },
+        {
+          "title": "车手经验与生存压力",
+          "text": "Derek Daly回忆1978—1979年为Nunn驾驶时，团队经常遭遇现金短缺，1978加拿大站第六带来的参赛旅行费用资格非常重要。该叙述说明资金压力，不提供未经公司文件确认的年度亏损总额。",
+          "sourceIds": [
+            "teams-20261023-ensign"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "teams-20261023-ensign"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "organization": "source-reviewed",
+        "technical": "selected-records",
+        "finance": "pending",
+        "personnel": "selected-records"
+      }
+    },
+    {
+      "id": "profile-constructor-fittipaldi",
+      "entityType": "constructor",
+      "entityId": "fittipaldi",
+      "title": "菲蒂帕尔迪车队：家庭事业与巴西赞助",
+      "summary": "Wilson与Emerson Fittipaldi的合作把巴西资本和家族赛车经验带入F1。",
+      "sections": [
+        {
+          "title": "冠军车手转入家族团队",
+          "text": "Emerson在1975年仍获年度亚军，随后离开McLaren加入哥哥Wilson的车队。Copersucar的巴西糖业资金是项目的重要基础，亲情和代表巴西的愿望也是官方传记列出的动机。",
+          "sourceIds": [
+            "teams-20261023-fittipaldi"
+          ]
+        },
+        {
+          "title": "赞助不足与1982年终结",
+          "text": "1980年使用Fittipaldi Automotive名称后，竞争力与赞助问题仍未解决。Emerson停止驾驶转而管理和筹资，车队最终于1982年结束。完整赞助到账、股东贷款和欠款金额仍待财务原件。",
+          "sourceIds": [
+            "teams-20261023-fittipaldi"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "teams-20261023-fittipaldi"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "organization": "source-reviewed",
+        "technical": "pending",
+        "finance": "pending",
+        "personnel": "selected-records"
+      }
+    },
+    {
+      "id": "profile-constructor-footwork",
+      "entityType": "constructor",
+      "entityId": "footwork",
+      "title": "福特沃克：Mugen进入F1的首个供应对象",
+      "summary": "Footwork时期与Arrows组织相连，发动机合作是1992—1993年档案的重要技术节点。",
+      "sections": [
+        {
+          "title": "Honda基础与Mugen开发",
+          "text": "Mugen官方历史确认，1992—1993年向Footwork供应发动机。首款MF351H以Honda RA101E为基础，采用3.5升自然吸气V10；供应商强调车身总体平衡、驾驶性和扭矩。",
+          "sourceIds": [
+            "teams-20261023-footwork"
+          ]
+        },
+        {
+          "title": "供应关系与制造商身份",
+          "text": "Mugen提供动力并不使Footwork成为Honda厂队。该技术来源需要与Footwork底盘、参赛组织及Arrows名称沿革分别展示；本轮未取得能够确证全部股权交割和逐年注资的原始文件。",
+          "sourceIds": [
+            "teams-20261023-footwork"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "teams-20261023-footwork"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "organization": "source-reviewed",
+        "technical": "selected-records",
+        "finance": "pending",
+        "personnel": "pending"
+      }
+    },
+    {
+      "id": "profile-constructor-gordini",
+      "entityType": "constructor",
+      "entityId": "gordini",
+      "title": "戈尔迪尼：独立工坊与竞争资金的循环",
+      "summary": "Amédée Gordini同时参与单座赛车和跑车制造，有限资源影响了工程开发的持续性。",
+      "sections": [
+        {
+          "title": "大奖赛车的实物档案",
+          "text": "法国汽车博物馆研究报告记载，Amédée Gordini曾把1952年Type 16大奖赛车赠予Henri Malartre，后进入里昂汽车博物馆体系。实物档案帮助识别车型，但单件藏品经历不能替代所有参赛车的完整底盘谱系。",
+          "sourceIds": [
+            "teams-20261023-gordini-museum"
+          ]
+        },
+        {
+          "title": "工坊的经营压力",
+          "text": "Schlumpf藏馆对1953年26 S跑车的说明记载，Gordini不断在筹资、开发新车和立刻取得成绩之间挣扎。26 S属于跑车，本页只用其说明同一工坊的背景，不把跑车预算或成绩移入F1统计。",
+          "sourceIds": [
+            "teams-20261023-gordini"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "teams-20261023-gordini-museum",
+        "teams-20261023-gordini"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "organization": "source-reviewed",
+        "technical": "pending",
+        "finance": "pending",
+        "personnel": "selected-records"
+      }
+    },
+    {
+      "id": "profile-constructor-hwm",
+      "entityType": "constructor",
+      "entityId": "hwm",
+      "title": "HWM：靠出场费周转的英国赛车工坊",
+      "summary": "John Heath与George Abecassis经营的Hersham and Walton Motors以Alta动力赛车在欧洲密集参赛。",
+      "sections": [
+        {
+          "title": "1950年的欧洲行程",
+          "text": "HWM官方历史记载，Heath为1950年准备三辆可兼顾F2与跑车赛事的Alta动力赛车，以此前赛事出场费支持下场比赛；另造客户车筹资。该商业方式与现代赞助、奖金分成制度不同。",
+          "sourceIds": [
+            "teams-20261023-hwm"
+          ]
+        },
+        {
+          "title": "工程与维修人员",
+          "text": "赛车使用四缸Alta发动机和独立悬架；年轻Stirling Moss是阵容成员。Alfons Koveleski后来以Alf Francis之名成为著名技师，他和少数机械师承担运输、维修与备赛。",
+          "sourceIds": [
+            "teams-20261023-hwm"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "teams-20261023-hwm"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "organization": "source-reviewed",
+        "technical": "selected-records",
+        "finance": "pending",
+        "personnel": "selected-records"
+      }
+    },
+    {
+      "id": "profile-constructor-jaguar",
+      "entityType": "constructor",
+      "entityId": "jaguar",
+      "title": "捷豹：Ford品牌车队与2004年出售",
+      "summary": "Stewart组织于2000赛季采用Jaguar品牌，五个赛季后由Red Bull收购。",
+      "sections": [
+        {
+          "title": "Ford时期的阵容",
+          "text": "Ford历史资料列出2000年的Eddie Irvine与Johnny Herbert，及2004年的Mark Webber与Christian Klien。品牌、母集团和F1参赛组织需要分开，不能把Jaguar道路车部门财务直接写作车队数据。",
+          "sourceIds": [
+            "teams-20261023-jaguar-ford"
+          ]
+        },
+        {
+          "title": "出售日期与保密对价",
+          "text": "Red Bull于2004-11-15发布原始公告，确认购买Jaguar Racing并将在2005年使用Cosworth发动机。公告明确交易价格保密；因此本档案不将传闻中的象征性买价列为已披露事实。",
+          "sourceIds": [
+            "teams-20261023-jaguar-sale"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "teams-20261023-jaguar-ford",
+        "teams-20261023-jaguar-sale"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "organization": "source-reviewed",
+        "technical": "selected-records",
+        "finance": "selected-records",
+        "personnel": "selected-records"
+      }
+    },
+    {
+      "id": "profile-constructor-larrousse",
+      "entityType": "constructor",
+      "entityId": "larrousse",
+      "title": "拉鲁斯：参赛组织与底盘伙伴的变化",
+      "summary": "Gérard Larrousse经营的F1项目涉及Lola及后来不同底盘身份，不能只按组织名称合并成绩。",
+      "sections": [
+        {
+          "title": "Lola合作的历史背景",
+          "text": "Lola创办人Eric Broadley在1989年访谈中描述，早期F1项目多为受委托设计，之后才与Gérard Larrousse建立更紧密合作，并使用Lamborghini V12。该时期的Lola底盘成绩仍归Lola制造商。",
+          "sourceIds": [
+            "teams-20261023-larrousse-broadley"
+          ]
+        },
+        {
+          "title": "档案的身份边界",
+          "text": "Larrousse为参赛经营组织，底盘供应和品牌随后变化。本页保留larrousse独立ID，早期由Lola制造的赛车并不因同一经营者而回填到Larrousse底盘的冠军、积分或出场统计。",
+          "sourceIds": [
+            "teams-20261023-larrousse-broadley",
+            "teams-20261023-lola"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "teams-20261023-larrousse-broadley",
+        "teams-20261023-lola"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "organization": "source-reviewed",
+        "technical": "selected-records",
+        "finance": "pending",
+        "personnel": "selected-records"
+      }
+    },
+    {
+      "id": "profile-constructor-lola",
+      "entityType": "constructor",
+      "entityId": "lola",
+      "title": "罗拉：客户底盘制造商的多段F1经历",
+      "summary": "Eric Broadley的Lola通过受委托的底盘项目参与F1，不能把每个客户车队当成同一参赛实体。",
+      "sections": [
+        {
+          "title": "1962年的Mk4",
+          "text": "Reg Parnell经营的Bowmaker Yeoman委托Lola制造Mk4，由John Surtees与Roy Salvadori驾驶；最初用四缸Climax，后来换V8。Surtees取得荷兰站杆位以及英国、德国站亚军。",
+          "sourceIds": [
+            "teams-20261023-lola"
+          ]
+        },
+        {
+          "title": "Honda与Hill合作",
+          "text": "1967年Lola改造T90基础供Honda V12使用，官方名称为Honda RA300；1968年继续合作RA301，1974年又为Graham Hill提供T370。合作设计和实际底盘制造商名称在统计中必须逐场辨识。",
+          "sourceIds": [
+            "teams-20261023-lola"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "teams-20261023-lola"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "organization": "source-reviewed",
+        "technical": "selected-records",
+        "finance": "pending",
+        "personnel": "selected-records"
+      }
+    },
+    {
+      "id": "profile-constructor-maserati",
+      "entityType": "constructor",
+      "entityId": "maserati",
+      "title": "玛莎拉蒂：250F与方吉奥的冠军时代",
+      "summary": "250F是1950年代经典大奖赛车，方吉奥在1957年德国站的追击成为品牌历史核心场景。",
+      "sections": [
+        {
+          "title": "250F的起点",
+          "text": "Maserati品牌档案记载，250F于1953年末准备完成，1954年阿根廷站由Juan Manuel Fangio赢得该车型首胜。车型首秀不等同于Maserati品牌首次参加世界锦标赛。",
+          "sourceIds": [
+            "teams-20261023-maserati"
+          ]
+        },
+        {
+          "title": "1957年纽博格林",
+          "text": "方吉奥在德国站进站受阻后追赶对手并获胜，赢得1957年车手冠军。不同来源会把停车静止时间、延误和相对差距混称“进站时间”，本摘要不把宣传回顾中的时间直接纳入进站实测表。",
+          "sourceIds": [
+            "teams-20261023-maserati"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "teams-20261023-maserati"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "organization": "source-reviewed",
+        "technical": "selected-records",
+        "finance": "pending",
+        "personnel": "selected-records"
+      }
+    },
+    {
+      "id": "profile-constructor-osella",
+      "entityType": "constructor",
+      "entityId": "osella",
+      "title": "奥塞拉：车手赞助、测试不足与小队生存",
+      "summary": "车手本人回忆展示了Osella在1980年代对赞助的依赖，以及有限测试对比赛准备的影响。",
+      "sections": [
+        {
+          "title": "1981年FA1B的驾驶经验",
+          "text": "Miguel Angel Guerra回忆，从F2测试转入Osella F1时，季前只进行少量直线系统检查；他认为FA1B的地面效应与车高调校没有充分发挥。该描述是车手回忆，不是完整工程缺陷判定。",
+          "sourceIds": [
+            "teams-20261023-osella-guerra"
+          ]
+        },
+        {
+          "title": "1986年的合同与赞助",
+          "text": "Allen Berg记述，接替转往Arrows的Christian Danner后，他在1986年以自筹赞助加入Osella。缺少测试和持续拖欠的赞助造成压力，Monza一站由有该站赞助的Alex Caffi替换，随后Berg回归。",
+          "sourceIds": [
+            "teams-20261023-osella-berg"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "teams-20261023-osella-guerra",
+        "teams-20261023-osella-berg"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "organization": "source-reviewed",
+        "technical": "selected-records",
+        "finance": "pending",
+        "personnel": "selected-records"
+      }
+    },
+    {
+      "id": "profile-constructor-porsche",
+      "entityType": "constructor",
+      "entityId": "porsche",
+      "title": "保时捷：804型的车厂自制F1项目",
+      "summary": "1962年Porsche 804以水平对置八缸发动机和轻量化结构取得法国大奖赛胜利。",
+      "sections": [
+        {
+          "title": "804技术档案",
+          "text": "Porsche Museum记录804使用1494cc水平对置八缸发动机，钢管车架配铝车身，双叉臂、扭杆弹簧与内置减震器，并首次在Porsche赛车上采用四轮盘式制动。车型参数按该馆藏规格理解，不能推断每场比赛相同。",
+          "sourceIds": [
+            "teams-20261023-porsche"
+          ]
+        },
+        {
+          "title": "世锦赛与非锦标赛分开",
+          "text": "Dan Gurney驾驶804赢得1962年法国大奖赛，也在Stuttgart的Solitude赛事获胜。后者为非锦标赛，不与世锦赛分站胜场相加；后来的TAG-Porsche等发动机供应成绩另列。",
+          "sourceIds": [
+            "teams-20261023-porsche"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "teams-20261023-porsche"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "organization": "source-reviewed",
+        "technical": "selected-records",
+        "finance": "pending",
+        "personnel": "selected-records"
+      }
+    },
+    {
+      "id": "profile-constructor-simtek",
+      "entityType": "constructor",
+      "entityId": "simtek",
+      "title": "辛泰克：工程咨询转为自行参赛",
+      "summary": "Nick Wirth在多项受委托F1项目未能稳定落地后，推动Simtek于1994年自行参赛。",
+      "sections": [
+        {
+          "title": "咨询设计与参赛车队",
+          "text": "Wirth本人回忆，团队曾为Ligier工作并开发未成行的BMW项目，相关设计后来交给Andrea Moda；另一Bravo项目也停止。Simtek的设计业务经历不等于这些参赛者是同一个法律实体。",
+          "sourceIds": [
+            "teams-20261023-simtek"
+          ]
+        },
+        {
+          "title": "1994年与生存困境",
+          "text": "1993年与David、Jack Brabham接触后，Wirth推进自有车队。Roland Ratzenberger在1994-04-30伊莫拉排位赛遇难，组织继续面对竞技与筹资困难，并在翌年结束F1参赛。事故责任须另据调查文件讨论。",
+          "sourceIds": [
+            "teams-20261023-simtek"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "teams-20261023-simtek"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "organization": "source-reviewed",
+        "technical": "selected-records",
+        "finance": "pending",
+        "personnel": "selected-records"
+      }
+    },
+    {
+      "id": "profile-constructor-super-aguri",
+      "entityType": "constructor",
+      "entityId": "super-aguri",
+      "title": "超级亚久里：Honda支持与未成的独立经营",
+      "summary": "Aguri Suzuki的车队获得Honda技术和资金支持，但在2008年融资失败后退出。",
+      "sections": [
+        {
+          "title": "SA08的合作技术",
+          "text": "Honda历史档案记录SA08结合RA107基础和RA108后段，使用RA808E发动机。技术总监Mark Preston计划进一步更新，但资金及测试条件制约进度；这一技术合作不等于Honda拥有车队全部股权。",
+          "sourceIds": [
+            "teams-20261023-super-aguri-car"
+          ]
+        },
+        {
+          "title": "2008-05-06退出公告",
+          "text": "Honda原始声明确认自2005年建队起提供发动机和资金支持，并参与寻找伙伴；Magma及其资金方退出谈判后，Aguri Suzuki表示无法建立独立经营基础并决定退出。金额未在此公告披露。",
+          "sourceIds": [
+            "teams-20261023-super-aguri-exit"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "teams-20261023-super-aguri-car",
+        "teams-20261023-super-aguri-exit"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "organization": "source-reviewed",
+        "technical": "selected-records",
+        "finance": "selected-records",
+        "personnel": "selected-records"
+      }
+    },
+    {
+      "id": "profile-constructor-talbot-lago",
+      "entityType": "constructor",
+      "entityId": "talbot-lago",
+      "title": "塔尔博-拉戈：战后大奖赛与私人客户",
+      "summary": "T26C延续战后大排量自然吸气大奖赛车路线，厂队和私人车主共同构成参赛史。",
+      "sections": [
+        {
+          "title": "T26C的技术与投用",
+          "text": "Schlumpf馆藏档案记录T26C采用4.5升直列六缸发动机，1948年开始参加大奖赛。世锦赛创立以前的比赛属于大奖赛前史，不能只因车型后来参加F1而追称为世界锦标赛。",
+          "sourceIds": [
+            "teams-20261023-talbot-lago"
+          ]
+        },
+        {
+          "title": "车主和赛车的流转",
+          "text": "馆藏底盘110009由Raymond Sommer于1949年购买，后来由其遗孀转售Yves Giraud-Cabantous。单车产权、实际参赛队与底盘品牌是不同字段，这类材料用于追踪赛车，不作为集团所有权或车队融资数字。",
+          "sourceIds": [
+            "teams-20261023-talbot-lago"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "teams-20261023-talbot-lago"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "organization": "source-reviewed",
+        "technical": "selected-records",
+        "finance": "pending",
+        "personnel": "selected-records"
+      }
+    },
+    {
+      "id": "profile-constructor-veritas",
+      "entityType": "constructor",
+      "entityId": "veritas",
+      "title": "维里塔斯：战后德国赛车企业与BMW渊源",
+      "summary": "Ernst Loof由BMW赛车工作转向独立制造，Veritas以战前BMW技术为基础发展。",
+      "sections": [
+        {
+          "title": "技术基础与创办者",
+          "text": "BMW历史资料确认，前赛车工程师Ernst Loof战后建立Veritas，采用战前BMW 328技术开发跑车。BMW官方认可的历史俱乐部资料记载企业于1947年成立。跑车具体参数不回填到Meteor等单座赛车。",
+          "sourceIds": [
+            "teams-20261023-veritas",
+            "teams-20261023-veritas-club"
+          ]
+        },
+        {
+          "title": "停止生产与人员转移",
+          "text": "Veritas停止自身生产后，BMW收购相关业务，并让Loof负责纽博格林的研究开发分支。公司并购与工程师转职可建立关联，但不把Veritas的历史参赛成绩转记给BMW底盘。",
+          "sourceIds": [
+            "teams-20261023-veritas"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "teams-20261023-veritas",
+        "teams-20261023-veritas-club"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "organization": "source-reviewed",
+        "technical": "pending",
+        "finance": "pending",
+        "personnel": "selected-records"
+      }
+    },
+    {
+      "id": "profile-constructor-zakspeed",
+      "entityType": "constructor",
+      "entityId": "zakspeed",
+      "title": "扎克斯皮德：德国独立制造商的F1挑战",
+      "summary": "Erich Zakowski于1968年建立Zakspeed，在房车成就后挑战F1的自制赛车项目。",
+      "sections": [
+        {
+          "title": "从房车到自制F1赛车",
+          "text": "品牌官方回顾将Escort、Capri等房车项目与1980年代F1计划相连，强调独立开发完整赛车。其跨级别总胜场和冠军数不能直接作为F1成绩，也不采用宣传性“只有某两家做到”的横向比较。",
+          "sourceIds": [
+            "teams-20261023-zakspeed"
+          ]
+        },
+        {
+          "title": "保留技术与财务缺口",
+          "text": "本批确认创办者及自制工程路线；逐年引擎投入、赞助合同、关键技术岗位任期尚需原始项目档案。F1赛事统计由逐场底库展示，后来的GT和历史赛车业务另作组织背景。",
+          "sourceIds": [
+            "teams-20261023-zakspeed"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "teams-20261023-zakspeed"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "organization": "source-reviewed",
+        "technical": "selected-records",
+        "finance": "pending",
+        "personnel": "selected-records"
+      }
+    }
+  ],
+  "personnel": [
+    {
+      "id": "komatsu-haas-principal",
+      "name": "Ayao Komatsu",
+      "role": "领队／Team Principal",
+      "constructorId": "haas",
+      "from": "2024-01-10",
+      "datePrecision": "day",
+      "announcementDate": "2024-01-10",
+      "effectiveDate": "2024-01-10",
+      "summary": "由工程总监升任领队，公告即日起生效；后续完整任期另行记录，不把检索日当作离任日。",
+      "sourceIds": [
+        "teams-20261023-haas-komatsu"
+      ],
+      "verifiedAt": "2026-10-23",
+      "recordType": "tenure"
+    },
+    {
+      "id": "haas-steiner-departure-2024",
+      "name": "Guenther Steiner",
+      "role": "领队离任事件",
+      "constructorId": "haas",
+      "from": "2024-01-10",
+      "to": "2024-01-10",
+      "datePrecision": "day",
+      "announcementDate": "2024-01-10",
+      "effectiveDate": "2024-01-10",
+      "summary": "Haas公告即日起离开组织；本记录只表示离任事件，不重复推断完整入职日期。",
+      "sourceIds": [
+        "teams-20261023-haas-komatsu"
+      ],
+      "verifiedAt": "2026-10-23",
+      "recordType": "milestone"
+    },
+    {
+      "id": "toro-rosso-ascanelli-technical-2007",
+      "name": "Giorgio Ascanelli",
+      "role": "技术总监",
+      "constructorId": "toro-rosso",
+      "from": "2007",
+      "to": "2012",
+      "datePrecision": "year",
+      "summary": "参与2008蒙扎胜利及2010独立底盘制造转型；来源只确认年份，不补造具体到离任日。",
+      "sourceIds": [
+        "teams-20261023-toro-rosso"
+      ],
+      "verifiedAt": "2026-10-23",
+      "recordType": "tenure"
+    },
+    {
+      "id": "jordan-green-191-project",
+      "name": "Andrew Green",
+      "role": "Jordan 191悬架、传动与转向设计",
+      "constructorId": "jordan",
+      "from": "1991",
+      "to": "1991",
+      "datePrecision": "year",
+      "summary": "Gary Anderson本人回忆的车型项目分工；不是完整雇佣任期。",
+      "sourceIds": [
+        "teams-20261023-jordan"
+      ],
+      "verifiedAt": "2026-10-23",
+      "recordType": "milestone"
+    },
+    {
+      "id": "jordan-smith-191-project",
+      "name": "Mark Smith",
+      "role": "Jordan 191发动机安装与变速箱设计",
+      "constructorId": "jordan",
+      "from": "1991",
+      "to": "1991",
+      "datePrecision": "year",
+      "summary": "按Jordan 191项目记录；设计团队成员互相协助，不视为排他职责。",
+      "sourceIds": [
+        "teams-20261023-jordan"
+      ],
+      "verifiedAt": "2026-10-23",
+      "recordType": "milestone"
+    },
+    {
+      "id": "jordan-anderson-191-project",
+      "name": "Gary Anderson",
+      "role": "Jordan 191底盘复合材料与空气动力学设计",
+      "constructorId": "jordan",
+      "from": "1991",
+      "to": "1991",
+      "datePrecision": "year",
+      "summary": "以原设计者的本人回忆为据；记录车型开发年份，不推定完整技术总监任期。",
+      "sourceIds": [
+        "teams-20261023-jordan"
+      ],
+      "verifiedAt": "2026-10-23",
+      "recordType": "milestone"
+    },
+    {
+      "id": "march-herd-cofounder-1969",
+      "name": "Robin Herd",
+      "role": "共同创办及设计（创办事件）",
+      "constructorId": "march",
+      "from": "1969",
+      "to": "1969",
+      "datePrecision": "year",
+      "summary": "与Mosley、Rees、Coaker共同创办March；仅记录创办事件。",
+      "sourceIds": [
+        "teams-20261023-march"
+      ],
+      "verifiedAt": "2026-10-23",
+      "recordType": "milestone"
+    },
+    {
+      "id": "shadow-southgate-project-1972",
+      "name": "Tony Southgate",
+      "role": "Shadow首款F1赛车项目加入事件",
+      "constructorId": "shadow",
+      "from": "1972-10",
+      "datePrecision": "month",
+      "summary": "Southgate本人回忆于1972年10月加入F1项目；未据此推断完整离任日期。",
+      "sourceIds": [
+        "teams-20261023-shadow"
+      ],
+      "verifiedAt": "2026-10-23",
+      "recordType": "milestone",
+      "to": "1972-10"
+    },
+    {
+      "id": "hwm-alf-francis-1950-project",
+      "name": "Alfons Koveleski（Alf Francis）",
+      "role": "1950欧洲参赛项目首席机械师",
+      "constructorId": "hwm",
+      "from": "1950",
+      "to": "1950",
+      "datePrecision": "year",
+      "recordType": "milestone",
+      "summary": "HWM官方历史称其为三名随队机械师之首，负责繁重的运输、修复与备赛；记录1950项目，不表示完整雇佣任期。",
+      "sourceIds": [
+        "teams-20261023-hwm"
+      ],
+      "verifiedAt": "2026-10-23"
+    },
+    {
+      "id": "super-aguri-preston-sa08-project",
+      "name": "Mark Preston",
+      "role": "SA08车型档案所载技术总监",
+      "constructorId": "super-aguri",
+      "from": "2008",
+      "to": "2008",
+      "datePrecision": "year",
+      "recordType": "milestone",
+      "summary": "Honda历史车型档案记载其推动SA08B更新计划；本记录是2008项目节点，不据此推定完整就任或离任日期。",
+      "sourceIds": [
+        "teams-20261023-super-aguri-car"
+      ],
+      "verifiedAt": "2026-10-23"
+    }
+  ],
+  "finances": [
+    {
+      "id": "benetton-2000-renault-transfer-price",
+      "constructorId": "benetton",
+      "year": 2000,
+      "metric": "出售F1车队的公告整体对价",
+      "value": 120,
+      "currency": "USD",
+      "unit": "million",
+      "kind": "official",
+      "period": "2000-03-16公告；协议于2000-03-15签署",
+      "entity": "Benetton Group转让其Formula One车队业务予Renault（公告交易范围）",
+      "summary": "卖方原始公告给出1.2亿美元整体对价；为股权/业务出售交易口径，不是赛季预算、车队收入或当年注资到账。未由本公告确定最终交割日期及现金支付日。",
+      "sourceIds": [
+        "teams-20261023-benetton-sale"
+      ],
+      "disclosedAt": "2000-03-16",
+      "verifiedAt": "2026-10-23",
+      "locator": "An agreement has been signed；首段"
+    },
+    {
+      "id": "bar-2005-honda-stake-disclosed",
+      "constructorId": "bar",
+      "year": 2005,
+      "metric": "Honda持有BARH股权比例（公告时点）",
+      "value": 45,
+      "unit": "%",
+      "kind": "official",
+      "period": "截至2005-10-04公告；2005年1月取得",
+      "entity": "BARH Ltd.（B.A.R Honda GP Ltd.控股公司）",
+      "summary": "Honda公告确认已持有45%；该比例不代表车队预算份额或年度注资。",
+      "sourceIds": [
+        "teams-20261023-honda-buy"
+      ],
+      "disclosedAt": "2005-10-04",
+      "verifiedAt": "2026-10-23",
+      "locator": "正文及Editor’s note"
+    },
+    {
+      "id": "bar-2005-bat-stake-disclosed",
+      "constructorId": "bar",
+      "year": 2005,
+      "metric": "British American Tobacco持有BARH股权比例（公告时点）",
+      "value": 55,
+      "unit": "%",
+      "kind": "official",
+      "period": "截至2005-10-04公告",
+      "entity": "BARH Ltd.（B.A.R Honda GP Ltd.控股公司）",
+      "summary": "原始公告的Editor’s note给出BAT持有55%；公告称Honda拟收购余股，不能把公告日自动当成交割日。",
+      "sourceIds": [
+        "teams-20261023-honda-buy"
+      ],
+      "disclosedAt": "2005-10-04",
+      "verifiedAt": "2026-10-23",
+      "locator": "Editor’s note"
+    },
+    {
+      "id": "honda-2006-fully-owned-team",
+      "constructorId": "honda",
+      "year": 2006,
+      "metric": "Honda厂队所有权比例（后续官方回顾确认）",
+      "value": 100,
+      "unit": "%",
+      "kind": "official",
+      "period": "2006赛季起；2008-12-05官方回顾",
+      "entity": "Honda Racing F1 Team（Honda厂队业务）",
+      "summary": "2008年退出公告确认2006赛季起为100% Honda拥有的车队；本条未据此推定2005年收购的具体交割日或买价。",
+      "sourceIds": [
+        "teams-20261023-honda-exit"
+      ],
+      "disclosedAt": "2008-12-05",
+      "verifiedAt": "2026-10-23",
+      "locator": "第三阶段F1活动回顾段落"
+    },
+    {
+      "id": "brawn-2009-honda-share-transfer",
+      "constructorId": "brawn",
+      "year": 2009,
+      "metric": "管理层收购的股份转移披露",
+      "kind": "disclosure",
+      "period": "2009-03-06公告",
+      "entity": "Honda Racing F1 Team；卖方Honda GP Holdings Ltd.；买方Ross Brawn",
+      "summary": "Honda确认全部HRF1股份已出售并转给Ross Brawn。原公告没有披露交易价、卖方补贴或买方年度投入，因此金额保持未公开。",
+      "sourceIds": [
+        "teams-20261023-honda-sale"
+      ],
+      "disclosedAt": "2009-03-06",
+      "verifiedAt": "2026-10-23",
+      "locator": "公告第1至第2段"
+    },
+    {
+      "id": "sauber-2024-audi-full-takeover-plan",
+      "constructorId": "sauber",
+      "year": 2024,
+      "metric": "Audi拟完全收购Sauber的公告状态",
+      "kind": "disclosure",
+      "period": "2024-03-08计划公告；本条不认定实际交割日",
+      "entity": "Sauber Holding AG；协议方Audi AG与Islero Investments AG",
+      "summary": "Audi宣布计划取得全部股权并已与现有大股东达成协议；未在此文件披露对价、实际付款或年度注资。公告中的集团收入不是车队财务数字。",
+      "sourceIds": [
+        "teams-20261023-audi-plan"
+      ],
+      "disclosedAt": "2024-03-08",
+      "verifiedAt": "2026-10-23",
+      "locator": "PDF第1页"
+    },
+    {
+      "id": "jaguar-2004-red-bull-price-undisclosed",
+      "constructorId": "jaguar",
+      "year": 2004,
+      "metric": "出售Jaguar Racing的价格披露状态",
+      "kind": "disclosure",
+      "period": "2004-11-15原始公告",
+      "entity": "Jaguar Racing；卖方Ford Motor Company，买方Red Bull",
+      "summary": "Red Bull原始公告明确买价约定保密；本条不采用£1或$1的传闻，也不以母集团财务推定车队对价。公告同时确认2005年使用Cosworth动力。",
+      "sourceIds": [
+        "teams-20261023-jaguar-sale"
+      ],
+      "disclosedAt": "2004-11-15",
+      "verifiedAt": "2026-10-23",
+      "locator": "APA-OTS原文首段"
+    },
+    {
+      "id": "super-aguri-2008-honda-support-disclosure",
+      "constructorId": "super-aguri",
+      "year": 2008,
+      "metric": "Honda对Super Aguri的技术和资金支持披露",
+      "kind": "disclosure",
+      "period": "2008-05-06声明回顾自2005年建队以来的支持",
+      "entity": "Super Aguri F1 Team（受支持方）；Honda Motor Co., Ltd.（支持方）",
+      "summary": "Honda确认支持包括发动机与财务帮助，且曾协助寻找赞助及投资伙伴；Magma资金方终止交易。原公告没有分列资金数额、财年到账或贷款/股权性质，相关字段保持未公开。",
+      "sourceIds": [
+        "teams-20261023-super-aguri-exit"
+      ],
+      "disclosedAt": "2008-05-06",
+      "verifiedAt": "2026-10-23",
+      "locator": "声明第1至第3段"
+    }
+  ],
+  "rules": [],
+  "lineages": [],
+  "events": []
+}

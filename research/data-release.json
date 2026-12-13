@@ -1,0 +1,26 @@
+{
+  "version": "2026.23.0",
+  "cutoff": "2026-12-06",
+  "verifiedAt": "2026-12-13",
+  "sha256": "4507ecb6ccdaba59a65432bcf2645bee9473a5d7ee04e70295c420a57a353780",
+  "historicalAuditBaseline": "2026-10-16",
+  "latestEvent": {
+    "id": 1172,
+    "year": 2026,
+    "round": 23,
+    "nameZh": "阿布扎比大奖赛",
+    "shortNameZh": "阿布扎比站",
+    "nameEn": "Abu Dhabi Grand Prix",
+    "date": "2026-12-06",
+    "circuitId": "yas-marina",
+    "timeZone": "Asia/Dubai"
+  },
+  "weekendDetailRaceIds": [
+    1167,
+    1168,
+    1169,
+    1170,
+    1171,
+    1172
+  ]
+}

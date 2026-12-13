@@ -1,0 +1,2399 @@
+{
+  "batchId": "2026-10-23-historic-drivers",
+  "verifiedAt": "2026-10-23",
+  "eventCutoff": "2026-10-11",
+  "sources": [
+    {
+      "id": "hist-bio-20261023-moss",
+      "title": "F1 legend Sir Stirling Moss dies, aged 90",
+      "url": "https://www.formula1.com/en/latest/article/breaking-news-f1-legend-sir=stirling-moss-dies-age-90.4DnxFpiKWbe2B2ViqYIL5y",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "publishedAt": "2020-04-12",
+      "locator": "正文生涯、1961经典胜利与1962退役段落",
+      "license": "版权所有；仅链接与简短事实转述"
+    },
+    {
+      "id": "hist-bio-20261023-moss-obituary",
+      "title": "The king that was never crowned – Sir Stirling Moss remembered",
+      "url": "https://www.formula1.com/en/latest/article/the-king-that-was-never-crowned-sir-stirling-moss-remembered.1hsgcCo24xkLW8APD4Wuy5",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "publishedAt": "2020-04-12",
+      "locator": "1958葡萄牙站；1955—1961年度名次段落",
+      "license": "版权所有；仅链接与简短事实转述"
+    },
+    {
+      "id": "hist-bio-20261023-gilles",
+      "title": "Biography of Gilles",
+      "url": "https://www.museegillesvilleneuve.com/en/biographie",
+      "publisher": "Musée Gilles-Villeneuve",
+      "accessed": "2026-10-23",
+      "locator": "Biography of Gilles，1953、1971及1977—1982条目",
+      "license": "版权所有；仅链接与简短事实转述"
+    },
+    {
+      "id": "hist-bio-20261023-bruce",
+      "title": "McLaren, Bruce Leslie – Dictionary of New Zealand Biography",
+      "url": "https://teara.govt.nz/en/biographies/6m4/mclaren-bruce-leslie/print",
+      "publisher": "Te Ara / New Zealand Ministry for Culture and Heritage",
+      "accessed": "2026-10-23",
+      "locator": "Early life；Formula One driver；Team owner and racing car developer；Death and legacy",
+      "license": "CC BY-NC 4.0；Te Ara / Crown Copyright；简短事实转述"
+    },
+    {
+      "id": "hist-bio-20261023-gurney",
+      "title": "Dan Gurney’s Biography",
+      "url": "https://legacy.allamericanracers.com/wp/dan-gurney-biography/",
+      "publisher": "All American Racers",
+      "accessed": "2026-10-23",
+      "locator": "出生家庭、生涯起步、历任F1车队与品牌首胜段落",
+      "license": "版权所有；仅链接与简短事实转述"
+    },
+    {
+      "id": "hist-bio-20261023-ickx",
+      "title": "Jacky Ickx – McLaren Heritage",
+      "url": "https://www.mclaren.com/racing/heritage/formula-1/drivers/jacky-ickx/",
+      "publisher": "McLaren Racing",
+      "accessed": "2026-10-23",
+      "locator": "生涯简介；记者父亲；1967纽博格林；1973德国站",
+      "license": "版权所有；仅链接与简短事实转述"
+    },
+    {
+      "id": "hist-bio-20261023-peterson",
+      "title": "Remembering Ronnie Peterson",
+      "url": "https://www.formula1.com/en/latest/article/remembering-ronnie-peterson.4Qur1cvec08m2mqAgIuoQE",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "locator": "1970首秀；1973、1974、1976蒙扎胜利；1978队内安排与事故",
+      "license": "版权所有；仅链接与简短事实转述"
+    },
+    {
+      "id": "hist-bio-20261023-reutemann",
+      "title": "12-time Grand Prix winner Carlos Reutemann passes away aged 79",
+      "url": "https://www.formula1.com/en/latest/article/12-time-grand-prix-winner-carlos-reutemann-passes-away-aged-79.3bnZRohyUiw5X66koDB5a8",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "publishedAt": "2021-07-07",
+      "locator": "1972—1982生涯、1981争冠与退役后公共职务",
+      "license": "版权所有；仅链接与简短事实转述"
+    },
+    {
+      "id": "hist-bio-20261023-regazzoni-1979",
+      "title": "1979 Clay Regazzoni Driver Standings",
+      "url": "https://www.formula1.com/en/results/1979/drivers/CLAREG01/clay-regazzoni",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "locator": "Great Britain，14 Jul，Williams Ford；Monaco、Germany、Italy、Canada",
+      "license": "版权所有；仅链接与简短事实转述"
+    },
+    {
+      "id": "hist-bio-20261023-standings-1974",
+      "title": "1974 Drivers’ Standings",
+      "url": "https://www.formula1.com/en/results/1974/drivers",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "locator": "Clay Regazzoni，Ferrari，52分，年度第2",
+      "license": "版权所有；仅链接与简短事实转述"
+    },
+    {
+      "id": "hist-bio-20261023-williams-history",
+      "title": "Williams – Year by Year",
+      "url": "https://www.formula1.com/en/information/williams-year-by-year.6wHlJglT3USpmIbETtAYzW",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "locator": "1979：Clay Regazzoni赢得Williams首场F1胜利",
+      "license": "版权所有；仅链接与简短事实转述"
+    },
+    {
+      "id": "hist-bio-20261023-amon",
+      "title": "Chris Amon – McLaren Heritage",
+      "url": "https://www.mclaren.com/racing/heritage/formula-1/drivers/chris-amon/",
+      "publisher": "McLaren Racing",
+      "accessed": "2026-10-23",
+      "locator": "1966年M2B计划；Ferrari、March与Matra；非锦标赛胜利；1966勒芒",
+      "license": "版权所有；仅链接与简短事实转述"
+    },
+    {
+      "id": "hist-bio-20261023-coulthard",
+      "title": "David Coulthard – McLaren Heritage",
+      "url": "https://www.mclaren.com/racing/heritage/formula-1/drivers/david-coulthard/",
+      "publisher": "McLaren Racing",
+      "accessed": "2026-10-23",
+      "locator": "1994 Williams；1995葡萄牙首胜；1996—2004 McLaren；2001年度亚军（出生日期有误，本批不采用）",
+      "license": "版权所有；仅链接与简短事实转述"
+    },
+    {
+      "id": "hist-bio-20261023-centurions",
+      "title": "Centurions: The men who’ve driven 100 or more races for one team",
+      "url": "https://www.formula1.com/en/latest/article/centurions-the-men-whove-driven-100-or-more-races-for-one-team.49lLUGWnBzWzio5GaaLsG1",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "publishedAt": "2015-05-04",
+      "locator": "Rubens Barrichello – 102 race starts for Ferrari",
+      "license": "版权所有；仅链接与简短事实转述"
+    },
+    {
+      "id": "hist-bio-20261023-german-moments",
+      "title": "Moments in time – The German Grand Prix",
+      "url": "https://www.formula1.com/en/latest/article/moments-in-time-the-german-grand-prix.2FaVX5yf48IUr6cLe1Lnyd.2FaVX5yf48IUr6cLe1Lnyd",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "publishedAt": "2014-07-15",
+      "locator": "Tearful Barrichello takes maiden victory, Hockenheim, 2000；Berger celebrates…1997",
+      "license": "版权所有；仅链接与简短事实转述"
+    },
+    {
+      "id": "hist-bio-20261023-massa",
+      "title": "Massa to retire at end of 2017 F1 season",
+      "url": "https://www.formula1.com/en/latest/article/massa-to-retire-at-end-of-2017-f1-season.2xssGM8ZXKmSkooyM2mSGe.2xssGM8ZXKmSkooyM2mSGe.2xssGM8ZXKmSkooyM2mSGe.2xssGM8ZXKmSkooyM2mSGe",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "publishedAt": "2017-11-04",
+      "locator": "2017再度宣布退役、Williams续留原因与末段生涯成绩",
+      "license": "版权所有；仅链接与简短事实转述"
+    },
+    {
+      "id": "hist-bio-20261023-webber",
+      "title": "Mark Webber – Porsche Brand Ambassador",
+      "url": "https://newsroom.porsche.com/en/sports-society/brand-ambassadors/mark-webber.html",
+      "publisher": "Porsche AG",
+      "accessed": "2026-10-23",
+      "locator": "2002首秀、2005首个领奖台、2009首胜、2010和2012摩纳哥、2015 WEC",
+      "license": "版权所有；仅链接与简短事实转述"
+    },
+    {
+      "id": "hist-bio-20261023-frentzen",
+      "title": "Heinz-Harald Frentzen – Offizielle Webseite",
+      "url": "https://www.hhf.de/",
+      "publisher": "Heinz-Harald Frentzen Official Website",
+      "accessed": "2026-10-23",
+      "locator": "VITA与KARRIERE：1994首秀、1997首胜、1999年度第3；家庭简介为旧版资料",
+      "license": "版权所有；仅链接与简短事实转述"
+    },
+    {
+      "id": "hist-bio-20261023-1999-oral",
+      "title": "1999 ORAL HISTORY: Part 2 – Irvine steps forward, underdogs Jordan put up a fight, and Hakkinen hits trouble",
+      "url": "https://www.formula1.com/en/latest/article/1999-oral-history-part-2-irvine-steps-forward-underdogs-jordan-put-up-a.1IkpYSi4cZI469Pe9ghEfE",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "publishedAt": "2024-07-12",
+      "locator": "Irvine steps up to challenge Hakkinen；Jordan brilliantly mix it with McLaren and Ferrari",
+      "license": "版权所有；仅链接与简短事实转述"
+    },
+    {
+      "id": "hist-bio-20261023-berger",
+      "title": "Gerhard Berger – McLaren Heritage",
+      "url": "https://www.mclaren.com/racing/heritage/formula-1/drivers/gerhard-berger/",
+      "publisher": "McLaren Racing",
+      "accessed": "2026-10-23",
+      "locator": "1984 ATS首秀、运输业家庭、1986首胜、1990—1992 McLaren、1997末胜",
+      "license": "版权所有；仅链接与简短事实转述"
+    },
+    {
+      "id": "hist-bio-20261023-alesi",
+      "title": "Do you remember… Alesi’s one and only Grand Prix win in Canada",
+      "url": "https://www.formula1.com/en/latest/article/do-you-remember-alesis-one-and-only-grand-prix-win-in-canada.3QowEmSCVJp6uGjIr6Vde2",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "publishedAt": "2015-06-02",
+      "locator": "1989 Tyrrell首秀；1991转会Ferrari；1995-06-11加拿大站",
+      "license": "版权所有；仅链接与简短事实转述"
+    },
+    {
+      "id": "hist-bio-20261023-montoya",
+      "title": "Juan Pablo Montoya – McLaren Heritage",
+      "url": "https://www.mclaren.com/racing/heritage/formula-1/drivers/juan-pablo-montoya/",
+      "publisher": "McLaren Racing",
+      "accessed": "2026-10-23",
+      "locator": "1998 F3000、1999 CART、2001—2004 Williams、2005—2006 McLaren；后期IndyCar与F1分开",
+      "license": "版权所有；仅链接与简短事实转述"
+    },
+    {
+      "id": "hist-bio-20261023-ralf-first",
+      "title": "TREMAYNE: It’s 25 years since his maiden win – so how good was Ralf Schumacher?",
+      "url": "https://www.formula1.com/en/latest/article/tremayne-its-25-years-since-his-maiden-win-so-how-good-was-ralf-schumacher.33ZaXbWYGaMz90XcelbJYN.33ZaXbWYGaMz90XcelbJYN.33ZaXbWYGaMz90XcelbJYN",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "publishedAt": "2026-04-17",
+      "locator": "无需登录可读导语：Michael的弟弟；2001-04-15伊莫拉首胜",
+      "license": "版权所有；仅链接与简短事实转述"
+    },
+    {
+      "id": "hist-bio-20261023-ralf-toyota",
+      "title": "Toyota Brazilian GP Behind the Scenes Report – Final Fling",
+      "url": "https://toyotagazooracing.com/archive/ms/public/en/features/gp17_brazil/index.html",
+      "publisher": "Toyota F1 Team",
+      "accessed": "2026-10-23",
+      "publishedAt": "2007-10-22",
+      "locator": "Final Fling，三年效力、2005日本杆位、三个领奖台及2007告别",
+      "license": "版权所有；仅链接与简短事实转述"
+    },
+    {
+      "id": "hist-bio-20261023-arnoux",
+      "title": "BEYOND THE GRID: Rene Arnoux on THAT French GP duel with Villeneuve, tense rivalry with Prost and much more",
+      "url": "https://www.formula1.com/en/latest/article/beyond-the-grid-rene-arnoux-on-that-french-gp-duel-with-villeneuve-tense.3O2a1jssW9CtfK85rucdsH.3O2a1jssW9CtfK85rucdsH",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "publishedAt": "2022-08-31",
+      "locator": "1979 Dijon争夺；1982法国站与Prost；1983年度第3及Ferrari WCC",
+      "license": "版权所有；仅链接与简短事实转述"
+    },
+    {
+      "id": "hist-bio-20261023-laffite",
+      "title": "Jacques Laffite",
+      "url": "https://ligierautomotive.com/en/company/people/jacques-laffite/",
+      "publisher": "Ligier Automotive",
+      "accessed": "2026-10-23",
+      "locator": "His debut in competition；The meeting of two temperaments；A long loyalty",
+      "license": "版权所有；仅链接与简短事实转述"
+    },
+    {
+      "id": "hist-bio-20261023-pironi-1982",
+      "title": "1982 Didier Pironi Driver Standings",
+      "url": "https://www.formula1.com/en/results/1982/drivers/DIDPIR01/didier-pironi",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "locator": "San Marino：25 Apr；Netherlands：03 Jul，均Ferrari获胜",
+      "license": "版权所有；仅链接与简短事实转述"
+    },
+    {
+      "id": "hist-bio-20261023-title-comebacks",
+      "title": "From glory with one race win to triumphing by a single point – The most dramatic Drivers’ title comebacks in F1 history",
+      "url": "https://www.formula1.com/en/latest/article/from-glory-with-one-race-win-to-triumphing-by-a-single-point-the-most.5IoDGAcUM682cRO3DcruN7.5IoDGAcUM682cRO3DcruN7",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "publishedAt": "2025-09-25",
+      "locator": "1982 – Keke Rosberg：Pironi39分领跑、德国站重伤结束F1生涯",
+      "license": "版权所有；仅链接与简短事实转述"
+    },
+    {
+      "id": "hist-bio-20261023-depailler-1978",
+      "title": "1978 Patrick Depailler Driver Standings",
+      "url": "https://www.formula1.com/en/results/1978/drivers/PATDEP01/patrick-depailler",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "locator": "Monaco：07 May，Tyrrell Ford获胜；South Africa、Austria亚军",
+      "license": "版权所有；仅链接与简短事实转述"
+    },
+    {
+      "id": "hist-bio-20261023-depailler-1979",
+      "title": "1979 Patrick Depailler Driver Standings",
+      "url": "https://www.formula1.com/en/results/1979/drivers/PATDEP01/patrick-depailler",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "locator": "Brazil：04 Feb，Ligier Ford第2；Spain：29 Apr获胜",
+      "license": "版权所有；仅链接与简短事实转述"
+    },
+    {
+      "id": "hist-bio-20261023-patrese",
+      "title": "Riccardo Patrese – Official Website",
+      "url": "https://www.riccardopatrese.com/",
+      "publisher": "Riccardo Patrese Official Website",
+      "accessed": "2026-10-23",
+      "locator": "首页生涯简介：1974卡丁车、1976 F3、1977—1993 F1、六胜",
+      "license": "版权所有；仅链接与简短事实转述"
+    },
+    {
+      "id": "hist-bio-20261023-patrese-interview",
+      "title": "Il simbolo della Formula Uno compie 70 anni",
+      "url": "https://www.riccardopatrese.com/news/buon-compleanno-patrese",
+      "publisher": "Riccardo Patrese Official Website / Messaggero Veneto interview",
+      "accessed": "2026-10-23",
+      "locator": "开篇家庭与车队履历；1992年度亚军。原文由本人官网转载",
+      "license": "版权所有；仅链接与简短事实转述"
+    },
+    {
+      "id": "hist-bio-20261023-elio",
+      "title": "F1 Cult Heroes",
+      "url": "https://www.formula1.com/en/latest/article/f1-hunt-montoya-cult-hero.1AX2p2VyX6QToGYoKRelAD.1AX2p2VyX6QToGYoKRelAD",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "publishedAt": "2016-02-07",
+      "locator": "Elio de Angelis：富裕家庭、钢琴训练、Mansell与Senna队友、1986测试事故",
+      "license": "版权所有；仅链接与简短事实转述"
+    },
+    {
+      "id": "hist-bio-20261023-austria-1982",
+      "title": "1982 Austrian Grand Prix – Race Result",
+      "url": "https://www.formula1.com/en/results/1982/races/449/austria/race-result",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "locator": "15 Aug 1982；de Angelis胜Rosberg 0.050秒",
+      "license": "版权所有；仅链接与简短事实转述"
+    },
+    {
+      "id": "hist-bio-20261023-elio-1985",
+      "title": "1985 Elio de Angelis Driver Standings",
+      "url": "https://www.formula1.com/en/results/1985/drivers/ELIDEA01/elio-de-angelis",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "locator": "San Marino：05 May，Lotus Renault获胜",
+      "license": "版权所有；仅链接与简短事实转述"
+    },
+    {
+      "id": "hist-bio-20261023-moss-family",
+      "title": "Motorsport UK condolences: Lady Susie Moss",
+      "url": "https://motorsportuk.org/news/motorsport-uk-condolences-lady-susie-moss/",
+      "publisher": "Motorsport UK",
+      "accessed": "2026-10-23",
+      "publishedAt": "2023-03-22",
+      "locator": "2023讣告：婚姻接近40年，Elliot与Allison；仅历史记录",
+      "license": "版权所有；仅链接与简短事实转述"
+    },
+    {
+      "id": "hist-bio-20261023-reutemann-family",
+      "title": "Carlos Reutemann – an enigmatic genius remembered",
+      "url": "https://www.formula1.com/en/latest/article/carlos-reutemann-an-enigmatic-genius-remembered.yIEzYRnAZyQk1vUshHZI1",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "publishedAt": "2021-07-08",
+      "locator": "出生与农场家庭背景段落",
+      "license": "版权所有；仅链接与简短事实转述"
+    },
+    {
+      "id": "hist-bio-20261023-regazzoni-family",
+      "title": "Clay Regazzoni – Dizionario storico della Svizzera",
+      "url": "https://hls-dhs-dss.ch/it/articles/049100/2012-01-18/",
+      "publisher": "Historical Dictionary of Switzerland / Marco Marcacci",
+      "accessed": "2026-10-23",
+      "publishedAt": "2012-01-18",
+      "locator": "2009版、2012-01-18修订：父母、父亲车身修理厂、本人职业训练",
+      "license": "CC BY-SA；研究条目简短事实转述，原页面另有媒体权利说明"
+    },
+    {
+      "id": "hist-bio-20261023-amon-family",
+      "title": "Chris Amon, part 1 – original interview",
+      "url": "https://speedcafe.com/chris-amon-part-1/",
+      "publisher": "Speedcafe / Chris Amon interview",
+      "accessed": "2026-10-23",
+      "locator": "Bulls家庭农场、父亲旧Ford与预支薪酬买赛车段落",
+      "license": "版权所有；仅链接与简短事实转述"
+    },
+    {
+      "id": "hist-bio-20261023-coulthard-family",
+      "title": "Next female F1 driver has to be able to take on Hamilton or Verstappen",
+      "url": "https://www.formula1.com/en/latest/article/next-female-f1-driver-has-to-be-able-to-take-on-hamilton-or-verstappen.1YGcBrksVffniyqtLyRDh9",
+      "publisher": "Formula 1 / David Coulthard interview",
+      "accessed": "2026-10-23",
+      "locator": "Coulthard谈妹妹也参赛、家庭资源支持本人",
+      "license": "版权所有；仅链接与简短事实转述"
+    },
+    {
+      "id": "hist-bio-20261023-barrichello-family",
+      "title": "2003 British Grand Prix race stream – why you should watch",
+      "url": "https://www.formula1.com/en/latest/article/were-streaming-the-2003-british-grand-prix-heres-why-you-should-watch.3OFKeUDk2hBOEVypwdDKnX",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "locator": "The headlines：Barrichello原话回忆父亲卖车支持其起步",
+      "license": "版权所有；仅链接与简短事实转述"
+    },
+    {
+      "id": "hist-bio-20261023-massa-family",
+      "title": "Colleagues pay tribute to Massa after retirement news",
+      "url": "https://www.formula1.com/en/latest/article/colleagues-pay-tribute-to-massa-after-retirement-announcement.111VLwJQ1L5TJw3O5pDCoU.111VLwJQ1L5TJw3O5pDCoU",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "locator": "2016退役公告现场：妻子Raffaella（原页拼作Raffaela）、儿子Felipinho",
+      "license": "版权所有；仅链接与简短事实转述"
+    },
+    {
+      "id": "hist-bio-20261023-webber-family",
+      "title": "Walkies with Mark Webber",
+      "url": "https://newsroom.porsche.com/en_AU/2020/Lifestyle/porsche-brand-ambassador-mark-webber-walk-and-talk-23281.html",
+      "publisher": "Porsche AG / Mark Webber interview",
+      "accessed": "2026-10-23",
+      "publishedAt": "2020-12-19",
+      "locator": "本人回忆澳大利亚家族农场、祖父牧牛羊与工作犬",
+      "license": "版权所有；仅链接与简短事实转述"
+    },
+    {
+      "id": "hist-bio-20261023-alesi-family",
+      "title": "In conversation with… Giuliano Alesi",
+      "url": "https://www.fiaformula2.com/en/latest/article/in-conversation-with-giuliano-alesi.3IsCmB2xdosKA1L8Kx7nxQ",
+      "publisher": "FIA Formula 2 / Giuliano Alesi interview",
+      "accessed": "2026-10-23",
+      "locator": "Jean与Giuliano父子关系；13岁开始卡丁车；父亲对风险与自主选择的态度",
+      "license": "版权所有；仅链接与简短事实转述"
+    },
+    {
+      "id": "hist-bio-20261023-montoya-family",
+      "title": "F1 ICONS: Sebastian Montoya on his father Juan Pablo’s hero status",
+      "url": "https://www.formula1.com/en/latest/article/f1-icons-sebastian-montoya-on-his-father-juan-pablos-hero-status.1cldb85S0s58ATa7nvE7wP",
+      "publisher": "Formula 1 / Sebastian Montoya",
+      "accessed": "2026-10-23",
+      "publishedAt": "2025-08-15",
+      "locator": "父子关系与2005—2006家庭照片回忆；2025 F2经历",
+      "license": "版权所有；仅链接与简短事实转述"
+    },
+    {
+      "id": "hist-bio-20261023-irvine-family",
+      "title": "Eddie Irvine’s 1993 F1 debut – and his run-in with Senna",
+      "url": "https://www.motorsportmagazine.com/archive/article/december-1993/32/oranges-and-lemons/",
+      "publisher": "Motor Sport / original 1993 driver interview",
+      "accessed": "2026-10-23",
+      "publishedAt": "1993-12",
+      "locator": "Oranges and lemons原始采访，父亲曾为Newtownards废品商人",
+      "license": "版权所有；仅链接与简短事实转述"
+    },
+    {
+      "id": "hist-bio-20261023-arnoux-family",
+      "title": "René Arnoux: Blinded by the light",
+      "url": "https://www.motorsportmagazine.com/archive/article/may-2001/78/blinded-by-the-light/",
+      "publisher": "Motor Sport / René Arnoux interview",
+      "accessed": "2026-10-23",
+      "publishedAt": "2001-05",
+      "locator": "父亲在Grenoble做公司会计、制作卡丁车、共同前往赛车学校",
+      "license": "版权所有；仅链接与简短事实转述"
+    },
+    {
+      "id": "hist-bio-20261023-depailler-family",
+      "title": "Patrick Depailler’s pursuit of happiness over success",
+      "url": "https://www.motorsportmagazine.com/archive/article/june-1998/58/pursuit-happiness/",
+      "publisher": "Motor Sport / Mark Hughes original interviews",
+      "accessed": "2026-10-23",
+      "publishedAt": "1998-06",
+      "locator": "Ken Tyrrell、Jody Scheckter、Huop与儿子Loic等原始访谈；父亲市政建筑师",
+      "license": "版权所有；仅链接与简短事实转述"
+    },
+    {
+      "id": "hist-bio-20261023-depailler-p34",
+      "title": "Six appeal – 6 fascinating facts about Tyrrell’s six-wheeler",
+      "url": "https://www.formula1.com/en/latest/article/six-fascinating-facts-tyrrell-p34.5Eqy5lE9SsSLmF9an1Ak5g",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "locator": "P34 1976西班牙首秀、1976瑞典一二与Depailler开发角色",
+      "license": "版权所有；仅链接与简短事实转述"
+    },
+    {
+      "id": "hist-bio-20261023-de-cesaris",
+      "title": "Andrea de Cesaris – McLaren Heritage",
+      "url": "https://www.mclaren.com/racing/heritage/formula-1/drivers/andrea-de-cesaris/",
+      "publisher": "McLaren Racing",
+      "accessed": "2026-10-23",
+      "locator": "1980 Alfa Romeo、1981 McLaren、家庭与Philip Morris商业联系段落",
+      "license": "版权所有；仅链接与简短事实转述"
+    },
+    {
+      "id": "hist-bio-20261023-johansson",
+      "title": "Stefan Johansson – McLaren Heritage",
+      "url": "https://www.mclaren.com/racing/heritage/formula-1/drivers/stefan-johansson/",
+      "publisher": "McLaren Racing",
+      "accessed": "2026-10-23",
+      "locator": "1983 Spirit、1984替补、1985—1986 Ferrari、1987 McLaren；该页British F3年份错误未采用",
+      "license": "版权所有；仅链接与简短事实转述"
+    },
+    {
+      "id": "hist-bio-20261023-brundle",
+      "title": "Martin Brundle – McLaren Heritage",
+      "url": "https://www.mclaren.com/racing/heritage/formula-1/drivers/martin-brundle/",
+      "publisher": "McLaren Racing",
+      "accessed": "2026-10-23",
+      "locator": "父亲John汽车业务与拉力赛、1983 F3、1988跑车冠军、1990勒芒、1994 McLaren",
+      "license": "版权所有；仅链接与简短事实转述"
+    },
+    {
+      "id": "hist-bio-20261023-herbert-comeback",
+      "title": "10 of the most remarkable injury comebacks in F1 history",
+      "url": "https://www.formula1.com/en/latest/article/10-most-remarkable-injury-comebacks-in-f1-history.1YZIALtluJgDZlpinPrZpy",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "locator": "Johnny Herbert：1988 Brands Hatch重伤、1989 Brazil首秀第四",
+      "license": "版权所有；仅链接与简短事实转述"
+    },
+    {
+      "id": "hist-bio-20261023-herbert-1999",
+      "title": "1999 ORAL HISTORY: Part 3 – Stewart spring a surprise, Schumacher returns, and Hakkinen and Irvine face off",
+      "url": "https://www.formula1.com/en/latest/article/1999-oral-history-part-3-stewart-spring-a-surprise-schumacher-returns-and.6N2mWADjGWFHQHB75kl23B",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "locator": "Herbert本人及Stewart人员访谈：欧洲站雨战，生涯第三胜、车队唯一胜利",
+      "license": "版权所有；仅链接与简短事实转述"
+    },
+    {
+      "id": "hist-bio-20261023-panis-toyota",
+      "title": "Au revoir Olivier Panis, adeus Ricardo Zonta",
+      "url": "https://toyotagazooracing.com/archive/ms/en/F1archive/news/2006/20061215.html",
+      "publisher": "Toyota F1 Team",
+      "accessed": "2026-10-23",
+      "publishedAt": "2006-12-15",
+      "locator": "Panis四年Toyota经历，2003—2004正式赛车、2005—2006测试角色",
+      "license": "版权所有；仅链接与简短事实转述"
+    },
+    {
+      "id": "hist-bio-20261023-panis-monaco",
+      "title": "Moments in Time – the Monaco Grand Prix",
+      "url": "https://www.formula1.com/en/latest/article/moments-in-time-the-monaco-grand-prix.51Ff57VHj3CwgP3lwudulT.51Ff57VHj3CwgP3lwudulT",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "locator": "Panis wins war of attrition, 1996",
+      "license": "版权所有；仅链接与简短事实转述"
+    },
+    {
+      "id": "hist-bio-20261023-jabouille",
+      "title": "Double F1 race winner Jean-Pierre Jabouille passes away aged 80",
+      "url": "https://www.formula1.com/en/latest/article/double-f1-race-winner-jean-pierre-jabouille-passes-away-aged-80.3gur194NFXg0Ff2mwBiAtT",
+      "publisher": "Formula 1 / Alpine official tribute",
+      "accessed": "2026-10-23",
+      "publishedAt": "2023-02-02",
+      "locator": "1976 F2、Renault 1977起步、1979首胜、1980奥地利胜利",
+      "license": "版权所有；仅链接与简短事实转述"
+    },
+    {
+      "id": "hist-bio-20261023-alboreto",
+      "title": "Michele Alboreto fatally injured during testing",
+      "url": "https://www.audi-mediacenter.com/en/press-releases/michele-alboreto-fatally-injured-during-testing-8911/download",
+      "publisher": "Audi AG",
+      "accessed": "2026-10-23",
+      "publishedAt": "2001-04-25",
+      "locator": "单页公告：1985 Ferrari亚军、Sebring胜利、2001-04-25事故、妻子Nadia与两女",
+      "license": "版权所有；仅链接与简短事实转述"
+    },
+    {
+      "id": "hist-bio-20261023-alboreto-1985",
+      "title": "1985 Race Results",
+      "url": "https://www.formula1.com/en/results/1985/races",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "locator": "Canada 16 Jun、Germany 04 Aug：Alboreto / Ferrari获胜",
+      "license": "版权所有；仅链接与简短事实转述"
+    },
+    {
+      "id": "hist-bio-20261023-siffert",
+      "title": "Jo Siffert – Historisches Lexikon der Schweiz",
+      "url": "https://hls-dhs-dss.ch/de/articles/016391/2015-07-31/",
+      "publisher": "Historical Dictionary of Switzerland / Markus Peter",
+      "accessed": "2026-10-23",
+      "publishedAt": "2015-07-31",
+      "locator": "父母、生涯起步、1968英国与1971奥地利胜利、1971死亡",
+      "license": "CC BY-SA；研究条目简短事实转述，原页面另有媒体权利说明"
+    },
+    {
+      "id": "hist-bio-20261023-rodriguez",
+      "title": "The Rodriguez brothers – Mexico’s first F1 superstars",
+      "url": "https://www.formula1.com/en/latest/article/who-were-the-rodriguez-brothers-mexico's-first-f1-superstars.4ESrlUp8UMG6qsEGE8y4Uq",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "locator": "Pedro与Ricardo家庭、1963 Lotus、1967 Cooper、1970 BRM及非锦标赛胜利",
+      "license": "版权所有；仅链接与简短事实转述"
+    },
+    {
+      "id": "hist-bio-20261023-von-trips-family",
+      "title": "Wolfgang Graf Berghe von Trips diffamiert!",
+      "url": "https://trips-stiftung.de/2025/03/10/wolfgang-graf-berghe-von-trips-diffamiert/",
+      "publisher": "Gräflich Berghe von Trips’sche Sportstiftung",
+      "accessed": "2026-10-23",
+      "publishedAt": "2025-03-10",
+      "locator": "基金会引用Enzo Ferrari对其贵族家庭的描述及生涯事实；该页为回应文章，未采用其政治评价",
+      "license": "版权所有；仅链接与简短事实转述"
+    },
+    {
+      "id": "hist-bio-20261023-von-trips-1961",
+      "title": "1961 Race Results",
+      "url": "https://www.formula1.com/en/results/1961/races",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "locator": "Netherlands 22 May、Great Britain 15 Jul：von Trips / Ferrari获胜",
+      "license": "版权所有；仅链接与简短事实转述"
+    },
+    {
+      "id": "hist-bio-20261023-brooks",
+      "title": "Legendary 1950s F1 racer Tony Brooks passes away, aged 90",
+      "url": "https://www.formula1.com/en/latest/article/legendary-1950s-f1-racer-tony-brooks-passes-away-aged-90.2qu9c1Z2v0idxldQyUyfq9.2qu9c1Z2v0idxldQyUyfq9",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "publishedAt": "2022-05-03",
+      "locator": "牙医学业、1957英国共享胜利、1959 Ferrari争冠、1961离开赛场",
+      "license": "版权所有；仅链接与简短事实转述"
+    },
+    {
+      "id": "hist-bio-20261023-ferrari-british",
+      "title": "From world champions to super-subs – How Ferrari’s other British drivers fared",
+      "url": "https://www.formula1.com/en/latest/article/from-world-champions-to-super-subs-how-ferraris-other-british-drivers-fared.2AZC0BRljpcNGo19M4j4Fn",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "locator": "Peter Collins 1956—1958；Tony Brooks – family profession dentistry",
+      "license": "版权所有；仅链接与简短事实转述"
+    },
+    {
+      "id": "hist-bio-20261023-one-win",
+      "title": "F1’s one-win wonders – how many do you remember?",
+      "url": "https://www.formula1.com/en/latest/article/f1s-one-win-wonders-how-many-do-you-remember.ACFv9zfw3goSK4FrEDz28.ACFv9zfw3goSK4FrEDz28",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "locator": "Luigi Fagioli、Luigi Musso、Alessandro Nannini；共享胜利与1989裁决背景",
+      "license": "版权所有；仅链接与简短事实转述"
+    },
+    {
+      "id": "hist-bio-20261023-italian-winners",
+      "title": "From one-off victors to World Champions – The 15 Italian F1 race winners Kimi Antonelli now joins",
+      "url": "https://www.formula1.com/en/latest/article/from-one-off-victors-to-world-champions-the-15-italian-f1-race-winners.7Itail3xoxO69cftQ7VbTf.7Itail3xoxO69cftQ7VbTf",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "publishedAt": "2026-03-21",
+      "locator": "Piero Taruffi；Luigi Musso；Ludovico Scarfiotti；Alessandro Nannini",
+      "license": "版权所有；仅链接与简短事实转述"
+    },
+    {
+      "id": "hist-bio-20261023-fagioli-1951",
+      "title": "1951 French Grand Prix – Race Result",
+      "url": "https://www.formula1.com/en/results/1951/races/104/france/race-result",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "locator": "1951-07-01 Reims：8号Alfa Romeo共享胜利，Fagioli该车4分",
+      "license": "版权所有；仅链接与简短事实转述"
+    },
+    {
+      "id": "hist-bio-20261023-musso-1956",
+      "title": "1956 Argentine Grand Prix – Race Result",
+      "url": "https://www.formula1.com/en/results/1956/races/142/argentina/race-result",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "locator": "1956-01-22：Musso/Fangio 34号Ferrari共享胜利",
+      "license": "版权所有；仅链接与简短事实转述"
+    },
+    {
+      "id": "hist-bio-20261023-scarfiotti-1966",
+      "title": "1966 Italian Grand Prix – Race Result",
+      "url": "https://www.formula1.com/en/results/1966/races/241/italy/race-result",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "locator": "1966-09-04 Monza：Scarfiotti、Parkes，Ferrari一二",
+      "license": "版权所有；仅链接与简短事实转述"
+    },
+    {
+      "id": "hist-bio-20261023-taruffi-1952",
+      "title": "1952 Race Results",
+      "url": "https://www.formula1.com/en/results/1952/races",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "locator": "Switzerland 18 May：Piero Taruffi / Ferrari获胜",
+      "license": "版权所有；仅链接与简短事实转述"
+    },
+    {
+      "id": "hist-bio-20261023-zanardi-ipc",
+      "title": "Remembering Alex Zanardi, Paralympic legend and former F1 driver",
+      "url": "https://www.paralympic.org/news/remembering-alex-zanardi",
+      "publisher": "International Paralympic Committee",
+      "accessed": "2026-10-23",
+      "publishedAt": "2026-05-04",
+      "locator": "1997/1998 CART、2001事故后转项、London 2012与Rio 2016，共四金两银",
+      "license": "版权所有；仅链接与简短事实转述"
+    },
+    {
+      "id": "hist-bio-20261023-zanardi-f1",
+      "title": "A hero of the highest calibre – Remembering the great Alex Zanardi",
+      "url": "https://www.formula1.com/en/latest/article/obituary-a-hero-of-the-highest-calibre-remembering-the-great-alex-zanardi.38kUEXwdXgUE1TDtLGPnS2",
+      "publisher": "Formula 1 / David Tremayne",
+      "accessed": "2026-10-23",
+      "locator": "Jordan、Minardi、Lotus与Williams共41场；1999回归；职业变化",
+      "license": "版权所有；仅链接与简短事实转述"
+    },
+    {
+      "id": "hist-bio-20261023-japanese-drivers",
+      "title": "The 7 Japanese point-scorers F1 rookie Yuki Tsunoda is looking to emulate",
+      "url": "https://www.formula1.com/en/latest/article/the-7-japanese-point-scorers-f1-rookie-yuki-tsunoda-is-looking-to-emulate.7uv8KkZzpLRiYPndIrN7fF",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "locator": "Ukyo Katayama：1991 F3000、1992进入F1、1994 Tyrrell；Aguri Suzuki：1990主场领奖台、Super Aguri",
+      "license": "版权所有；仅链接与简短事实转述"
+    }
+  ],
+  "profiles": [
+    {
+      "id": "profile-stirling-moss",
+      "entityType": "driver",
+      "entityId": "stirling-moss",
+      "title": "斯特林·莫斯：未加冕的争冠者",
+      "summary": "1951—1961年参加世锦赛，赢得16场大奖赛；1955—1958年连续四次年度亚军。",
+      "family": "可核公开家庭记录：与Susie维持近40年婚姻，至2020年莫斯去世；Motorsport UK在2023年的讣告提及其儿子Elliot及女儿Allison。此为历史记录，不代表完成原生家庭研究。",
+      "familyStatus": "verified-public-biography",
+      "sections": [
+        {
+          "title": "生涯位置",
+          "text": "曾驾驶Vanwall、Maserati和Mercedes等赛车，1955年与方吉奥在Mercedes搭档。1961年的摩纳哥及德国站胜利成为其代表作。",
+          "sourceIds": [
+            "hist-bio-20261023-moss"
+          ]
+        },
+        {
+          "title": "1958年的体育精神",
+          "text": "1958年葡萄牙站，他为霍索恩免受取消资格处罚作证；赛季采用最佳六场成绩计分，最终莫斯以41分对42分失冠。",
+          "sourceIds": [
+            "hist-bio-20261023-moss-obituary"
+          ]
+        },
+        {
+          "title": "退役转折",
+          "text": "1962年古德伍德重伤后结束一线赛车生涯，此后长期参与赛车报道及历史活动。",
+          "sourceIds": [
+            "hist-bio-20261023-moss"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "hist-bio-20261023-moss",
+        "hist-bio-20261023-moss-obituary",
+        "hist-bio-20261023-moss-family"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "source-reviewed",
+        "events": "selected-records",
+        "familyScope": "selected-public-records"
+      }
+    },
+    {
+      "id": "profile-gilles-villeneuve",
+      "entityType": "driver",
+      "entityId": "gilles-villeneuve",
+      "title": "吉尔·维伦纽夫：从雪地赛车到法拉利",
+      "summary": "从雪地摩托与Formula Atlantic起步，1977年在银石首次参加F1，并于同年签约法拉利。",
+      "family": "官方纪念馆列有弟弟Jacques（1953年出生）和儿子Jacques（1971年出生）；两人为不同人物。",
+      "familyStatus": "verified-public-biography",
+      "sections": [
+        {
+          "title": "首胜及代表赛道",
+          "text": "1978年加拿大站首胜；1979年赢得南非、长滩和沃特金斯格伦，1981年又在摩纳哥与西班牙Jarama获胜。",
+          "sourceIds": [
+            "hist-bio-20261023-gilles"
+          ]
+        },
+        {
+          "title": "生涯终点",
+          "text": "1982年5月8日在比利时佐尔德排位赛事故中去世。事故发生日期与次日大奖赛日期分别记录。",
+          "sourceIds": [
+            "hist-bio-20261023-gilles"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "hist-bio-20261023-gilles"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "source-reviewed",
+        "events": "selected-records",
+        "familyScope": "selected-public-records"
+      }
+    },
+    {
+      "id": "profile-bruce-mclaren",
+      "entityType": "driver",
+      "entityId": "bruce-mclaren",
+      "title": "布鲁斯·迈凯伦：车手、工程师与创办人",
+      "summary": "新西兰车手及工程师，1959年在Sebring赢得美国大奖赛，1963年创立Bruce McLaren Motor Racing。",
+      "family": "父亲Les经营奥克兰Remuera的汽修车库，也参加摩托车及跑车比赛；布鲁斯在车库楼上的家庭住所长大。",
+      "familyStatus": "verified-public-biography",
+      "sections": [
+        {
+          "title": "Cooper时期",
+          "text": "1959年升入Cooper厂队，1960年成为年度亚军；1962年赢得摩纳哥站。",
+          "sourceIds": [
+            "hist-bio-20261023-bruce"
+          ]
+        },
+        {
+          "title": "从驾驶到制造",
+          "text": "与妻子Patty及Eoin Young创办车队，1966年与Chris Amon同获勒芒冠军；1968年在斯帕赢得自家车队首场F1胜利。",
+          "sourceIds": [
+            "hist-bio-20261023-bruce"
+          ]
+        },
+        {
+          "title": "身后延续",
+          "text": "1970年6月2日在古德伍德测试Can-Am赛车时遇难，Teddy Mayer继任车队负责人。",
+          "sourceIds": [
+            "hist-bio-20261023-bruce"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "hist-bio-20261023-bruce"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "source-reviewed",
+        "events": "selected-records",
+        "familyScope": "selected-public-records"
+      }
+    },
+    {
+      "id": "profile-dan-gurney",
+      "entityType": "driver",
+      "entityId": "dan-gurney",
+      "title": "丹·格尼：驾驶与赛车制造的双重生涯",
+      "summary": "美国车手、All American Racers创办者和赛车开发者，职业经历跨越F1、跑车、IndyCar与NASCAR。",
+      "family": "父亲John Gurney为纽约大都会歌剧院歌手，母亲Roma Sexton；祖父F. W. Gurney从事制造业与发明。",
+      "familyStatus": "verified-public-biography",
+      "sections": [
+        {
+          "title": "起步与F1",
+          "text": "1955年以Triumph TR2开启竞赛生涯，后来先后驾驶Ferrari、BRM、Porsche、Brabham及Eagle赛车。",
+          "sourceIds": [
+            "hist-bio-20261023-gurney"
+          ]
+        },
+        {
+          "title": "品牌首胜",
+          "text": "其官方传记记录，他为Porsche、Brabham及自家Eagle品牌带来首场F1胜利，连接了车手与制造商两种身份。",
+          "sourceIds": [
+            "hist-bio-20261023-gurney"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "hist-bio-20261023-gurney"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "source-reviewed",
+        "events": "selected-records",
+        "familyScope": "selected-public-records"
+      }
+    },
+    {
+      "id": "profile-jacky-ickx",
+      "entityType": "driver",
+      "entityId": "jacky-ickx",
+      "title": "杰基·伊克斯：雨战与跨项目车手",
+      "summary": "从摩托车越野、房车和F2进入最高级别赛场，F1生涯获得8场大奖赛胜利。",
+      "family": "父亲亦名Jacques Ickx，是比利时汽车记者；其早期竞赛经历始于摩托车项目。",
+      "familyStatus": "verified-public-biography",
+      "sections": [
+        {
+          "title": "1967年纽博格林",
+          "text": "驾驶Tyrrell报名的Matra F2赛车，在德国大奖赛中与前列F1赛车竞争，最终因悬挂故障退出。",
+          "sourceIds": [
+            "hist-bio-20261023-ickx"
+          ]
+        },
+        {
+          "title": "与McLaren的交集",
+          "text": "1973年德国站受邀驾驶第三辆厂队M23，在杰基·斯图尔特和塞维尔之后获得第三名。",
+          "sourceIds": [
+            "hist-bio-20261023-ickx"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "hist-bio-20261023-ickx"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "source-reviewed",
+        "events": "selected-records",
+        "familyScope": "selected-public-records"
+      }
+    },
+    {
+      "id": "profile-ronnie-peterson",
+      "entityType": "driver",
+      "entityId": "ronnie-peterson",
+      "title": "罗尼·彼得森：超级瑞典人的速度与队内角色",
+      "summary": "1970年驾驶Colin Crabbe车队的March 701完成F1首秀，随后成为March与Lotus的重要车手。",
+      "family": "F1官方历史回顾的1977年照片图注明确其妻为Barbro；本批仅核实这一公开亲属关系，父母职业与入行资助仍待补充。",
+      "familyStatus": "verified-public-biography",
+      "sections": [
+        {
+          "title": "蒙扎的成功",
+          "text": "1973、1974年驾驶Lotus，1976年驾驶March赢得意大利站；1978年重回Lotus并在南非、奥地利获胜。",
+          "sourceIds": [
+            "hist-bio-20261023-peterson"
+          ]
+        },
+        {
+          "title": "1978年的选择",
+          "text": "与Andretti的合同角色安排影响队内竞争。彼得森在蒙扎首圈连环事故中受重伤，随后在医院去世；该事件不能只以一条退赛记录概括。",
+          "sourceIds": [
+            "hist-bio-20261023-peterson"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "hist-bio-20261023-peterson"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "source-reviewed",
+        "events": "selected-records",
+        "familyScope": "selected-public-records"
+      }
+    },
+    {
+      "id": "profile-carlos-reutemann",
+      "entityType": "driver",
+      "entityId": "carlos-reutemann",
+      "title": "卡洛斯·罗伊特曼：一分之差与赛场外公共生涯",
+      "summary": "1972—1982年参与F1，为Brabham、Ferrari和Williams合计赢得12场大奖赛。",
+      "family": "出身阿根廷圣菲的农场家庭；F1官方传记记载祖父为瑞士德裔、父亲为阿根廷人、母亲为意大利人。不据此估算家产。",
+      "familyStatus": "verified-public-biography",
+      "sections": [
+        {
+          "title": "争冠历程",
+          "text": "四次进入年度车手前三；1981年最后一站与皮奎特争冠，最终以一分之差获得年度亚军。",
+          "sourceIds": [
+            "hist-bio-20261023-reutemann"
+          ]
+        },
+        {
+          "title": "跨项目与退役以后",
+          "text": "曾在阿根廷的世界拉力锦标赛获得两次领奖台；退役后转向政治，担任圣菲及阿根廷参议院公共职务。",
+          "sourceIds": [
+            "hist-bio-20261023-reutemann"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "hist-bio-20261023-reutemann",
+        "hist-bio-20261023-reutemann-family"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "source-reviewed",
+        "events": "selected-records",
+        "familyScope": "selected-public-records"
+      }
+    },
+    {
+      "id": "profile-clay-regazzoni",
+      "entityType": "driver",
+      "entityId": "clay-regazzoni",
+      "title": "克莱·雷加佐尼：从法拉利争冠到威廉姆斯首胜",
+      "summary": "1974年代表法拉利以52分获得年度车手亚军，1979年为威廉姆斯取得首场F1胜利。",
+      "family": "父亲Pio经营车身修理厂，母亲为Bruna Somazzi；本人接受鞍具制作训练后在父亲工坊工作。瑞士历史辞典另记其1966年与Mariapia Ranzi结婚。",
+      "familyStatus": "verified-public-biography",
+      "sections": [
+        {
+          "title": "1974年争冠",
+          "text": "官方年度积分榜记载，雷加佐尼52分、菲蒂帕尔迪55分，冠亚军相差三分。",
+          "sourceIds": [
+            "hist-bio-20261023-standings-1974"
+          ]
+        },
+        {
+          "title": "1979年银石",
+          "text": "1979年7月14日赢得英国大奖赛。该赛季还在摩纳哥、德国、意大利与加拿大登上领奖台。",
+          "sourceIds": [
+            "hist-bio-20261023-regazzoni-1979",
+            "hist-bio-20261023-williams-history"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "hist-bio-20261023-standings-1974",
+        "hist-bio-20261023-regazzoni-1979",
+        "hist-bio-20261023-williams-history",
+        "hist-bio-20261023-regazzoni-family"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "source-reviewed",
+        "events": "selected-records",
+        "familyScope": "selected-public-records"
+      }
+    },
+    {
+      "id": "profile-chris-amon",
+      "entityType": "driver",
+      "entityId": "chris-amon",
+      "title": "克里斯·阿蒙：世锦赛无冠与非锦标赛赢家",
+      "summary": "新西兰车手，驾驶Ferrari、March和Matra等赛车，多次争胜却未赢得F1世锦赛分站。",
+      "family": "在新西兰Bulls的家庭农场长大；原始访谈中谈到驾驶父亲1937年Ford，以及在农场工作时向父亲预支薪酬购置赛车。",
+      "familyStatus": "verified-public-biography",
+      "sections": [
+        {
+          "title": "必须区分的胜利",
+          "text": "1970年银石International Trophy与1971年阿根廷大奖赛均属非锦标赛，不能计入F1世锦赛分站胜场。",
+          "sourceIds": [
+            "hist-bio-20261023-amon"
+          ]
+        },
+        {
+          "title": "赛车与耐力赛",
+          "text": "1966年曾被安排加入McLaren的双车M2B计划，但资源不足使第二辆车未能正常投入；同年与布鲁斯·迈凯伦共赢勒芒。1972年法国站领跑后遇爆胎，最终第三。",
+          "sourceIds": [
+            "hist-bio-20261023-amon"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "hist-bio-20261023-amon",
+        "hist-bio-20261023-amon-family"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "source-reviewed",
+        "events": "selected-records",
+        "familyScope": "selected-public-records"
+      }
+    },
+    {
+      "id": "profile-david-coulthard",
+      "entityType": "driver",
+      "entityId": "david-coulthard",
+      "title": "大卫·库特哈德：迈凯伦时代的长期主力",
+      "summary": "从Williams测试车手成为正式车手，1996—2004年效力McLaren，2001年获得年度亚军。",
+      "family": "本人在F1采访中说妹妹也曾赛车，但家庭主要支持其职业发展。他将这一经历与后来支持女性赛车项目的动机联系起来；没有给出家庭投入金额。",
+      "familyStatus": "verified-public-biography",
+      "sections": [
+        {
+          "title": "Williams起步",
+          "text": "1994年塞纳去世后进入Williams正式阵容，1995年在葡萄牙Estoril获得F1首胜。",
+          "sourceIds": [
+            "hist-bio-20261023-coulthard"
+          ]
+        },
+        {
+          "title": "McLaren贡献",
+          "text": "1997年澳大利亚站为McLaren首胜；13场生涯大奖赛胜利中12场来自这段效力期，长期与哈基宁搭档。",
+          "sourceIds": [
+            "hist-bio-20261023-coulthard"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "hist-bio-20261023-coulthard",
+        "hist-bio-20261023-coulthard-family"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "source-reviewed",
+        "events": "selected-records",
+        "familyScope": "selected-public-records"
+      }
+    },
+    {
+      "id": "profile-rubens-barrichello",
+      "entityType": "driver",
+      "entityId": "rubens-barrichello",
+      "title": "鲁本斯·巴里切罗：长期服役与雨中的首胜",
+      "summary": "F1生涯跨19个赛季，曾效力Jordan、Stewart、Ferrari、Honda与Williams等队；在Ferrari获得9场胜利。",
+      "family": "本人回忆父亲曾出售自己的汽车，帮助他开始赛车；该经历收录于F1官方对2003年英国站的回顾，不据此延伸家庭资产推算。",
+      "familyStatus": "verified-public-biography",
+      "sections": [
+        {
+          "title": "法拉利时期",
+          "text": "为Ferrari完成102次大奖赛发车，是舒马赫主导时期的重要车手。这里的102为该队发车数，不是生涯总参赛场数。",
+          "sourceIds": [
+            "hist-bio-20261023-centurions"
+          ]
+        },
+        {
+          "title": "2000年德国站",
+          "text": "从第18位发车，在安全车与局部降雨的比赛中坚持使用干胎，取得其F1首胜；颁奖台上流泪成为代表画面。",
+          "sourceIds": [
+            "hist-bio-20261023-german-moments"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "hist-bio-20261023-centurions",
+        "hist-bio-20261023-german-moments",
+        "hist-bio-20261023-barrichello-family"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "source-reviewed",
+        "events": "selected-records",
+        "familyScope": "selected-public-records"
+      }
+    },
+    {
+      "id": "profile-felipe-massa",
+      "entityType": "driver",
+      "entityId": "felipe-massa",
+      "title": "费利佩·马萨：2008争冠与威廉姆斯告别",
+      "summary": "先后效力Sauber、Ferrari与Williams，获得11场大奖赛胜利；2008年年度亚军是其最高年度排名。",
+      "family": "F1官方2016年蒙扎报道确认其妻子及儿子Felipinho一同出席退役宣布活动；本批记录公开亲属关系，父母职业及早期资金规模仍未补入。",
+      "familyStatus": "verified-public-biography",
+      "sections": [
+        {
+          "title": "2008年的终局",
+          "text": "与汉密尔顿的争冠在巴西收官站最后阶段决定，马萨以微弱差距失去年度冠军。",
+          "sourceIds": [
+            "hist-bio-20261023-massa"
+          ]
+        },
+        {
+          "title": "两次退役决定",
+          "text": "原计划2016年底退役；博塔斯转投Mercedes后应Williams邀请重返2017赛季，2017年11月4日再次宣布将在赛季结束退役。",
+          "sourceIds": [
+            "hist-bio-20261023-massa"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "hist-bio-20261023-massa",
+        "hist-bio-20261023-massa-family"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "source-reviewed",
+        "events": "selected-records",
+        "familyScope": "selected-public-records"
+      }
+    },
+    {
+      "id": "profile-mark-webber",
+      "entityType": "driver",
+      "entityId": "mark-webber",
+      "title": "马克·韦伯：从米纳尔迪首秀到红牛与保时捷",
+      "summary": "2002年在主场墨尔本驾驶Minardi取得第五，2005年为Williams首次登台，2009年德国站赢得F1首胜。",
+      "family": "在Porsche原始访谈中回忆，家族在澳大利亚的农场饲养工作犬，祖父用犬群驱赶牛羊；此为其公开讲述的家庭生活背景，不推算土地及资产。",
+      "familyStatus": "verified-public-biography",
+      "sections": [
+        {
+          "title": "红牛的重要胜利",
+          "text": "2010和2012年赢得摩纳哥站，2013年结束F1生涯后转战Porsche耐力赛项目。",
+          "sourceIds": [
+            "hist-bio-20261023-webber"
+          ]
+        },
+        {
+          "title": "世界耐力赛冠军",
+          "text": "2015年与Timo Bernhard、Brendon Hartley驾驶Porsche 919 Hybrid赢得WEC车手世界冠军；这是耐力赛冠军，不能计作F1 WDC。",
+          "sourceIds": [
+            "hist-bio-20261023-webber"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "hist-bio-20261023-webber",
+        "hist-bio-20261023-webber-family"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "source-reviewed",
+        "events": "selected-records",
+        "familyScope": "selected-public-records"
+      }
+    },
+    {
+      "id": "profile-heinz-harald-frentzen",
+      "entityType": "driver",
+      "entityId": "heinz-harald-frentzen",
+      "title": "海因茨-哈拉尔德·弗伦岑：威廉姆斯首胜与乔丹争冠",
+      "summary": "1994年在Interlagos驾驶Sauber完成F1首秀，1997年Imola驾驶Williams夺得首胜。",
+      "family": "个人官网旧版VITA记载妻子Tanja及三个女儿；该栏属于当时公开自述，不据此推断2026年的家庭现状。",
+      "familyStatus": "verified-public-biography",
+      "sections": [
+        {
+          "title": "1999年的反弹",
+          "text": "转投Jordan后赢得法国与意大利站，参与年度争冠并最终年度第三；官方回顾强调其湿地单停策略及Jordan 199的竞争力。",
+          "sourceIds": [
+            "hist-bio-20261023-frentzen",
+            "hist-bio-20261023-1999-oral"
+          ]
+        },
+        {
+          "title": "效力分段",
+          "text": "个人官网逐年履历分别列出Sauber、Williams、Jordan、Prost及Arrows，并将2002年美国站为Sauber出赛单独记载。",
+          "sourceIds": [
+            "hist-bio-20261023-frentzen"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "hist-bio-20261023-frentzen",
+        "hist-bio-20261023-1999-oral"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "source-reviewed",
+        "events": "selected-records",
+        "familyScope": "selected-public-records"
+      }
+    },
+    {
+      "id": "profile-gerhard-berger",
+      "entityType": "driver",
+      "entityId": "gerhard-berger",
+      "title": "格哈德·伯格：十场胜利与塞纳的队友",
+      "summary": "1984年在ATS首次进入F1，先后效力Arrows、Benetton、Ferrari与McLaren，职业生涯赢得10场大奖赛。",
+      "family": "父亲经营奥地利运输业务。官方历史传记明确其运输业家庭背景；未延伸推断家庭财富金额。",
+      "familyStatus": "verified-public-biography",
+      "sections": [
+        {
+          "title": "首胜与McLaren",
+          "text": "1986年墨西哥站驾驶Benetton首胜；1990—1992年在McLaren与塞纳搭档，之后重回Ferrari。",
+          "sourceIds": [
+            "hist-bio-20261023-berger"
+          ]
+        },
+        {
+          "title": "1997年霍根海姆",
+          "text": "回归Benetton后取得最后一场F1胜利，该周末包揽杆位、胜利与最快圈。",
+          "sourceIds": [
+            "hist-bio-20261023-berger",
+            "hist-bio-20261023-german-moments"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "hist-bio-20261023-berger",
+        "hist-bio-20261023-german-moments"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "source-reviewed",
+        "events": "selected-records",
+        "familyScope": "selected-public-records"
+      }
+    },
+    {
+      "id": "profile-jean-alesi",
+      "entityType": "driver",
+      "entityId": "jean-alesi",
+      "title": "让·阿莱西：蒙特利尔的生日胜利",
+      "summary": "1989年驾驶Tyrrell首秀即第四，1991年加入Ferrari，直至1995年加拿大站才获得唯一F1分站胜利。",
+      "family": "儿子Giuliano也参加职业赛车。Giuliano在F2官方采访中说，父亲让他到13岁才开始卡丁车，希望由本人理解风险后作出选择。",
+      "familyStatus": "verified-public-biography",
+      "sections": [
+        {
+          "title": "1995年6月11日",
+          "text": "在31岁生日当天驾驶Ferrari 412 T2夺冠；舒马赫赛车发生变速箱问题进站后，他接过领先位置。",
+          "sourceIds": [
+            "hist-bio-20261023-alesi"
+          ]
+        },
+        {
+          "title": "胜利后的画面",
+          "text": "减速圈因燃油问题停车，随后乘坐舒马赫的Benetton返回维修区；该场景的原图及版权信息可在F1官方回顾定位。",
+          "sourceIds": [
+            "hist-bio-20261023-alesi"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "hist-bio-20261023-alesi",
+        "hist-bio-20261023-alesi-family"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "source-reviewed",
+        "events": "selected-records",
+        "familyScope": "selected-public-records"
+      }
+    },
+    {
+      "id": "profile-juan-pablo-montoya",
+      "entityType": "driver",
+      "entityId": "juan-pablo-montoya",
+      "title": "胡安·巴勃罗·蒙托亚：从美国赛场到F1",
+      "summary": "1998年国际F3000冠军、1999年CART冠军，随后进入Williams并在2001年意大利站取得F1首胜。",
+      "family": "儿子Sebastian参加职业赛车；2025年F1官方刊载其第一人称回忆，谈到父亲2005年获胜时的家庭照片，以及父亲对其职业选择的影响。",
+      "familyStatus": "verified-public-biography",
+      "sections": [
+        {
+          "title": "Williams与McLaren",
+          "text": "2003年赢摩纳哥和德国站，2004年赢巴西站；2005年转投McLaren，赢英国、意大利与巴西三站。",
+          "sourceIds": [
+            "hist-bio-20261023-montoya"
+          ]
+        },
+        {
+          "title": "项目转换",
+          "text": "2006年美国站后离开McLaren F1转向NASCAR。2021—2022年再与Arrow McLaren合作属于IndyCar，不延长其F1服役年份。",
+          "sourceIds": [
+            "hist-bio-20261023-montoya"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "hist-bio-20261023-montoya",
+        "hist-bio-20261023-montoya-family"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "source-reviewed",
+        "events": "selected-records",
+        "familyScope": "selected-public-records"
+      }
+    },
+    {
+      "id": "profile-ralf-schumacher",
+      "entityType": "driver",
+      "entityId": "ralf-schumacher",
+      "title": "拉尔夫·舒马赫：伊莫拉突破与丰田时期",
+      "summary": "2001年4月15日驾驶BMW Williams在伊莫拉取得F1首胜，后来又在Toyota建立一段独立的厂队经历。",
+      "family": "迈克尔·舒马赫的弟弟；F1官方回顾在导语明确两人的亲属关系。",
+      "familyStatus": "verified-public-biography",
+      "sections": [
+        {
+          "title": "首次胜利",
+          "text": "2001年圣马力诺站成为其职业生涯重要转折，也为BMW Williams合作带来首胜。",
+          "sourceIds": [
+            "hist-bio-20261023-ralf-first"
+          ]
+        },
+        {
+          "title": "2005—2007 Toyota",
+          "text": "三年效力期间取得三个领奖台，并在2005年日本站拿到杆位；2007年巴西站是其为Toyota参加的最后一场比赛。",
+          "sourceIds": [
+            "hist-bio-20261023-ralf-toyota"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "hist-bio-20261023-ralf-first",
+        "hist-bio-20261023-ralf-toyota"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "source-reviewed",
+        "events": "selected-records",
+        "familyScope": "selected-public-records"
+      }
+    },
+    {
+      "id": "profile-eddie-irvine",
+      "entityType": "driver",
+      "entityId": "eddie-irvine",
+      "title": "埃迪·埃尔文：1999年挺身争冠",
+      "summary": "1999年舒马赫在银石受伤后，埃尔文成为Ferrari争夺车手冠军的主要希望。",
+      "family": "1993年同期原始采访记载，他来自北爱尔兰Newtownards，父亲曾从事废品交易。未采用后来未经核实的家族财富数字。",
+      "familyStatus": "verified-public-biography",
+      "sections": [
+        {
+          "title": "接过主力角色",
+          "text": "在奥地利利用McLaren两车首圈碰撞获胜，随后又在德国站赢得比赛并取得积分领先。",
+          "sourceIds": [
+            "hist-bio-20261023-1999-oral"
+          ]
+        },
+        {
+          "title": "队内安排与争议",
+          "text": "霍根海姆站Ferrari让替补车手Mika Salo让出领先位置协助其争冠。此处记录具体队令及回顾来源，不把队友贡献隐藏在最终名次里。",
+          "sourceIds": [
+            "hist-bio-20261023-1999-oral"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "hist-bio-20261023-1999-oral",
+        "hist-bio-20261023-irvine-family"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "source-reviewed",
+        "events": "selected-records",
+        "familyScope": "selected-public-records"
+      }
+    },
+    {
+      "id": "profile-rene-arnoux",
+      "entityType": "driver",
+      "entityId": "rene-arnoux",
+      "title": "勒内·阿尔努：第戎缠斗与法拉利争冠",
+      "summary": "曾驾驶Martini、Surtees、Renault、Ferrari及Ligier，1983年获得年度第三并帮助Ferrari赢得WCC。",
+      "family": "在2001年原始访谈中说，父亲在Grenoble做公司会计，为他制作卡丁车；父子共同克服经费限制，前往赛车学校争取发展机会。",
+      "familyStatus": "verified-public-biography",
+      "sections": [
+        {
+          "title": "1979年第戎",
+          "text": "与吉尔·维伦纽夫为法国站第二名展开连续近身攻防，成为其最具代表性的比赛片段。",
+          "sourceIds": [
+            "hist-bio-20261023-arnoux"
+          ]
+        },
+        {
+          "title": "雷诺队友矛盾",
+          "text": "在F1官方播客回顾中谈及与Prost的紧张关系及1982年法国站未让出胜利的决定，后来转投Ferrari；该部分是当事人回忆，应结合赛事记录理解。",
+          "sourceIds": [
+            "hist-bio-20261023-arnoux"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "hist-bio-20261023-arnoux",
+        "hist-bio-20261023-arnoux-family"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "source-reviewed",
+        "events": "selected-records",
+        "familyScope": "selected-public-records"
+      }
+    },
+    {
+      "id": "profile-jacques-laffite",
+      "entityType": "driver",
+      "entityId": "jacques-laffite",
+      "title": "雅克·拉菲特：利吉耶的标志性车手",
+      "summary": "1973年法国F3冠军，1974年为Frank Williams的早期车队参加F1，1975年欧洲F2冠军；1976年加入Ligier。",
+      "family": "Ligier官方传记记载，他曾为姻亲Jean-Pierre Jabouille担任机械师，这段家庭及工作联系是其入行经历的一部分。",
+      "familyStatus": "verified-public-biography",
+      "sections": [
+        {
+          "title": "Ligier首胜",
+          "text": "1977年在瑞典Anderstorp带来Ligier首场大奖赛胜利；1979年驾驶JS11连续在阿根廷、巴西获胜并参与争冠。",
+          "sourceIds": [
+            "hist-bio-20261023-laffite"
+          ]
+        },
+        {
+          "title": "重返与事故",
+          "text": "两年Williams经历后于1985年重回Ligier，1986年Brands Hatch连环碰撞造成重伤并结束F1生涯，康复后仍参加其他赛事。",
+          "sourceIds": [
+            "hist-bio-20261023-laffite"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "hist-bio-20261023-laffite"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "source-reviewed",
+        "events": "selected-records",
+        "familyScope": "selected-public-records"
+      }
+    },
+    {
+      "id": "profile-didier-pironi",
+      "entityType": "driver",
+      "entityId": "didier-pironi",
+      "title": "迪迪埃·皮罗尼：1982年的领跑者",
+      "summary": "1982年驾驶Ferrari在圣马力诺和荷兰获胜，并一度以39分领跑年度车手积分榜。",
+      "family": "家庭背景资料本批未核实",
+      "familyStatus": "not-reviewed",
+      "sections": [
+        {
+          "title": "可定位的分站",
+          "text": "圣马力诺站胜利日期为1982年4月25日，荷兰站为7月3日；两场均计入F1世锦赛。",
+          "sourceIds": [
+            "hist-bio-20261023-pironi-1982"
+          ]
+        },
+        {
+          "title": "生涯被迫终止",
+          "text": "德国大奖赛周末事故造成重伤，结束其F1驾驶生涯；最终冠军由Keke Rosberg获得，不能把暂时领跑当作已经夺冠。",
+          "sourceIds": [
+            "hist-bio-20261023-title-comebacks"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "hist-bio-20261023-pironi-1982",
+        "hist-bio-20261023-title-comebacks"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "pending",
+        "events": "selected-records",
+        "familyScope": "selected-public-records"
+      }
+    },
+    {
+      "id": "profile-patrick-depailler",
+      "entityType": "driver",
+      "entityId": "patrick-depailler",
+      "title": "帕特里克·德派耶：泰瑞尔与利吉耶的胜利",
+      "summary": "Tyrrell六轮P34的重要开发与参赛车手，后转投Ligier；职业经历包含1978摩纳哥和1979西班牙两场F1胜利。",
+      "family": "1998年原始家属及同行访谈记载，父亲是Clermont-Ferrand市政建筑师；其妻Huop及儿子Loic也接受了采访。家庭记述与具体比赛成绩分别收录。",
+      "familyStatus": "verified-public-biography",
+      "sections": [
+        {
+          "title": "P34的开发与比赛",
+          "text": "1976年在Jarama驾驶P34完成该车型首秀并排位第三；当年瑞典站与Scheckter包揽一二。F1官方技术回顾将其列为项目的重要推手。",
+          "sourceIds": [
+            "hist-bio-20261023-depailler-p34"
+          ]
+        },
+        {
+          "title": "职业转折",
+          "text": "1974年成为Tyrrell全季车手，1978年摩纳哥首胜；1979年Ligier西班牙获胜，随后因滑翔翼事故中断赛季。1980年在Hockenheim测试Alfa Romeo时遇难。",
+          "sourceIds": [
+            "hist-bio-20261023-depailler-family",
+            "hist-bio-20261023-depailler-1978",
+            "hist-bio-20261023-depailler-1979"
+          ]
+        },
+        {
+          "title": "资料边界",
+          "text": "本批以原始访谈补充入行、家庭及开发角色；言论全文、事故文件和完整生平仍需继续核验。",
+          "sourceIds": [
+            "hist-bio-20261023-depailler-family",
+            "hist-bio-20261023-depailler-p34"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "hist-bio-20261023-depailler-1978",
+        "hist-bio-20261023-depailler-1979",
+        "hist-bio-20261023-depailler-family",
+        "hist-bio-20261023-depailler-p34"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "source-reviewed",
+        "events": "selected-records",
+        "familyScope": "selected-public-records"
+      }
+    },
+    {
+      "id": "profile-riccardo-patrese",
+      "entityType": "driver",
+      "entityId": "riccardo-patrese",
+      "title": "里卡多·帕特雷塞：十七季的长期竞争者",
+      "summary": "1974年卡丁车世界冠军、1976年欧洲F3冠军；1977—1993年F1生涯获得6场胜利，1992年年度亚军。",
+      "family": "个人官网刊载的70岁访谈记载：父亲Mario从商，母亲Elena教授文学，兄弟Alberto后来成为Alfa Romeo机械工程师。",
+      "familyStatus": "verified-public-biography",
+      "sections": [
+        {
+          "title": "车队历程",
+          "text": "先后驾驶Shadow、Arrows、Brabham、Alfa Romeo、Williams和Benetton，期间曾重返Brabham。分段履历应分别记录，不能合并成一次连续任职。",
+          "sourceIds": [
+            "hist-bio-20261023-patrese-interview"
+          ]
+        },
+        {
+          "title": "跨项目经历",
+          "text": "除F1外也为Lancia参加世界跑车赛事，驾驶身份覆盖单座与耐力赛车。个人官网以历史资料与访谈保留其职业经历。",
+          "sourceIds": [
+            "hist-bio-20261023-patrese",
+            "hist-bio-20261023-patrese-interview"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "hist-bio-20261023-patrese",
+        "hist-bio-20261023-patrese-interview"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "source-reviewed",
+        "events": "selected-records",
+        "familyScope": "selected-public-records"
+      }
+    },
+    {
+      "id": "profile-elio-de-angelis",
+      "entityType": "driver",
+      "entityId": "elio-de-angelis",
+      "title": "埃利奥·德安吉利斯：莲花车手与钢琴家",
+      "summary": "Lotus时期曾先后与Mansell和Senna搭档，兼有古典钢琴训练背景。1986年在测试事故中去世。",
+      "family": "F1官方人物回顾明确记载其出生于富裕家庭，但没有给出可核财产金额，本档不量化家产。",
+      "familyStatus": "verified-public-biography",
+      "sections": [
+        {
+          "title": "1982奥地利首胜",
+          "text": "1982年8月15日以0.050秒优势击败Rosberg，驾驶Lotus Ford获得大奖赛胜利。",
+          "sourceIds": [
+            "hist-bio-20261023-austria-1982"
+          ]
+        },
+        {
+          "title": "1985圣马力诺站",
+          "text": "1985年5月5日驾驶Lotus Renault赢得圣马力诺大奖赛。其钢琴演奏也出现在1982年南非车手抗议期间。",
+          "sourceIds": [
+            "hist-bio-20261023-elio-1985",
+            "hist-bio-20261023-elio"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "hist-bio-20261023-elio",
+        "hist-bio-20261023-austria-1982",
+        "hist-bio-20261023-elio-1985"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "source-reviewed",
+        "events": "selected-records",
+        "familyScope": "selected-public-records"
+      }
+    },
+    {
+      "id": "profile-andrea-de-cesaris",
+      "entityType": "driver",
+      "entityId": "andrea-de-cesaris",
+      "title": "安德烈亚·德·切萨里斯：速度、事故与赞助关系",
+      "summary": "1980年进入Alfa Romeo，1981年转投McLaren；其长期F1生涯始终未取得大奖赛胜利。",
+      "family": "McLaren官方历史页记载，其家庭与Philip Morris的商业联系曾帮助安排早期F1机会；这不等于公开了具体赞助或家族资产金额。",
+      "familyStatus": "verified-public-biography",
+      "sections": [
+        {
+          "title": "McLaren的一季",
+          "text": "1981年驾驶MP4参赛，但多次事故削弱了车队对其续约的意愿，随后由回归的Lauda接替。",
+          "sourceIds": [
+            "hist-bio-20261023-de-cesaris"
+          ]
+        },
+        {
+          "title": "评价与证据",
+          "text": "McLaren自己的历史回顾同时承认其速度及事故问题；档案保留出处，避免只用外号代替其全部职业经历。",
+          "sourceIds": [
+            "hist-bio-20261023-de-cesaris"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "hist-bio-20261023-de-cesaris"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "source-reviewed",
+        "events": "selected-records",
+        "familyScope": "selected-public-records"
+      }
+    },
+    {
+      "id": "profile-michele-alboreto",
+      "entityType": "driver",
+      "entityId": "michele-alboreto",
+      "title": "米凯莱·阿尔博雷托：法拉利争冠与耐力赛",
+      "summary": "1985年为Ferrari取得年度亚军，当年赢得加拿大与德国大奖赛，后来成为Audi跑车项目车手。",
+      "family": "Audi在2001年同期公告中提及妻子Nadia及两个女儿；本档只确认公开家属记录，不推断其家庭现状。",
+      "familyStatus": "verified-public-biography",
+      "sections": [
+        {
+          "title": "1985年两场胜利",
+          "text": "6月16日加拿大站、8月4日德国站均驾驶Ferrari获胜。",
+          "sourceIds": [
+            "hist-bio-20261023-alboreto-1985"
+          ]
+        },
+        {
+          "title": "耐力赛与事故",
+          "text": "2001年在Sebring获得耐力赛胜利；4月25日于Lausitzring测试Audi R8时遇难。事故发生日按Audi同期正式公告登记。",
+          "sourceIds": [
+            "hist-bio-20261023-alboreto"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "hist-bio-20261023-alboreto",
+        "hist-bio-20261023-alboreto-1985"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "source-reviewed",
+        "events": "selected-records",
+        "familyScope": "selected-public-records"
+      }
+    },
+    {
+      "id": "profile-stefan-johansson",
+      "entityType": "driver",
+      "entityId": "stefan-johansson",
+      "title": "斯特凡·约翰松：法拉利与迈凯伦的无冠车手",
+      "summary": "1983年驾驶Spirit-Honda进入F1常规竞争，1985—1986年效力Ferrari，1987年转投McLaren。",
+      "family": "家庭背景资料本批未核实",
+      "familyStatus": "not-reviewed",
+      "sections": [
+        {
+          "title": "替补与机会",
+          "text": "1984年在意大利站代替Senna驾驶Toleman取得第四，为其争取下一阶段机会；1985年Arnoux离队后加入Ferrari。",
+          "sourceIds": [
+            "hist-bio-20261023-johansson"
+          ]
+        },
+        {
+          "title": "顶级车队经历",
+          "text": "1985年在加拿大和底特律获亚军；1987年与Prost搭档，后转向其他F1车队及北美IndyCar。",
+          "sourceIds": [
+            "hist-bio-20261023-johansson"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "hist-bio-20261023-johansson"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "pending",
+        "events": "selected-records",
+        "familyScope": "selected-public-records"
+      }
+    },
+    {
+      "id": "profile-johnny-herbert",
+      "entityType": "driver",
+      "entityId": "johnny-herbert",
+      "title": "约翰尼·赫伯特：重伤复出与斯图尔特首胜",
+      "summary": "1988年F3000严重腿脚伤势后重返赛场，1989年驾驶Benetton在巴西F1首秀即获第四。",
+      "family": "家庭背景资料本批未核实",
+      "familyStatus": "not-reviewed",
+      "sections": [
+        {
+          "title": "复出之路",
+          "text": "经过数月康复，由Benetton的Peter Collins坚持给他机会；此人为车队管理者，并非1950年代Ferrari车手。",
+          "sourceIds": [
+            "hist-bio-20261023-herbert-comeback"
+          ]
+        },
+        {
+          "title": "1999年纽博格林",
+          "text": "在欧洲站变化天气中作出正确换胎决定，拿下生涯第三场、也是最后一场F1胜利，同时成就Stewart车队的唯一胜利。",
+          "sourceIds": [
+            "hist-bio-20261023-herbert-1999"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "hist-bio-20261023-herbert-comeback",
+        "hist-bio-20261023-herbert-1999"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "pending",
+        "events": "selected-records",
+        "familyScope": "selected-public-records"
+      }
+    },
+    {
+      "id": "profile-martin-brundle",
+      "entityType": "driver",
+      "entityId": "martin-brundle",
+      "title": "马丁·布伦德尔：单座与跑车双线职业",
+      "summary": "1983年与Senna争夺英国F3冠军，后来长期参加F1，并在Jaguar跑车项目取得世界冠军和勒芒胜利。",
+      "family": "父亲John是拉力车手，也经营汽车贸易；Martin先参加房车，再转入F3，成长环境与汽车业务直接相关。",
+      "familyStatus": "verified-public-biography",
+      "sections": [
+        {
+          "title": "Jaguar成功",
+          "text": "1988年世界跑车冠军，1990年勒芒24小时冠军；跑车冠军与F1车手冠军属于不同赛事体系。",
+          "sourceIds": [
+            "hist-bio-20261023-brundle"
+          ]
+        },
+        {
+          "title": "1994 McLaren",
+          "text": "为争取McLaren席位推迟接受Jordan机会，最终与Hakkinen搭档。",
+          "sourceIds": [
+            "hist-bio-20261023-brundle"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "hist-bio-20261023-brundle"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "source-reviewed",
+        "events": "selected-records",
+        "familyScope": "selected-public-records"
+      }
+    },
+    {
+      "id": "profile-olivier-panis",
+      "entityType": "driver",
+      "entityId": "olivier-panis",
+      "title": "奥利维耶·潘尼斯：摩纳哥奇迹与测试生涯",
+      "summary": "1996年驾驶Ligier在摩纳哥从第14位发车获胜；后期在Toyota兼任正式车手及测试车手。",
+      "family": "家庭背景资料本批未核实",
+      "familyStatus": "not-reviewed",
+      "sections": [
+        {
+          "title": "1996摩纳哥",
+          "text": "干湿交替与大量退赛中把握机会，Hill和Alesi先后退出后取得领先并获胜。原页照片记录其减速圈挥动法国旗的场面。",
+          "sourceIds": [
+            "hist-bio-20261023-panis-monaco"
+          ]
+        },
+        {
+          "title": "角色变化",
+          "text": "2003—2004年为Toyota正式赛车，2005—2006年专注测试；2006年12月在Jerez完成告别测试。测试任职不计为正式参赛赛季。",
+          "sourceIds": [
+            "hist-bio-20261023-panis-toyota"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "hist-bio-20261023-panis-monaco",
+        "hist-bio-20261023-panis-toyota"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "pending",
+        "events": "selected-records",
+        "familyScope": "selected-public-records"
+      }
+    },
+    {
+      "id": "profile-jean-pierre-jabouille",
+      "entityType": "driver",
+      "entityId": "jean-pierre-jabouille",
+      "title": "让-皮埃尔·雅布耶：雷诺涡轮计划的开创者",
+      "summary": "1976年欧洲F2冠军，1977年参与Renault进入F1的涡轮项目，1979年赢得厂队首胜。",
+      "family": "Ligier官方Laffite传记确认两人有姻亲关系，Laffite早年还曾为Jabouille担任机械师。",
+      "familyStatus": "verified-public-biography",
+      "sections": [
+        {
+          "title": "1979年第戎",
+          "text": "在法国主场领先Villeneuve与Arnoux获胜。人们常回顾的第二名缠斗发生在其身后，不能因此忽略获胜者。",
+          "sourceIds": [
+            "hist-bio-20261023-jabouille"
+          ]
+        },
+        {
+          "title": "工程与成绩",
+          "text": "1980年再赢奥地利站。Alpine官方追悼将其称为出色工程师及先驱；其职业角色兼有驾驶和研发。",
+          "sourceIds": [
+            "hist-bio-20261023-jabouille"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "hist-bio-20261023-jabouille",
+        "hist-bio-20261023-laffite"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "source-reviewed",
+        "events": "selected-records",
+        "familyScope": "selected-public-records"
+      }
+    },
+    {
+      "id": "profile-jo-siffert",
+      "entityType": "driver",
+      "entityId": "jo-siffert",
+      "title": "乔·西费尔特：跨项目的瑞士车手",
+      "summary": "从摩托车转入汽车赛事，1962年进入F1，赢得1968年英国和1971年奥地利大奖赛。",
+      "family": "父亲Alois、母亲Marie（娘家姓Achermann）；本人曾接受汽车钣金工训练。亲属信息据瑞士历史辞典。",
+      "familyStatus": "verified-public-biography",
+      "sections": [
+        {
+          "title": "进入国际赛场",
+          "text": "1959年瑞士350cc摩托车冠军，1961年欧洲Formula Junior冠军，随后参加F1及Porsche等跑车项目。",
+          "sourceIds": [
+            "hist-bio-20261023-siffert"
+          ]
+        },
+        {
+          "title": "1971年生涯终点",
+          "text": "1971年10月24日在Brands Hatch赛事中遇难；其职业活动也包含F2与Can-Am，不能全计作F1比赛。",
+          "sourceIds": [
+            "hist-bio-20261023-siffert"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "hist-bio-20261023-siffert"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "source-reviewed",
+        "events": "selected-records",
+        "familyScope": "selected-public-records"
+      }
+    },
+    {
+      "id": "profile-pedro-rodriguez",
+      "entityType": "driver",
+      "entityId": "pedro-rodriguez",
+      "title": "佩德罗·罗德里格斯：墨西哥赛车先驱",
+      "summary": "1963年为Lotus参加F1，1967年驾驶Cooper在南非获首胜，1970年驾驶BRM赢得比利时站。",
+      "family": "与弟弟Ricardo同在墨西哥城成长，早期由富裕父亲支持摩托车及汽车赛事；公开回顾未给出具体家庭投入金额。",
+      "familyStatus": "verified-public-biography",
+      "sections": [
+        {
+          "title": "兄弟的不同路径",
+          "text": "弟弟Ricardo更早进入Ferrari；Pedro在其1962年去世后暂减赛事安排，后重新投入国际跑车及F1。",
+          "sourceIds": [
+            "hist-bio-20261023-rodriguez"
+          ]
+        },
+        {
+          "title": "世锦赛与非锦标赛",
+          "text": "1970年在高速旧斯帕击败Chris Amon；1971年Oulton Park的International Spring Trophy胜利属于非锦标赛，单独计数。",
+          "sourceIds": [
+            "hist-bio-20261023-rodriguez"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "hist-bio-20261023-rodriguez"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "source-reviewed",
+        "events": "selected-records",
+        "familyScope": "selected-public-records"
+      }
+    },
+    {
+      "id": "profile-wolfgang-von-trips",
+      "entityType": "driver",
+      "entityId": "wolfgang-von-trips",
+      "title": "沃尔夫冈·冯·特里普斯：1961年的法拉利争冠者",
+      "summary": "1961年驾驶Ferrari赢得荷兰及英国大奖赛，赛季在蒙扎事故中遇难，最终年度亚军。",
+      "family": "来自Berghe von Trips贵族家族；纪念基金会保留家族历史。贵族身份不自动等同可量化的个人财富。",
+      "familyStatus": "verified-public-biography",
+      "sections": [
+        {
+          "title": "两场世锦赛胜利",
+          "text": "1961年5月22日Zandvoort及7月15日Aintree的官方赛果均将其列为冠军。",
+          "sourceIds": [
+            "hist-bio-20261023-von-trips-1961"
+          ]
+        },
+        {
+          "title": "悲剧与纪念",
+          "text": "1961年9月10日意大利站事故导致本人及观众死亡。基金会保存其历史与争议资料；此摘要不以回顾文章替代事故原始调查。",
+          "sourceIds": [
+            "hist-bio-20261023-von-trips-family"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "hist-bio-20261023-von-trips-family",
+        "hist-bio-20261023-von-trips-1961"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "source-reviewed",
+        "events": "selected-records",
+        "familyScope": "selected-public-records"
+      }
+    },
+    {
+      "id": "profile-peter-collins",
+      "entityType": "driver",
+      "entityId": "peter-collins",
+      "title": "彼得·柯林斯：法拉利1950年代的英国车手",
+      "summary": "1956年加入Ferrari后首次登台并获胜，最终年度第三；1957—1958年与Hawthorn同队。",
+      "family": "家庭背景资料本批未核实",
+      "familyStatus": "not-reviewed",
+      "sections": [
+        {
+          "title": "1958年银石",
+          "text": "英国站夺得生涯第三场世锦赛胜利，这是其最后一胜。",
+          "sourceIds": [
+            "hist-bio-20261023-ferrari-british"
+          ]
+        },
+        {
+          "title": "短暂生涯",
+          "text": "随后在纽博格林挑战Tony Brooks时发生致命事故，年仅26岁。",
+          "sourceIds": [
+            "hist-bio-20261023-ferrari-british"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "hist-bio-20261023-ferrari-british"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "pending",
+        "events": "selected-records",
+        "familyScope": "selected-public-records"
+      }
+    },
+    {
+      "id": "profile-tony-brooks",
+      "entityType": "driver",
+      "entityId": "tony-brooks",
+      "title": "托尼·布鲁克斯：赛车牙医",
+      "summary": "一边修读曼彻斯特大学牙科，一边开始赛车，1956年取得牙医资格；F1共赢六场大奖赛。",
+      "family": "F1官方Ferrari英国车手专题说明牙科也是其家庭职业；本人先完成牙科训练，再逐步把重心转向赛车。",
+      "familyStatus": "verified-public-biography",
+      "sections": [
+        {
+          "title": "共享首胜",
+          "text": "1957年Aintree英国站与Moss共享胜利，随后为Vanwall及Ferrari争胜，1959年接近年度冠军。",
+          "sourceIds": [
+            "hist-bio-20261023-brooks"
+          ]
+        },
+        {
+          "title": "1961告别",
+          "text": "最后一场F1比赛在Watkins Glen为BRM登上领奖台，此后转向商业事务。",
+          "sourceIds": [
+            "hist-bio-20261023-brooks"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "hist-bio-20261023-brooks",
+        "hist-bio-20261023-ferrari-british"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "source-reviewed",
+        "events": "selected-records",
+        "familyScope": "selected-public-records"
+      }
+    },
+    {
+      "id": "profile-luigi-fagioli",
+      "entityType": "driver",
+      "entityId": "luigi-fagioli",
+      "title": "路易吉·法吉奥利：最年长的世锦赛分站赢家",
+      "summary": "战前已成名的意大利车手，1951年法国站53岁时与Fangio共享胜利。",
+      "family": "家庭背景资料本批未核实",
+      "familyStatus": "not-reviewed",
+      "sections": [
+        {
+          "title": "共享驾驶的记录",
+          "text": "1951年7月1日Reims，8号Alfa Romeo被列为共享胜利，法吉奥利在该车所得4分。",
+          "sourceIds": [
+            "hist-bio-20261023-fagioli-1951"
+          ]
+        },
+        {
+          "title": "纪录的含义",
+          "text": "这场共享胜利形成其最年长F1分站赢家纪录，不能将共享两位车手拆成两场比赛。",
+          "sourceIds": [
+            "hist-bio-20261023-one-win"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "hist-bio-20261023-one-win",
+        "hist-bio-20261023-fagioli-1951"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "pending",
+        "events": "selected-records",
+        "familyScope": "selected-public-records"
+      }
+    },
+    {
+      "id": "profile-luigi-musso",
+      "entityType": "driver",
+      "entityId": "luigi-musso",
+      "title": "路易吉·穆索：共享胜利时代的法拉利车手",
+      "summary": "1953年为Maserati进入F1，1956年转投Ferrari时在阿根廷与Fangio共享首胜。",
+      "family": "家庭背景资料本批未核实",
+      "familyStatus": "not-reviewed",
+      "sections": [
+        {
+          "title": "1956年阿根廷",
+          "text": "1月22日交出34号Ferrari由Fangio接续驾驶，官方结果将两人均列为胜者，穆索获得4分。",
+          "sourceIds": [
+            "hist-bio-20261023-musso-1956",
+            "hist-bio-20261023-one-win"
+          ]
+        },
+        {
+          "title": "生涯终点",
+          "text": "继续参加1957赛季后，在1958年法国大奖赛事故中去世。",
+          "sourceIds": [
+            "hist-bio-20261023-italian-winners"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "hist-bio-20261023-italian-winners",
+        "hist-bio-20261023-musso-1956",
+        "hist-bio-20261023-one-win"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "pending",
+        "events": "selected-records",
+        "familyScope": "selected-public-records"
+      }
+    },
+    {
+      "id": "profile-ludovico-scarfiotti",
+      "entityType": "driver",
+      "entityId": "ludovico-scarfiotti",
+      "title": "卢多维科·斯卡尔菲奥蒂：蒙扎本土冠军",
+      "summary": "间歇参加1960年代F1，1966年为Ferrari赢得意大利大奖赛，也在耐力赛和登山赛活动。",
+      "family": "家庭背景资料本批未核实",
+      "familyStatus": "not-reviewed",
+      "sections": [
+        {
+          "title": "1966年9月4日",
+          "text": "蒙扎领先Parkes获胜，Ferrari包揽前两名；这也是其唯一F1世锦赛分站胜利。",
+          "sourceIds": [
+            "hist-bio-20261023-scarfiotti-1966"
+          ]
+        },
+        {
+          "title": "多项目履历",
+          "text": "1963年与Bandini赢得勒芒24小时；1968年在登山赛练习期间遇难。",
+          "sourceIds": [
+            "hist-bio-20261023-italian-winners"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "hist-bio-20261023-italian-winners",
+        "hist-bio-20261023-scarfiotti-1966"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "pending",
+        "events": "selected-records",
+        "familyScope": "selected-public-records"
+      }
+    },
+    {
+      "id": "profile-piero-taruffi",
+      "entityType": "driver",
+      "entityId": "piero-taruffi",
+      "title": "皮耶罗·塔鲁菲：从摩托车到世锦赛冠军领奖台",
+      "summary": "意大利跨项目车手，1950—1956年参与汽车世锦赛，之前已在摩托车赛事取得成功。",
+      "family": "家庭背景资料本批未核实",
+      "familyStatus": "not-reviewed",
+      "sections": [
+        {
+          "title": "唯一世锦赛分站胜利",
+          "text": "1952年5月18日在Bremgarten驾驶Ferrari赢得瑞士大奖赛。",
+          "sourceIds": [
+            "hist-bio-20261023-taruffi-1952"
+          ]
+        },
+        {
+          "title": "生涯范围",
+          "text": "F1官方回顾同时记录其耐力赛成绩；不同赛事项目的胜利与参赛时长分开统计。",
+          "sourceIds": [
+            "hist-bio-20261023-italian-winners"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "hist-bio-20261023-italian-winners",
+        "hist-bio-20261023-taruffi-1952"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "pending",
+        "events": "selected-records",
+        "familyScope": "selected-public-records"
+      }
+    },
+    {
+      "id": "profile-alessandro-nannini",
+      "entityType": "driver",
+      "entityId": "alessandro-nannini",
+      "title": "亚历山德罗·纳尼尼：铃鹿胜利与突然中断的F1生涯",
+      "summary": "1986—1987年为Minardi参赛，1988年加入Benetton，1989年赢得日本大奖赛。",
+      "family": "家庭背景资料本批未核实",
+      "familyStatus": "not-reviewed",
+      "sections": [
+        {
+          "title": "1989年铃鹿裁决",
+          "text": "道路冲线第二；Senna因赛后取消资格，纳尼尼成为正式胜者。正式分类与道路顺序分别呈现。",
+          "sourceIds": [
+            "hist-bio-20261023-one-win"
+          ]
+        },
+        {
+          "title": "事故后的变化",
+          "text": "1990年直升机事故造成严重手臂损伤，F1生涯被迫终止；后来回到房车比赛。",
+          "sourceIds": [
+            "hist-bio-20261023-italian-winners"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "hist-bio-20261023-italian-winners",
+        "hist-bio-20261023-one-win"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "pending",
+        "events": "selected-records",
+        "familyScope": "selected-public-records"
+      }
+    },
+    {
+      "id": "profile-alex-zanardi",
+      "entityType": "driver",
+      "entityId": "alex-zanardi",
+      "title": "亚历克斯·扎纳尔迪：赛车与残奥会的两段职业",
+      "summary": "曾为Jordan、Minardi、Lotus和Williams参加F1；1997—1998年在美国赢得两届CART冠军。",
+      "family": "家庭背景资料本批未核实",
+      "familyStatus": "not-reviewed",
+      "sections": [
+        {
+          "title": "F1与美国赛场",
+          "text": "1999年回归Williams，但该次合作未能取得预期成果；CART冠军不计入F1 WDC。",
+          "sourceIds": [
+            "hist-bio-20261023-zanardi-f1",
+            "hist-bio-20261023-zanardi-ipc"
+          ]
+        },
+        {
+          "title": "转向手摇自行车",
+          "text": "2001年Lausitzring严重事故后继续运动生涯，在2012及2016两届残奥会合计四金两银；2026年IPC发布官方悼念。",
+          "sourceIds": [
+            "hist-bio-20261023-zanardi-ipc"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "hist-bio-20261023-zanardi-f1",
+        "hist-bio-20261023-zanardi-ipc"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "pending",
+        "events": "selected-records",
+        "familyScope": "selected-public-records"
+      }
+    },
+    {
+      "id": "profile-ukyo-katayama",
+      "entityType": "driver",
+      "entityId": "ukyo-katayama",
+      "title": "片山右京：泰瑞尔时期的日本车手",
+      "summary": "1991年日本F3000冠军，1992年由Venturi进入F1，后在Tyrrell取得世锦赛积分。",
+      "family": "家庭背景资料本批未核实",
+      "familyStatus": "not-reviewed",
+      "sections": [
+        {
+          "title": "1994赛季",
+          "text": "以巴西和圣马力诺第五名为该年最佳结果，当时只有前六名得分。",
+          "sourceIds": [
+            "hist-bio-20261023-japanese-drivers"
+          ]
+        },
+        {
+          "title": "参赛与完赛",
+          "text": "F1经历跨六个赛季，退赛较多；参赛季数与被列入最终分类的场次不是同一个指标，不能混算服役时长。",
+          "sourceIds": [
+            "hist-bio-20261023-japanese-drivers"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "hist-bio-20261023-japanese-drivers"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "pending",
+        "events": "selected-records",
+        "familyScope": "selected-public-records"
+      }
+    },
+    {
+      "id": "profile-aguri-suzuki",
+      "entityType": "driver",
+      "entityId": "aguri-suzuki",
+      "title": "铃木亚久里：日本首位F1领奖台车手",
+      "summary": "1988年日本F3000冠军，同年在日本站首次发车；1990年在主场Suzuka获得第三。",
+      "family": "家庭背景资料本批未核实",
+      "familyStatus": "not-reviewed",
+      "sections": [
+        {
+          "title": "艰难的全季起步",
+          "text": "1989年效力Zakspeed时16站均未通过预排位，不能将报名场次计作实际发车场次。",
+          "sourceIds": [
+            "hist-bio-20261023-japanese-drivers"
+          ]
+        },
+        {
+          "title": "从车手到创办人",
+          "text": "赛车生涯结束后创立Honda支持的Super Aguri；2006年进入F1，2008年因资金问题结束参赛。",
+          "sourceIds": [
+            "hist-bio-20261023-japanese-drivers"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "hist-bio-20261023-japanese-drivers"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "pending",
+        "events": "selected-records",
+        "familyScope": "selected-public-records"
+      }
+    }
+  ],
+  "personnel": [],
+  "finances": [],
+  "rules": [],
+  "lineages": [],
+  "events": []
+}

@@ -1,0 +1,37 @@
+{
+  "basis": "举办地当地比赛日期；保留上游日期，不按浏览者时区自动改写。",
+  "corrections": [
+    {
+      "raceId": 1100,
+      "sourceDate": "2023-11-19",
+      "localDate": "2023-11-18",
+      "timeZone": "America/Los_Angeles",
+      "reason": "22:00当地周六开赛，上游使用UTC次日。",
+      "sourceUrl": "https://www.formula1.com/en/latest/article/formula-1-heineken-silver-las-vegas-grand-prix-2023-timetable.3hFr7uv6vXhKq4xhn4GKyF"
+    },
+    {
+      "raceId": 1123,
+      "sourceDate": "2024-11-24",
+      "localDate": "2024-11-23",
+      "timeZone": "America/Los_Angeles",
+      "reason": "当地周六夜赛，上游使用UTC次日。",
+      "sourceUrl": "https://corp.formula1.com/formula-1-announces-calendar-for-2024/"
+    },
+    {
+      "raceId": 1147,
+      "sourceDate": "2025-11-23",
+      "localDate": "2025-11-22",
+      "timeZone": "America/Los_Angeles",
+      "reason": "FIA正赛天气报告明确标为Saturday 22 November 2025。",
+      "sourceUrl": "https://www.fia.com/sites/default/files/2025_22_usa_f1_r0_timing_raceweatherreport_v01.pdf"
+    },
+    {
+      "raceId": 1170,
+      "sourceDate": "2026-11-22",
+      "localDate": "2026-11-21",
+      "timeZone": "America/Los_Angeles",
+      "reason": "F1 官方年度成绩表标为 11 月 21 日，按拉斯维加斯当地日期展示。",
+      "sourceUrl": "https://www.formula1.com/en/results/2026/races"
+    }
+  ]
+}

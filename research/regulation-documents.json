@@ -1,0 +1,3914 @@
+{
+  "asOf": "2026-10-23",
+  "resultCutoff": "2026-10-11",
+  "documentCutoff": "2026-10-16",
+  "scope": "FIA当前公开目录中2018—2026版本；不是1950年以来所有原件的穷尽目录，也未把年末版本当作全年统一版本。",
+  "documents": [
+    {
+      "id": "fia-document-ca3ef7c05dc82277",
+      "year": 2026,
+      "category": "general",
+      "title": "FIA 2026 F1 Regulations - Section A [General Provisions] - Iss 03 - 2026-06-25",
+      "sourceUrl": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_a_general_provisions_-_iss_03_-_2026-06-25.pdf",
+      "version": "03",
+      "documentDate": "2026-06-25",
+      "documentDateBasis": "pdf-cover-published-date",
+      "datePrecision": "day",
+      "registryPublishedAt": "2026-10-19",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-pdf-cover-checked",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日",
+      "pdfPageCount": 84,
+      "sha256": "6ce8c9420ddb8194e1b5ea8f678dbbdcb4bb2094780e636324b709ee70d276d6",
+      "retrievedAt": "2026-10-23T03:18:45.881521+00:00",
+      "reviewedLocator": "PDF第1页：文档标题、日期与版本；未宣称全文逐条核验"
+    },
+    {
+      "id": "fia-document-3944832ecf4580f5",
+      "year": 2026,
+      "category": "sporting",
+      "title": "FIA 2026 F1 Regulations - Section B [Sporting] - Iss 09 - 2026-10-01",
+      "sourceUrl": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_b_sporting_-_iss_09_-_2026-10-01.pdf",
+      "version": "09",
+      "documentDate": "2026-10-01",
+      "documentDateBasis": "pdf-cover-published-date",
+      "datePrecision": "day",
+      "registryPublishedAt": "2026-10-19",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-pdf-cover-checked",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日",
+      "pdfPageCount": 101,
+      "sha256": "5e156f50f1ca529d43551f52e82f5f2872bdfbe088e96fab39b861f6b0704b85",
+      "retrievedAt": "2026-10-23T03:18:23.956453+00:00",
+      "reviewedLocator": "PDF第1页：文档标题、日期与版本；未宣称全文逐条核验"
+    },
+    {
+      "id": "fia-document-e80f3fdde1ab0229",
+      "year": 2026,
+      "category": "financial",
+      "title": "FIA 2026 F1 Regulations - Section D [Financial - F1 Teams] - Iss 08 - 2026-10-01",
+      "sourceUrl": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_d_financial_-_f1_teams_-_iss_08_-_2026-10-01.pdf",
+      "version": "08",
+      "documentDate": "2026-10-01",
+      "documentDateBasis": "pdf-cover-published-date",
+      "datePrecision": "day",
+      "registryPublishedAt": "2026-10-19",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-pdf-cover-checked",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日",
+      "pdfPageCount": 64,
+      "sha256": "a130c221d590357fb9e1d97ea5d0b0a4cd698107c4d54c86f8d7358f00f8a0b6",
+      "retrievedAt": "2026-10-23T03:18:35.436157+00:00",
+      "reviewedLocator": "PDF第1页：文档标题、日期与版本；未宣称全文逐条核验"
+    },
+    {
+      "id": "fia-document-1fe9ed14e9fa8b3b",
+      "year": 2026,
+      "category": "operational",
+      "title": "FIA 2026 F1 Regulations - Section F [Operational] - Iss 11 - 2026-10-01",
+      "sourceUrl": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_f_operational_-_iss_11_-_2026-10-01.pdf",
+      "version": "11",
+      "documentDate": "2026-10-01",
+      "documentDateBasis": "pdf-cover-published-date",
+      "datePrecision": "day",
+      "registryPublishedAt": "2026-10-19",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-pdf-cover-checked",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日",
+      "pdfPageCount": 49,
+      "sha256": "382b1b5bdb495721c0e4339d89f7a4e0e16844686375082035cead8f12674266",
+      "retrievedAt": "2026-10-23T03:18:36.682142+00:00",
+      "reviewedLocator": "PDF第1页：文档标题、日期与版本；未宣称全文逐条核验"
+    },
+    {
+      "id": "fia-document-78931b1fbf9e4554",
+      "year": 2026,
+      "category": "general",
+      "title": "FIA 2026 F1 Regulations - Section A [General Provisions] - Iss 02 - 2026-02-27",
+      "sourceUrl": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_a_general_provisions_-_iss_02_-_2026-02-27.pdf",
+      "version": "02",
+      "documentDate": "2026-02-27",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2026-05-07",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-54b9c5ded5627fdd",
+      "year": 2026,
+      "category": "general",
+      "title": "FIA 2026 F1 Regulations - Section A [General Regulatory Provisions] - Iss 01 - 2025-12-10",
+      "sourceUrl": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_a_general_regulatory_provisions_-_iss_01_-_2025-12-10_0.pdf",
+      "version": "01",
+      "documentDate": "2025-12-10",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2025-12-10",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-4250d42fcdec8ecb",
+      "year": 2026,
+      "category": "sporting",
+      "title": "FIA 2026 F1 Regulations - Section B [Sporting] - Iss 08 - 2026-08-05",
+      "sourceUrl": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_b_sporting_-_iss_08_-_2026-08-05_7.pdf",
+      "version": "08",
+      "documentDate": "2026-08-05",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2026-08-05",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-a3bb38f53255dc1d",
+      "year": 2026,
+      "category": "sporting",
+      "title": "FIA 2026 F1 Regulations - Section B [Sporting] - Iss 07 - 2026-06-25",
+      "sourceUrl": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_b_sporting_-_iss_07_-_2026-06-25.pdf",
+      "version": "07",
+      "documentDate": "2026-06-25",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2026-06-25",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-7a41130d42cd2bb2",
+      "year": 2026,
+      "category": "sporting",
+      "title": "FIA 2026 F1 Regulations - Section B [Sporting] - Iss 06 - 2026-04-28",
+      "sourceUrl": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_b_sporting_-_iss_06_-_2026-04-28.pdf",
+      "version": "06",
+      "documentDate": "2026-04-28",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2026-05-07",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-519abc404c143952",
+      "year": 2026,
+      "category": "sporting",
+      "title": "FIA 2026 F1 Regulations - Section B [Sporting] - Iss 05 - 2026-02-27",
+      "sourceUrl": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_b_sporting_-_iss_05_-_2026-02-27.pdf",
+      "version": "05",
+      "documentDate": "2026-02-27",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2026-02-27",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-db335f3c70294952",
+      "year": 2026,
+      "category": "sporting",
+      "title": "FIA 2026 F1 Regulations - Section B [Sporting] - Iss 04 - 2025-12-10",
+      "sourceUrl": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_b_sporting_-_iss_04_-_2025-12-10_0.pdf",
+      "version": "04",
+      "documentDate": "2025-12-10",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2025-12-10",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-d3c1d7488e715328",
+      "year": 2026,
+      "category": "sporting",
+      "title": "FIA 2026 F1 Regulations - Section B [Sporting] - Iss03 - 2025-07-31",
+      "sourceUrl": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_b_sporting_-_iss03_-_2025-07-31.pdf",
+      "version": "03",
+      "documentDate": "2025-07-31",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2025-07-31",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-7716e3d41f1bcee7",
+      "year": 2026,
+      "category": "sporting",
+      "title": "FIA 2026 F1 Regulations - Section B [Sporting] - Iss02 - 2024-12-11",
+      "sourceUrl": "https://www.fia.com/sites/default/files/fia_2026_f1_regulations_-_section_b_sporting_-_iss02_-_2024-12-11.pdf",
+      "version": "02",
+      "documentDate": "2024-12-11",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2024-12-12",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-4b9194234339eb3b",
+      "year": 2026,
+      "category": "sporting",
+      "title": "FIA 2026 F1 Regulations - Section B [Sporting] – Iss01- 2024-10-17",
+      "sourceUrl": "https://www.fia.com/sites/default/files/fia_2026_f1_regulations_-_section_b_sporting_-_iss01_-_2024-10-17.pdf",
+      "version": "01",
+      "documentDate": "2024-10-17",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2024-10-17",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-d069f8e5811d8c9f",
+      "year": 2026,
+      "category": "sporting",
+      "title": "FIA 2026 Formula 1 Sporting Regulations PU - Issue 6 - 2024-06-11",
+      "sourceUrl": "https://www.fia.com/sites/default/files/fia_2026_formula_1_sporting_regulations_pu_-_issue_6_-_2024-06-11_1.pdf",
+      "version": "6",
+      "documentDate": "2024-06-11",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2024-06-11",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-9b28c55582bfff3e",
+      "year": 2026,
+      "category": "sporting",
+      "title": "FIA 2026 Formula 1 Sporting Regulations PU - Issue 5 - 2024-03-29",
+      "sourceUrl": "https://www.fia.com/sites/default/files/fia_2026_formula_1_sporting_regulations_pu_-_issue_5_-_2024-03-29_0.pdf",
+      "version": "5",
+      "documentDate": "2024-03-29",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2024-03-29",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-7ce9bff0b632ef6d",
+      "year": 2026,
+      "category": "sporting",
+      "title": "FIA 2026 Formula 1 Sporting Regulations PU - Issue 4 - 2023-12-06",
+      "sourceUrl": "https://www.fia.com/sites/default/files/fia_2026_formula_1_sporting_regulations_pu_-_issue_4_-_2023-12-06.pdf",
+      "version": "4",
+      "documentDate": "2023-12-06",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2023-12-06",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-059c1e759f324abc",
+      "year": 2026,
+      "category": "sporting",
+      "title": "FIA 2026 Formula 1 Sporting Regulations PU – Issue 3 – 2023-10-25",
+      "sourceUrl": "https://www.fia.com/sites/default/files/fia_2026_formula_1_sporting_regulations_pu_-_issue_3_-_2023-10-25.pdf",
+      "version": "3",
+      "documentDate": "2023-10-25",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2023-10-25",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-5645fcc64fb3e9bb",
+      "year": 2026,
+      "category": "sporting",
+      "title": "FIA 2026 Formula 1 Sporting Regulations PU - Issue 2 - 2023-03-03",
+      "sourceUrl": "https://www.fia.com/sites/default/files/fia_2026_formula_1_sporting_regulations_pu_-_issue_2_-_2023-03-03.pdf",
+      "version": "2",
+      "documentDate": "2023-03-03",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2023-03-03",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-59aca59ba4a1863a",
+      "year": 2026,
+      "category": "sporting",
+      "title": "FIA 2026 Formula 1 Sporting Regulations PU - Issue 1 - 2022-08-16",
+      "sourceUrl": "https://www.fia.com/sites/default/files/fia_2026_formula_1_sporting_regulations_pu_-_issue_1_-_2022-08-16.pdf",
+      "version": "1",
+      "documentDate": "2022-08-16",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2022-08-16",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-5ee6f4e556760a21",
+      "year": 2026,
+      "category": "technical",
+      "title": "FIA 2026 F1 Regulations - Section C [Technical] - Iss 20 - 2026-08-05",
+      "sourceUrl": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_c_technical_-_iss_20_-_2026-08-05.pdf",
+      "version": "20",
+      "documentDate": "2026-08-05",
+      "documentDateBasis": "pdf-cover-published-date",
+      "datePrecision": "day",
+      "registryPublishedAt": "2026-10-01",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-pdf-cover-checked",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日",
+      "pdfPageCount": 254,
+      "sha256": "cf0b919eef5eecc27497fb6de012f8d27e200f6dbd34d62b7e5385f7274ff652",
+      "retrievedAt": "2026-10-23T03:18:32.463699+00:00",
+      "reviewedLocator": "PDF第1页：文档标题、日期与版本；未宣称全文逐条核验"
+    },
+    {
+      "id": "fia-document-36cac2c5563a73b3",
+      "year": 2026,
+      "category": "technical",
+      "title": "FIA 2026 F1 Regulations - Section C [Technical] - Iss 19 - 2026-06-25",
+      "sourceUrl": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_c_technical_-_iss_19_-_2026-06-25.pdf",
+      "version": "19",
+      "documentDate": "2026-06-25",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2026-06-25",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-74620fb512ddf5b8",
+      "year": 2026,
+      "category": "technical",
+      "title": "FIA 2026 F1 Regulations - Section C [Technical] - Iss 18 - 2026-05-07",
+      "sourceUrl": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_c_technical_-_iss_18_-_2026-05-07.pdf",
+      "version": "18",
+      "documentDate": "2026-05-07",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2026-05-07",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-d208053d80298b1e",
+      "year": 2026,
+      "category": "technical",
+      "title": "FIA 2026 F1 Regulations - Section C [Technical] - Iss 17 - 2026-04-28",
+      "sourceUrl": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_c_technical_-_iss_17_-_2026-04-28.pdf",
+      "version": "17",
+      "documentDate": "2026-04-28",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2026-04-28",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-69c2f408df1c83b9",
+      "year": 2026,
+      "category": "technical",
+      "title": "FIA 2026 F1 Regulations - Section C [Technical] - Iss 16 - 2026-02-27",
+      "sourceUrl": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_c_technical_-_iss_16_-_2026-02-27.pdf",
+      "version": "16",
+      "documentDate": "2026-02-27",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2026-02-27",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-71336cd75ba2b6e3",
+      "year": 2026,
+      "category": "technical",
+      "title": "FIA 2026 F1 Regulations - Section C [Technical] - Iss 15 - 2025-12-10",
+      "sourceUrl": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_c_technical_-_iss_15_-_2025-12-10_0.pdf",
+      "version": "15",
+      "documentDate": "2025-12-10",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2025-12-10",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-1996cff138e2937f",
+      "year": 2026,
+      "category": "technical",
+      "title": "FIA 2026 F1 Regulations - Section C [Technical] - Iss 14 - 2025-10-16",
+      "sourceUrl": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_c_technical_-_iss_14_-_2025-10-16.pdf",
+      "version": "14",
+      "documentDate": "2025-10-16",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2025-10-16",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-d4c6455d1758fa6e",
+      "year": 2026,
+      "category": "technical",
+      "title": "FIA 2026 F1 Regulations - Section C [Technical] - Iss 13 - 2025-07-31",
+      "sourceUrl": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_c_technical_-_iss_13_-_2025-07-31.pdf",
+      "version": "13",
+      "documentDate": "2025-07-31",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2025-07-31",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-b09787ed0c847e8d",
+      "year": 2026,
+      "category": "technical",
+      "title": "FIA 2026 F1 Regulations - Section C [Technical] - Iss 12 - 2025-06-10",
+      "sourceUrl": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_c_technical_-_iss_12_-_2025-06-10.pdf",
+      "version": "12",
+      "documentDate": "2025-06-10",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2025-06-10",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-e5e04cbeb2467b31",
+      "year": 2026,
+      "category": "technical",
+      "title": "FIA 2026 F1 Regulations - Section C [Technical] - Iss11 - 2025-02-26",
+      "sourceUrl": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_c_technical_-_iss11_-_2025-02-26.pdf",
+      "version": "11",
+      "documentDate": "2025-02-26",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2025-02-26",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-38490b970e98900a",
+      "year": 2026,
+      "category": "technical",
+      "title": "FIA 2026 F1 Regulations - Section C [Technical] - Iss10 - 2024-12-11",
+      "sourceUrl": "https://www.fia.com/sites/default/files/fia_2026_formula_1_regulations_-_section_c_technical_-_iss10_-_2024-12-11.pdf",
+      "version": "10",
+      "documentDate": "2024-12-11",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2024-12-12",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-ca840698dbd20437",
+      "year": 2026,
+      "category": "technical",
+      "title": "FIA 2026 F1 Regulations - Section C [Technical] – Iss09 - 2024-10-17",
+      "sourceUrl": "https://www.fia.com/sites/default/files/fia_2026_f1_regulations_-_section_c_technical_-_iss09_-_2024-10-17.pdf",
+      "version": "09",
+      "documentDate": "2024-10-17",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2024-10-17",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-4bd5cc2aa32ed337",
+      "year": 2026,
+      "category": "technical",
+      "title": "FIA 2026 Formula 1 Technical Regulations - Issue 8 - 2024-06-24",
+      "sourceUrl": "https://www.fia.com/sites/default/files/fia_2026_formula_1_technical_regulations_issue_8_-_2024-06-24.pdf",
+      "version": "8",
+      "documentDate": "2024-06-24",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2024-06-24",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-a9e4176f95dff65f",
+      "year": 2026,
+      "category": "technical",
+      "title": "FIA 2026 Formula 1 Technical Regulations PU - Issue 7 - 2024-06-11",
+      "sourceUrl": "https://www.fia.com/sites/default/files/fia_2026_formula_1_technical_regulations_pu_-_issue_7_-_2024-06-11_1.pdf",
+      "version": "7",
+      "documentDate": "2024-06-11",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2024-06-11",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-7cb57cb11e5a65b5",
+      "year": 2026,
+      "category": "technical",
+      "title": "FIA 2026 Formula 1 Technical Regulations PU - Issue 6 - 2024-03-29",
+      "sourceUrl": "https://www.fia.com/sites/default/files/fia_2026_formula_1_technical_regulations_pu_-_issue_6_-_2024-03-29.pdf",
+      "version": "6",
+      "documentDate": "2024-03-29",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2024-03-29",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-85d51901cc88e989",
+      "year": 2026,
+      "category": "technical",
+      "title": "FIA 2026 Formula 1 Technical Regulations PU - Issue 5 - 2023-12-06",
+      "sourceUrl": "https://www.fia.com/sites/default/files/fia_2026_formula_1_technical_regulations_pu_-_issue_5_-_2023-12-06.pdf",
+      "version": "5",
+      "documentDate": "2023-12-06",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2023-12-06",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-53f52ea22c1ee73c",
+      "year": 2026,
+      "category": "technical",
+      "title": "FIA 2026 Formula 1 Technical Regulations PU – Issue 4 – 2023-10-25",
+      "sourceUrl": "https://www.fia.com/sites/default/files/fia_2026_formula_1_technical_regulations_pu_-_issue_4_-_2023-10-25.pdf",
+      "version": "4",
+      "documentDate": "2023-10-25",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2023-10-25",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-22732abf1df0430c",
+      "year": 2026,
+      "category": "technical",
+      "title": "FIA 2026 Formula 1 Technical Regulations PU - Issue 3 - 2023-06-20",
+      "sourceUrl": "https://www.fia.com/sites/default/files/fia_2026_formula_1_technical_regulations_pu_-_issue_3_-_2023-06-20.pdf",
+      "version": "3",
+      "documentDate": "2023-06-20",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2023-06-20",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-5916db202bf5432c",
+      "year": 2026,
+      "category": "technical",
+      "title": "FIA 2026 Formula 1 Technical Regulations PU - Issue 2 - 2023-03-03",
+      "sourceUrl": "https://www.fia.com/sites/default/files/fia_2026_formula_1_technical_regulations_pu_-_issue_2_-_2023-03-03.pdf",
+      "version": "2",
+      "documentDate": "2023-03-03",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2023-03-03",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-e4710f4dead09249",
+      "year": 2026,
+      "category": "technical",
+      "title": "FIA 2026 Formula 1 Technical Regulations PU - Issue 1 - 2022-08-16",
+      "sourceUrl": "https://www.fia.com/sites/default/files/fia_2026_formula_1_technical_regulations_pu_-_issue_1_-_2022-08-16.pdf",
+      "version": "1",
+      "documentDate": "2022-08-16",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2022-08-16",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-8436f46cda64a1cc",
+      "year": 2026,
+      "category": "financial",
+      "title": "FIA 2026 F1 Regulations - Section D [Financial - F1 Teams] - Iss 07 - 2026-06-25",
+      "sourceUrl": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_d_financial_-_f1_teams_-_iss_07_-_2026-06-25.pdf",
+      "version": "07",
+      "documentDate": "2026-06-25",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2026-08-05",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-7e2d60d543ef83f1",
+      "year": 2026,
+      "category": "financial",
+      "title": "FIA 2026 F1 Regulations - Section D [Financial - F1 Teams] - Iss 06 - 2026-04-28",
+      "sourceUrl": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_d_financial_-_f1_teams_-_iss_06_-_2026-04-28.pdf",
+      "version": "06",
+      "documentDate": "2026-04-28",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2026-05-07",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-96e35559fc8cbe26",
+      "year": 2026,
+      "category": "financial",
+      "title": "FIA 2026 F1 Regulations - Section D [Financial - F1 Teams] - Iss 05 - 2026-02-27",
+      "sourceUrl": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_d_financial_-_f1_teams_-_iss_05_-_2026-02-27.pdf",
+      "version": "05",
+      "documentDate": "2026-02-27",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2026-02-27",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-658d5e87efd0a350",
+      "year": 2026,
+      "category": "financial",
+      "title": "FIA 2026 F1 Regulations - Section D [Financial Regulations - F1 Teams] Iss 04 - 2025-12-10",
+      "sourceUrl": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_d_financial_regulations_-_f1_teams_iss_04_-_2025-12-10_0.pdf",
+      "version": "04",
+      "documentDate": "2025-12-10",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2025-12-10",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-a2bcf158c5cf688f",
+      "year": 2026,
+      "category": "financial",
+      "title": "FIA 2026 F1 Regulations - Section D [Financial Regulations - F1 Teams] - Iss 03- 2025-06-10",
+      "sourceUrl": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_d_financial_regulations_-_f1_teams_-_iss_03-_2025-06-10.pdf",
+      "version": "03",
+      "documentDate": "2025-06-10",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2025-06-10",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-8456dfd59b29fa7d",
+      "year": 2026,
+      "category": "financial",
+      "title": "FIA 2026 F1 Regulations - Section D [Financial - F1 Teams] - Iss02 – 2024-12-11",
+      "sourceUrl": "https://www.fia.com/sites/default/files/fia_2026_f1_regulations_-_section_d_financial_-_f1_teams_-_iss02_-_2024-12-11.pdf",
+      "version": "02",
+      "documentDate": "2024-12-11",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2024-12-12",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-87680aa8b6c06265",
+      "year": 2026,
+      "category": "financial",
+      "title": "FIA 2026 F1 Regulations - Section D [Financial - F1 Teams]– Iss01- 2024-10-17",
+      "sourceUrl": "https://www.fia.com/sites/default/files/fia_2026_f1_regulations_-_section_d_financial_-f1_teams_-_iss01_-_2024-10-17.pdf",
+      "version": "01",
+      "documentDate": "2024-10-17",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2024-10-17",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-3f1d8e81ad6356e6",
+      "year": 2026,
+      "category": "financial",
+      "title": "FIA 2026 F1 Regulations - Section E [Financial – PU Manufacturers] - Iss 06 - 2026-06-25",
+      "sourceUrl": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_e_financial_-_pu_manufacturers_-_iss_06_-_2026-06-25.pdf",
+      "version": "06",
+      "documentDate": "2026-06-25",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2026-10-01",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-1555637be1b78238",
+      "year": 2026,
+      "category": "financial",
+      "title": "FIA 2026 F1 Regulations - Section E [Financial – PU Manufacturers] - Iss 05 - 2026-05-07",
+      "sourceUrl": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_e_financial_-_pu_manufacturers_-_iss_05_-_2026-05-07.pdf",
+      "version": "05",
+      "documentDate": "2026-05-07",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2026-05-07",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-fbc83b9318c9047c",
+      "year": 2026,
+      "category": "financial",
+      "title": "FIA 2026 F1 Regulations - Section E [Financial - PU Manufacturers] - Iss 04 - 2026-04-28",
+      "sourceUrl": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_e_financial_-_pu_manufacturers_-_iss_04_-_2026-04-28.pdf",
+      "version": "04",
+      "documentDate": "2026-04-28",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2026-04-28",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-a43b4dbb10745c04",
+      "year": 2026,
+      "category": "financial",
+      "title": "FIA 2026 F1 Regulations - Section E [Financial - Power Unit Manufacturers] - Iss 03 - 2025-12-10",
+      "sourceUrl": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_e_financial_regulations_-_power_unit_manufacturers_-_iss_03_-_2025-12-10_0.pdf",
+      "version": "03",
+      "documentDate": "2025-12-10",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2025-12-10",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-76495f218f8c7fa6",
+      "year": 2026,
+      "category": "financial",
+      "title": "FIA 2026 F1 Regulations - Section E [Financial Regulations - Power Unit Manufacturers] - Iss 2 - 2025-10-16",
+      "sourceUrl": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_e_financial_regulations_-_power_unit_manufacturers_-_iss_2_-_2025-10-16.pdf",
+      "version": "2",
+      "documentDate": "2025-10-16",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2025-10-16",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-95b11e07daf8ec76",
+      "year": 2026,
+      "category": "financial",
+      "title": "FIA 2026 F1 Regulations - Section E [Financial Regulations - Power Unit Manufacturers] - Iss 1 - 2025-07-31",
+      "sourceUrl": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_e_financial_regulations_-_power_unit_manufacturers_-_iss_1_-_2025-07-31_0.pdf",
+      "version": "1",
+      "documentDate": "2025-07-31",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2025-07-31",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-56e8e8ceba1cb593",
+      "year": 2025,
+      "category": "financial",
+      "title": "FIA Formula 1 PU Financial Regulations - Issue 7 - 2025-06-10",
+      "sourceUrl": "https://www.fia.com/system/files/documents/fia_formula_1_pu_financial_regulations_-_issue_7_-_2025-06-10.pdf",
+      "version": "7",
+      "documentDate": "2025-06-10",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2025-06-10",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-d0da610e890ab323",
+      "year": 2026,
+      "category": "sporting",
+      "title": "FIA 2026 Formula 1 Sporting Regulations PU – Issue 7 – 2024- 10 -17",
+      "sourceUrl": "https://www.fia.com/sites/default/files/fia_2026_formula_1_sporting_regulations_pu_-_issue_7_-_2024-10-17.pdf",
+      "version": "7",
+      "documentDate": null,
+      "documentDateBasis": "unconfirmed",
+      "datePrecision": "unconfirmed",
+      "registryPublishedAt": "2024-10-17",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-f8ec4f50c63b80ba",
+      "year": 2024,
+      "category": "financial",
+      "title": "FIA Formula 1 PU Financial Regulations - Issue 6 - 2024-06-11",
+      "sourceUrl": "https://www.fia.com/sites/default/files/fia_formula_1_pu_financial_regulations_-_issue_6_-_2024-06-11.pdf",
+      "version": "6",
+      "documentDate": "2024-06-11",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2024-06-11",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-7b8694eeaafdbcc3",
+      "year": 2026,
+      "category": "financial",
+      "title": "FIA 2026 Formula 1 Financial Regulations PU - Issue 5 - 2024-03-29",
+      "sourceUrl": "https://www.fia.com/sites/default/files/fia_2026_formula_1_financial_regulations_pu_-_issue_5_-_2024-03-29.pdf",
+      "version": "5",
+      "documentDate": "2024-03-29",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2024-03-29",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-57ed364768e210a5",
+      "year": 2023,
+      "category": "financial",
+      "title": "FIA Formula 1 PU Financial Regulations - Issue 4 - 2023-12-06",
+      "sourceUrl": "https://www.fia.com/sites/default/files/fia_formula_1_pu_financial_regulations_-_issue_4_-_2023-12-06.pdf",
+      "version": "4",
+      "documentDate": "2023-12-06",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2023-12-06",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-bfbb9ddbbe0eec83",
+      "year": 2026,
+      "category": "financial",
+      "title": "FIA 2026 Formula 1 Financial Regulations PU – Issue 3 – 2023-10-25",
+      "sourceUrl": "https://www.fia.com/sites/default/files/fia_formula_1_power_unit_financial_regulations_-_issue_3_-_2023-10-25.pdf",
+      "version": "3",
+      "documentDate": "2023-10-25",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2023-10-25",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-44a6ab475ee811b8",
+      "year": 2026,
+      "category": "operational",
+      "title": "FIA 2026 F1 Regulations - Section F [Operational] - Iss 10 - 2026-08-05",
+      "sourceUrl": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_f_operational_-_iss_10_-_2026-08-05.pdf",
+      "version": "10",
+      "documentDate": "2026-08-05",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2026-08-05",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-8c3dc69152c6c36f",
+      "year": 2026,
+      "category": "operational",
+      "title": "FIA 2026 F1 Regulations - Section F [Operational] - Iss 09 - 2026-06-25",
+      "sourceUrl": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_f_operational_-_iss_09_-_2026-06-25.pdf",
+      "version": "09",
+      "documentDate": "2026-06-25",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2026-06-25",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-28fad040d709bf68",
+      "year": 2026,
+      "category": "operational",
+      "title": "FIA 2026 F1 Regulations - Section F [Operational] - Iss 08 - 2026-05-07",
+      "sourceUrl": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_f_operational_-_iss_08_-_2026-05-07.pdf",
+      "version": "08",
+      "documentDate": "2026-05-07",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2026-05-07",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-8ecc65cd9aa33513",
+      "year": 2026,
+      "category": "operational",
+      "title": "FIA 2026 F1 Regulations - Section F [Operational] - Iss 07 - 2026-04-28",
+      "sourceUrl": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_f_operational_-_iss_07_-_2026-04-28.pdf",
+      "version": "07",
+      "documentDate": "2026-04-28",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2026-04-28",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-0cb193b3c3a0c824",
+      "year": 2026,
+      "category": "operational",
+      "title": "FIA 2026 F1 Regulations - Section F [Operational] - Iss 06 - 2026-02-27",
+      "sourceUrl": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_f_operational_-_iss_06_-_2026-02-27.pdf",
+      "version": "06",
+      "documentDate": "2026-02-27",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2026-02-27",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-9878f0d2f4544e8c",
+      "year": 2026,
+      "category": "operational",
+      "title": "FIA 2026 F1 Regulations - Section F [Operational] - Iss 05 - 2025-12-10",
+      "sourceUrl": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_f_operational_-_iss_05_-_2025-12-10_1.pdf",
+      "version": "05",
+      "documentDate": "2025-12-10",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2025-12-10",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-d9a0f84a578026c3",
+      "year": 2026,
+      "category": "operational",
+      "title": "FIA 2026 F1 Regulations - Section F [Operational] - Iss 04 - 2025-10-17",
+      "sourceUrl": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_f_operational_-_iss_04_-_2025-10-17_0.pdf",
+      "version": "04",
+      "documentDate": "2025-10-17",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2025-10-16",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-0939b7ea4d535b0b",
+      "year": 2026,
+      "category": "operational",
+      "title": "FIA 2026 F1 Regulations - Section F [Operational] - Iss 03 - 2025-07-31",
+      "sourceUrl": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_f_operational_-_iss_03_-_2025-07-31.pdf",
+      "version": "03",
+      "documentDate": "2025-07-31",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2025-07-31",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-c72359977ec34361",
+      "year": 2026,
+      "category": "operational",
+      "title": "FIA 2026 F1 Regulations - Section F [Operational] - Iss 02 - 2025-06-10",
+      "sourceUrl": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_f_operational_-_iss_02_-_2025-06-10.pdf",
+      "version": "02",
+      "documentDate": "2025-06-10",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2025-06-10",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-2d01c54a41ea66b7",
+      "year": 2026,
+      "category": "operational",
+      "title": "FIA 2026 F1 Regulations - Section F [Operational] - Iss01 - 2024-12-11",
+      "sourceUrl": "https://www.fia.com/sites/default/files/fia_2026_f1_regulations_-_section_f_operational_-_iss01_-_2024-12-11.pdf",
+      "version": "01",
+      "documentDate": "2024-12-11",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2024-12-12",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-b2a260368d5b5e4c",
+      "year": 2025,
+      "category": "sporting",
+      "title": "FIA 2025 Formula 1 Sporting Regulations - Issue 5 - 2025-04-30",
+      "sourceUrl": "https://www.fia.com/system/files/documents/fia_2025_formula_1_sporting_regulations_-_issue_5_-_2025-04-30.pdf",
+      "version": "5",
+      "documentDate": "2025-04-30",
+      "documentDateBasis": "pdf-cover-published-date",
+      "datePrecision": "day",
+      "registryPublishedAt": "2025-04-30",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-pdf-cover-checked",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日",
+      "pdfPageCount": 119,
+      "sha256": "525eef22a60f0755a4468281dd7c78c5ea5bd0eec38dc1b09cc31a0c0132854e",
+      "retrievedAt": "2026-10-23T03:18:13.004031+00:00",
+      "reviewedLocator": "PDF第1页：文档标题、日期与版本；未宣称全文逐条核验"
+    },
+    {
+      "id": "fia-document-648efef1cb2fbe1d",
+      "year": 2025,
+      "category": "sporting",
+      "title": "FIA 2025 Formula 1 Sporting Regulations - Issue 4 - 2025-02-26",
+      "sourceUrl": "https://www.fia.com/system/files/documents/fia_2025_formula_1_sporting_regulations_-_issue_4_-_2025-02-26.pdf",
+      "version": "4",
+      "documentDate": "2025-02-26",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2025-02-26",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-490b99519995cd39",
+      "year": 2025,
+      "category": "sporting",
+      "title": "FIA 2025 Formula 1 Sporting Regulations - Issue 3 - 2024-12-11",
+      "sourceUrl": "https://www.fia.com/sites/default/files/fia_2025_formula_1_sporting_regulations_-_issue_3_-_2024-12-11.pdf",
+      "version": "3",
+      "documentDate": "2024-12-11",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2024-12-12",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-7376e73a7bf50933",
+      "year": 2025,
+      "category": "sporting",
+      "title": "FIA 2025 Formula 1 Sporting Regulations - Issue 2- 2024-10-17",
+      "sourceUrl": "https://www.fia.com/sites/default/files/fia_2025_formula_1_sporting_regulations_-_issue_2_-_2024-10-17.pdf",
+      "version": "2",
+      "documentDate": "2024-10-17",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2024-10-17",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-ce12dd8e8c7abadb",
+      "year": 2025,
+      "category": "sporting",
+      "title": "FIA 2025 Formula 1 Sporting Regulations - Issue 1 - 2024-07-31",
+      "sourceUrl": "https://www.fia.com/sites/default/files/fia_2025_formula_1_sporting_regulations_-_issue_1_-_2024-07-31.pdf",
+      "version": "1",
+      "documentDate": "2024-07-31",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2024-07-31",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-4781a71005633471",
+      "year": 2025,
+      "category": "technical",
+      "title": "FIA 2025 Formula 1 Technical Regulations - Issue 03 - 2025-04-07",
+      "sourceUrl": "https://www.fia.com/sites/default/files/documents/fia_2025_formula_1_technical_regulations_-_issue_03_-_2025-04-07.pdf",
+      "version": "3",
+      "documentDate": "2025-04-07",
+      "documentDateBasis": "pdf-cover-published-date",
+      "datePrecision": "day",
+      "registryPublishedAt": "2025-04-07",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-pdf-cover-checked",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日",
+      "pdfPageCount": 179,
+      "sha256": "454b76e2b388e61db50c0d116ff59477848a0b7e081f38142242808213dc0826",
+      "retrievedAt": "2026-10-23T03:17:52.904545+00:00",
+      "reviewedLocator": "PDF第1页：文档标题、日期与版本；未宣称全文逐条核验"
+    },
+    {
+      "id": "fia-document-cc0b2e60477a379f",
+      "year": 2025,
+      "category": "technical",
+      "title": "FIA 2025 Formula 1 Technical Regulations - Issue 02 - 2025-02-26",
+      "sourceUrl": "https://www.fia.com/system/files/documents/fia_2025_formula_1_technical_regulations_-_issue_02_-_2025-02-26.pdf",
+      "version": "02",
+      "documentDate": "2025-02-26",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2025-02-26",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-de98b4884ecf11a5",
+      "year": 2025,
+      "category": "technical",
+      "title": "FIA 2025 Formula 1 Technical Regulations - Issue 01 - 2024-12-11",
+      "sourceUrl": "https://www.fia.com/sites/default/files/fia_2025_formula_1_technical_regulations_-_issue_01_-_2024-12-11_1.pdf",
+      "version": "01",
+      "documentDate": "2024-12-11",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2024-12-12",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-3b864635046db788",
+      "year": 2025,
+      "category": "financial",
+      "title": "2025 FIA Formula 1 PU Financial Regulations - Issue 8 - 2025-07-31.pdf",
+      "sourceUrl": "https://www.fia.com/system/files/documents/2025_fia_formula_1_pu_financial_regulations_-_issue_8_-_2025-07-31.pdf",
+      "version": "8",
+      "documentDate": "2025-07-31",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2025-07-31",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-a50ad016a6ec957e",
+      "year": 2025,
+      "category": "financial",
+      "title": "2025 FIA Formula 1 Financial Regulations - Issue 25 - 2025-07-31",
+      "sourceUrl": "https://www.fia.com/system/files/documents/2025_fia_formula_1_financial_regulations_-_issue_25_-_2025-07-31.pdf",
+      "version": "25",
+      "documentDate": "2025-07-31",
+      "documentDateBasis": "pdf-cover-published-date",
+      "datePrecision": "day",
+      "registryPublishedAt": "2025-07-31",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-pdf-cover-checked",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日",
+      "pdfPageCount": 52,
+      "sha256": "abacf14030d5e9c71a6ef7a8231c0a4f7665d43dc32e6039f75babb154c5c7da",
+      "retrievedAt": "2026-10-23T03:18:14.412328+00:00",
+      "reviewedLocator": "PDF第1页：文档标题、日期与版本；未宣称全文逐条核验"
+    },
+    {
+      "id": "fia-document-89539804278bab3d",
+      "year": 2025,
+      "category": "financial",
+      "title": "FIA Formula 1 Financial Regulations - Issue 24 - 2025-04-30",
+      "sourceUrl": "https://www.fia.com/system/files/documents/fia_formula_1_financial_regulations_-_issue_24_-_2025-04-30_0.pdf",
+      "version": "24",
+      "documentDate": "2025-04-30",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2025-04-30",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-90cb74360dd08ebf",
+      "year": 2025,
+      "category": "financial",
+      "title": "FIA Formula 1 Financial Regulations - Issue 23 - 2025-02-26",
+      "sourceUrl": "https://www.fia.com/system/files/documents/fia_formula_1_financial_regulations_-_issue_23_-_2025-02-26.pdf",
+      "version": "23",
+      "documentDate": "2025-02-26",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2025-02-26",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-34446ac0dcc3256c",
+      "year": 2024,
+      "category": "sporting",
+      "title": "FIA 2024 Formula 1 Sporting Regulations - Issue 7 - 2024-07-31",
+      "sourceUrl": "https://www.fia.com/sites/default/files/fia_2024_formula_1_sporting_regulations_-_issue_7_-_2024-07-31.pdf",
+      "version": "7",
+      "documentDate": "2024-07-31",
+      "documentDateBasis": "pdf-cover-published-date",
+      "datePrecision": "day",
+      "registryPublishedAt": "2024-07-31",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-pdf-cover-checked",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日",
+      "pdfPageCount": 107,
+      "sha256": "82f8048dcc2c86c26e8d69321f2700ea9b274346e28bade43815dea31a3993a3",
+      "retrievedAt": "2026-10-23T03:15:07.022546+00:00",
+      "reviewedLocator": "PDF第1页：文档标题、日期与版本；未宣称全文逐条核验"
+    },
+    {
+      "id": "fia-document-13722097d17a0786",
+      "year": 2024,
+      "category": "sporting",
+      "title": "FIA 2024 Formula 1 Sporting Regulations - Issue 6 V2 - 2024-04-30",
+      "sourceUrl": "https://www.fia.com/sites/default/files/fia_2024_formula_1_sporting_regulations_-_issue_6_-_2024-04-30_v2.pdf",
+      "version": "6",
+      "documentDate": "2024-04-30",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2024-04-30",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-21f19ecc7d5b865e",
+      "year": 2024,
+      "category": "sporting",
+      "title": "FIA 2024 Formula 1 Sporting Regulations - Issue 6 v1 - 2024-04-30",
+      "sourceUrl": "https://www.fia.com/sites/default/files/fia_2024_formula_1_sporting_regulations_-_issue_6_-_2024-04-30_v1.pdf",
+      "version": "6",
+      "documentDate": "2024-04-30",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2024-04-30",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-261af528e2ba2735",
+      "year": 2024,
+      "category": "sporting",
+      "title": "FIA 2024 Formula 1 Sporting Regulations - Issue 5 - 2024-02-28",
+      "sourceUrl": "https://www.fia.com/sites/default/files/fia_2024_formula_1_sporting_regulations_-_issue_5_-_2024-02-28.pdf",
+      "version": "5",
+      "documentDate": "2024-02-28",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2024-02-28",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-50b682021c9a0cbc",
+      "year": 2024,
+      "category": "sporting",
+      "title": "FIA 2024 Formula 1 Sporting Regulations - Issue 4 - 2024-02-13",
+      "sourceUrl": "https://www.fia.com/sites/default/files/fia_2024_formula_1_sporting_regulations_-_issue_4_-_2024-02-13.pdf",
+      "version": "4",
+      "documentDate": "2024-02-13",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2024-02-13",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-ba12de74cb1fa85b",
+      "year": 2024,
+      "category": "sporting",
+      "title": "FIA 2024 Formula 1 Sporting Regulations - Issue 3 - 2023-12-06",
+      "sourceUrl": "https://www.fia.com/sites/default/files/fia_2024_formula_1_sporting_regulations_-_issue_3_-_2023-12-06.pdf",
+      "version": "3",
+      "documentDate": "2023-12-06",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2023-12-06",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-1e97a407437f4f57",
+      "year": 2024,
+      "category": "sporting",
+      "title": "FIA 2024 Formula 1 Sporting Regulations – Issue 2 – 2023-10-25",
+      "sourceUrl": "https://www.fia.com/sites/default/files/fia_2024_formula_1_sporting_regulations_-_issue_2_-_2023-10-25.pdf",
+      "version": "2",
+      "documentDate": "2023-10-25",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2023-10-25",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-e046a506bc737a82",
+      "year": 2024,
+      "category": "sporting",
+      "title": "FIA 2024 Formula 1 Sporting Regulations - Issue 1 - 2023-09-26",
+      "sourceUrl": "https://www.fia.com/sites/default/files/fia_2024_formula_1_sporting_regulations_-_issue_1_-_2023-09-26.pdf",
+      "version": "1",
+      "documentDate": "2023-09-26",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2023-09-26",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-45520298d19b68b9",
+      "year": 2024,
+      "category": "technical",
+      "title": "FIA 2024 Formula 1 Technical Regulations - Issue 8 - 2024-10-17",
+      "sourceUrl": "https://www.fia.com/sites/default/files/fia_2024_formula_1_technical_regulations_-_issue_8_-_2024-10-17.pdf",
+      "version": "8",
+      "documentDate": "2024-10-17",
+      "documentDateBasis": "pdf-cover-published-date",
+      "datePrecision": "day",
+      "registryPublishedAt": "2024-10-17",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-pdf-cover-checked",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日",
+      "pdfPageCount": 178,
+      "sha256": "a940dd6c01b058c17f8da5392fb20b497b8967848c1c62905453b955b6d58c18",
+      "retrievedAt": "2026-10-23T03:17:51.342092+00:00",
+      "reviewedLocator": "PDF第1页：文档标题、日期与版本；未宣称全文逐条核验"
+    },
+    {
+      "id": "fia-document-0e1e299b9a31338c",
+      "year": 2024,
+      "category": "technical",
+      "title": "FIA 2024 Formula 1 Technical Regulations - Issue 7 - 2024-07-31",
+      "sourceUrl": "https://www.fia.com/sites/default/files/fia_2024_formula_1_technical_regulations_-_issue_7_-_2024-07-31.pdf",
+      "version": "7",
+      "documentDate": "2024-07-31",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2024-07-31",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-4a4ed7e765ba0e0b",
+      "year": 2024,
+      "category": "technical",
+      "title": "FIA 2024 Formula 1 Technical Regulations - Issue 6 - 2024-04-30",
+      "sourceUrl": "https://www.fia.com/sites/default/files/fia_2024_formula_1_technical_regulations_-_issue_6_-_2024-04-30.pdf",
+      "version": "6",
+      "documentDate": "2024-04-30",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2024-04-30",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-2b7f2352f0c4818c",
+      "year": 2024,
+      "category": "technical",
+      "title": "FIA 2024 Formula 1 Technical Regulations - Issue 5 - 2024-02-28",
+      "sourceUrl": "https://www.fia.com/sites/default/files/fia_2024_formula_1_technical_regulations_-_issue_5_-_2024-02-28.pdf",
+      "version": "5",
+      "documentDate": "2024-02-28",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2024-02-28",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-9d0277c7cfad40fe",
+      "year": 2024,
+      "category": "technical",
+      "title": "FIA 2024 Formula 1 Technical Regulations - Issue 4 - 2024-02-13",
+      "sourceUrl": "https://www.fia.com/sites/default/files/fia_2024_formula_1_technical_regulations_-_issue_4_-_2024-02-13.pdf",
+      "version": "4",
+      "documentDate": "2024-02-13",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2024-02-13",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-b1e95e3e98bb9657",
+      "year": 2024,
+      "category": "technical",
+      "title": "FIA 2024 Formula 1 Technical Regulations - Issue 3 - 2023-12-06",
+      "sourceUrl": "https://www.fia.com/sites/default/files/fia_2024_formula_1_technical_regulations_-_issue_3_-_2023-12-06.pdf",
+      "version": "3",
+      "documentDate": "2023-12-06",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2023-12-06",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-c5e951dd995cfa58",
+      "year": 2024,
+      "category": "technical",
+      "title": "FIA 2024 Formula 1 Technical Regulations - Issue 2 - 2023-08-31",
+      "sourceUrl": "https://www.fia.com/sites/default/files/fia_2024_formula_1_technical_regulations_-_issue_2_-_2023-08-31.pdf",
+      "version": "2",
+      "documentDate": "2023-08-31",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2023-08-31",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-d282d1619fdbe343",
+      "year": 2024,
+      "category": "technical",
+      "title": "FIA 2024 Formula 1 Technical Regulations - Issue 1 - 2023-04-25",
+      "sourceUrl": "https://www.fia.com/sites/default/files/fia_2024_formula_1_technical_regulations_-_issue_1_-_2023-04-25.pdf",
+      "version": "1",
+      "documentDate": "2023-04-25",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2023-04-25",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-ce5f9498b912c34d",
+      "year": 2024,
+      "category": "financial",
+      "title": "FIA Formula 1 Financial Regulations - Issue 22 - 2024-12-11",
+      "sourceUrl": "https://www.fia.com/sites/default/files/fia_formula_1_financial_regulations_-_issue_22_-_2024-12-11.pdf",
+      "version": "22",
+      "documentDate": "2024-12-11",
+      "documentDateBasis": "pdf-cover-published-date",
+      "datePrecision": "day",
+      "registryPublishedAt": "2024-12-12",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-pdf-cover-checked",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日",
+      "pdfPageCount": 53,
+      "sha256": "4ac6c192b8f35f1bc4d1a8b3193c5622e0bdcd9ab31b5dc5c7c3d892e2455b4a",
+      "retrievedAt": "2026-10-23T03:17:51.906572+00:00",
+      "reviewedLocator": "PDF第1页：文档标题、日期与版本；未宣称全文逐条核验"
+    },
+    {
+      "id": "fia-document-2410d8fa8be32f1b",
+      "year": 2024,
+      "category": "financial",
+      "title": "FIA Formula 1 Financial Regulations - Issue 21 - 2024-07-31",
+      "sourceUrl": "https://www.fia.com/sites/default/files/fia_formula_1_financial_regulations_-_issue_21_-_2024-07-31_0.pdf",
+      "version": "21",
+      "documentDate": "2024-07-31",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2024-07-31",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-3c94f906f87d0913",
+      "year": 2024,
+      "category": "financial",
+      "title": "FIA Formula 1 Financial Regulations - Issue 20 - 2024-04-30",
+      "sourceUrl": "https://www.fia.com/sites/default/files/fia_formula_1_financial_regulations_-_issue_20_-_2024-04-30.pdf",
+      "version": "20",
+      "documentDate": "2024-04-30",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2024-04-30",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-b6ec25a26027fd7d",
+      "year": 2024,
+      "category": "financial",
+      "title": "FIA Formula 1 Financial Regulations - Issue 19 - 2024-02-13",
+      "sourceUrl": "https://www.fia.com/sites/default/files/fia_formula_1_financial_regulations_-_issue_19_-_2024-02-13.pdf",
+      "version": "19",
+      "documentDate": "2024-02-13",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2024-02-13",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-89a93e82c14e5289",
+      "year": 2023,
+      "category": "sporting",
+      "title": "FIA 2023 Formula 1 Sporting Regulations - Issue 8 - 2023-12-06",
+      "sourceUrl": "https://www.fia.com/sites/default/files/fia_2023_formula_1_sporting_regulations_-_issue_8_-_2023-12-06_0.pdf",
+      "version": "8",
+      "documentDate": "2023-12-06",
+      "documentDateBasis": "pdf-cover-published-date",
+      "datePrecision": "day",
+      "registryPublishedAt": "2023-12-06",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-pdf-cover-checked",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日",
+      "pdfPageCount": 108,
+      "sha256": "5849b028377c970329a94c7a15bc813bfe81af42651901dd2a9bac8e6a63eed7",
+      "retrievedAt": "2026-10-23T03:17:48.885253+00:00",
+      "reviewedLocator": "PDF第1页：文档标题、日期与版本；未宣称全文逐条核验"
+    },
+    {
+      "id": "fia-document-2430ef14d22cfb82",
+      "year": 2023,
+      "category": "sporting",
+      "title": "FIA 2023 Formula 1 Sporting Regulations – Issue 7 – 2023-10-25",
+      "sourceUrl": "https://www.fia.com/sites/default/files/fia_2023_formula_1_sporting_regulations_-_issue_7_-_2023-10-25-v2.pdf",
+      "version": "7",
+      "documentDate": "2023-10-25",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2023-10-25",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-f8f312ad1763ffe3",
+      "year": 2023,
+      "category": "sporting",
+      "title": "FIA 2023 Formula 1 Sporting Regulations - Issue 6 - 2023-08-31",
+      "sourceUrl": "https://www.fia.com/sites/default/files/fia_2023_formula_1_sporting_regulations_-_issue_6_-_2023-08-31.pdf",
+      "version": "6",
+      "documentDate": "2023-08-31",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2023-08-31",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-ffe3c2ba97bea0e3",
+      "year": 2023,
+      "category": "sporting",
+      "title": "FIA 2023 Formula 1 Sporting Regulations - Issue 5 - 2023-04-25",
+      "sourceUrl": "https://www.fia.com/sites/default/files/fia_2023_formula_1_sporting_regulations_-_issue_5_-_2023-04-25_0.pdf",
+      "version": "5",
+      "documentDate": "2023-04-25",
+      "documentDateBasis": "pdf-cover-published-date",
+      "datePrecision": "day",
+      "registryPublishedAt": "2023-04-25",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-pdf-cover-checked",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日",
+      "pdfPageCount": 114,
+      "sha256": "e4fd13d258bd2d6eb86cb01e6a7c19f1b351b679293d4c2323cf48ced9a503c5",
+      "retrievedAt": "2026-10-23T03:15:07.637541+00:00",
+      "reviewedLocator": "PDF第1页：文档标题、日期与版本；未宣称全文逐条核验"
+    },
+    {
+      "id": "fia-document-92fd3048f7aa029f",
+      "year": 2023,
+      "category": "sporting",
+      "title": "FIA 2023 Formula 1 Sporting Regulations - Issue 4 - 2023-02-22",
+      "sourceUrl": "https://www.fia.com/sites/default/files/fia_2023_formula_1_sporting_regulations_-_issue_4_-_2023-02-22.pdf",
+      "version": "4",
+      "documentDate": "2023-02-22",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2023-02-22",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-67c20fae63b4aad7",
+      "year": 2023,
+      "category": "sporting",
+      "title": "FIA 2023 Formula 1 Sporting Regulations - Issue 3 - 2022-10-19",
+      "sourceUrl": "https://www.fia.com/sites/default/files/fia_2023_formula_1_sporting_regulations_-_issue_3_-_2022-10-19_0.pdf",
+      "version": "3",
+      "documentDate": "2022-10-19",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2022-10-19",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-cd09cb59d9941acb",
+      "year": 2023,
+      "category": "sporting",
+      "title": "FIA 2023 Formula 1 Sporting Regulations - Issue 2 - 2022-09-30",
+      "sourceUrl": "https://www.fia.com/sites/default/files/fia_2023_formula_1_sporting_regulations_-_issue_2_-_2022-09-30.pdf",
+      "version": "2",
+      "documentDate": "2022-09-30",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2022-09-30",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-2701a94f49a7d5a7",
+      "year": 2023,
+      "category": "sporting",
+      "title": "FIA 2023 Formula 1 Sporting Regulations - Issue 1 - 2022-07-19",
+      "sourceUrl": "https://www.fia.com/sites/default/files/fia_2023_formula_1_sporting_regulations_-_issue_1_-_2022-07-19.pdf",
+      "version": "1",
+      "documentDate": "2022-07-19",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2022-07-19",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-4f8ed14a05797b53",
+      "year": 2023,
+      "category": "technical",
+      "title": "FIA 2023 Formula 1 Technical Regulations - Issue 7 - 2023-08-31",
+      "sourceUrl": "https://www.fia.com/sites/default/files/fia_2023_formula_1_technical_regulations_-_issue_7_-_2023-08-31.pdf",
+      "version": "7",
+      "documentDate": "2023-08-31",
+      "documentDateBasis": "pdf-cover-published-date",
+      "datePrecision": "day",
+      "registryPublishedAt": "2023-08-31",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-pdf-cover-checked",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日",
+      "pdfPageCount": 175,
+      "sha256": "62c61ad7f6ab45c814487ac65f8ead1b6e6f63df16994dd4d91ab968621c656b",
+      "retrievedAt": "2026-10-23T03:17:50.375279+00:00",
+      "reviewedLocator": "PDF第1页：文档标题、日期与版本；未宣称全文逐条核验"
+    },
+    {
+      "id": "fia-document-db06fcae18fc0342",
+      "year": 2023,
+      "category": "technical",
+      "title": "FIA 2023 Formula 1 Technical Regulations - Issue 6 - 2023-04-25",
+      "sourceUrl": "https://www.fia.com/sites/default/files/fia_2023_formula_1_technical_regulations_-_issue_6_-_2023-04-25.pdf",
+      "version": "6",
+      "documentDate": "2023-04-25",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2023-04-25",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-ca37e807f66001eb",
+      "year": 2023,
+      "category": "technical",
+      "title": "FIA 2023 Formula 1 Technical Regulations - Issue 5 - 2023-02-22",
+      "sourceUrl": "https://www.fia.com/sites/default/files/fia_2023_formula_1_technical_regulations_-_issue_5_-_2023-02-22.pdf",
+      "version": "5",
+      "documentDate": "2023-02-22",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2023-02-22",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-df0b46051ad6c894",
+      "year": 2023,
+      "category": "technical",
+      "title": "FIA 2023 Formula 1 Technical Regulations - Issue 4 - 2022-12-07",
+      "sourceUrl": "https://www.fia.com/sites/default/files/fia_2023_formula_1_technical_regulations_-_issue_4_-_2022-12-07.pdf",
+      "version": "4",
+      "documentDate": "2022-12-07",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2022-12-07",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-28d8e57336f0286a",
+      "year": 2023,
+      "category": "technical",
+      "title": "FIA 2023 Formula 1 Technical Regulations - Issue 3 - 2022-10-19",
+      "sourceUrl": "https://www.fia.com/sites/default/files/fia_2023_formula_1_technical_regulations_-_issue_3_-_2022-10-19.pdf",
+      "version": "3",
+      "documentDate": "2022-10-19",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2022-10-19",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-03bfe538d9af9f2a",
+      "year": 2023,
+      "category": "technical",
+      "title": "FIA 2023 Formula 1 Technical Regulations - Issue 2 - 2022-08-16",
+      "sourceUrl": "https://www.fia.com/sites/default/files/fia_2023_formula_1_technical_regulations_-_issue_2_-_2022-08-16.pdf",
+      "version": "2",
+      "documentDate": "2022-08-16",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2022-08-16",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-424338c6d3ac15ad",
+      "year": 2023,
+      "category": "technical",
+      "title": "Formula 1 - Technical Regulations - 2023 - Issue 1 - 2022-06-29",
+      "sourceUrl": "https://www.fia.com/sites/default/files/fia_2023_formula_1_technical_regulations_-_issue_1_-_2022-06-29.pdf",
+      "version": "1",
+      "documentDate": "2022-06-29",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2022-06-29",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-cadb4ecba96eb4af",
+      "year": 2023,
+      "category": "financial",
+      "title": "FIA Formula 1 Financial Regulations - Issue 18 - 2023-12-06",
+      "sourceUrl": "https://www.fia.com/sites/default/files/fia_formula_1_financial_regulations_-_issue_18_-_2023-12-06.pdf",
+      "version": "18",
+      "documentDate": "2023-12-06",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2023-12-06",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-b57c7ccf1e36fe18",
+      "year": 2023,
+      "category": "financial",
+      "title": "FIA Formula 1 Financial Regulations - Issue 17 - 2023-09-29",
+      "sourceUrl": "https://www.fia.com/sites/default/files/fia_formula_1_financial_regulations_issue_17_-_2023-09-29.pdf",
+      "version": "17",
+      "documentDate": "2023-09-29",
+      "documentDateBasis": "pdf-cover-published-date",
+      "datePrecision": "day",
+      "registryPublishedAt": "2023-09-29",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-pdf-cover-checked",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日",
+      "pdfPageCount": 55,
+      "sha256": "2764c3f0f5e77c43b76a485765912594e27965659e382818735f7f96ea05aec4",
+      "retrievedAt": "2026-10-23T03:23:25.156597+00:00",
+      "reviewedLocator": "PDF第1页：文档标题、日期与版本；未宣称全文逐条核验"
+    },
+    {
+      "id": "fia-document-37a893222d4e5b60",
+      "year": 2023,
+      "category": "financial",
+      "title": "FIA Formula 1 Financial Regulations - Issue 16 - 2023-08-31",
+      "sourceUrl": "https://www.fia.com/sites/default/files/fia_formula_1_financial_regulations_-_issue_16_-_2023-08-31.pdf",
+      "version": "16",
+      "documentDate": "2023-08-31",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2023-08-31",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-35c717a2bfa43795",
+      "year": 2023,
+      "category": "financial",
+      "title": "FIA Formula 1 Financial Regulations - Issue 15 - 2023-04-25",
+      "sourceUrl": "https://www.fia.com/sites/default/files/fia_formula_1_financial_regulations_-_issue_15_-_2023-04-25.pdf",
+      "version": "15",
+      "documentDate": "2023-04-25",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2023-04-25",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-1435c37ad72eb285",
+      "year": 2022,
+      "category": "sporting",
+      "title": "FIA 2022 Formula 1 Sporting Regulations - Issue 9 - 2022-10-19",
+      "sourceUrl": "https://www.fia.com/sites/default/files/fia_2022_formula_1_sporting_regulations_-_issue_9_-_2022-10-19_0.pdf",
+      "version": "9",
+      "documentDate": "2022-10-19",
+      "documentDateBasis": "pdf-cover-published-date",
+      "datePrecision": "day",
+      "registryPublishedAt": "2022-10-19",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-pdf-cover-checked",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日",
+      "pdfPageCount": 107,
+      "sha256": "0a88c606ed286d26d77500ffac8301fe425030faa5cdc3ad2e515285dd755c29",
+      "retrievedAt": "2026-10-23T03:17:29.425678+00:00",
+      "reviewedLocator": "PDF第1页：文档标题、日期与版本；未宣称全文逐条核验"
+    },
+    {
+      "id": "fia-document-42b09f57be638971",
+      "year": 2022,
+      "category": "sporting",
+      "title": "FIA 2022 Formula 1 Sporting Regulations - Issue 8 - 2022-07-19",
+      "sourceUrl": "https://www.fia.com/sites/default/files/fia_2022_formula_1_sporting_regulations_-_issue_8_-_2022-07-19.pdf",
+      "version": "8",
+      "documentDate": "2022-07-19",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2022-07-19",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-072c58fbc5be1a9b",
+      "year": 2022,
+      "category": "sporting",
+      "title": "Formula 1 - Sporting Regulations - 2022 - Issue 7 - 2022-06-29",
+      "sourceUrl": "https://www.fia.com/sites/default/files/fia_2022_formula_1_sporting_regulations_-_issue_7_-_2022-06-29.pdf",
+      "version": "7",
+      "documentDate": "2022-06-29",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2022-06-29",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-8578d6c5a73813ec",
+      "year": 2022,
+      "category": "sporting",
+      "title": "Formula 1 - Sporting Regulations - 2022 - iss 6 - 2022-04-29",
+      "sourceUrl": "https://www.fia.com/sites/default/files/formula_1_-_sporting_regulations_-_2022_-_iss_6_-_2022-04-29.pdf",
+      "version": "6",
+      "documentDate": "2022-04-29",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2022-04-29",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-45c81efb4babbf8c",
+      "year": 2022,
+      "category": "sporting",
+      "title": "Formula 1 - Sporting Regulations - 2022 - iss 5 - 2022-03-15",
+      "sourceUrl": "https://www.fia.com/sites/default/files/2022_formula_1_sporting_regulations_-_iss_5_-_2022-03-15.pdf",
+      "version": "5",
+      "documentDate": "2022-03-15",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2022-03-15",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-4ec8b4bc5424b7f2",
+      "year": 2022,
+      "category": "sporting",
+      "title": "Formula 1 - Sporting Regulations - 2022 - iss 4 - 2022-02-18",
+      "sourceUrl": "https://www.fia.com/sites/default/files/formula_1_-_sporting_regulations_-_2022_-_iss_4_-_2022-02-18.pdf",
+      "version": "4",
+      "documentDate": "2022-02-18",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2022-02-18",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-afcf44a7154d205c",
+      "year": 2022,
+      "category": "sporting",
+      "title": "Formula 1 - Sporting Regulations - 2022 - iss 3 - 2021-04-30",
+      "sourceUrl": "https://www.fia.com/sites/default/files/2022_formula_1_sporting_regulations_-_iss_3_-_2021-04-30.pdf",
+      "version": "3",
+      "documentDate": "2021-04-30",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2021-04-30",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-51337571cc2dacef",
+      "year": 2022,
+      "category": "sporting",
+      "title": "Formula 1 - Sporting Regulations - 2022 - iss 2 - 2021-02-19",
+      "sourceUrl": "https://www.fia.com/sites/default/files/2022_formula_1_sporting_regulations_-_iss_2_-_2021-02-19.pdf",
+      "version": "2",
+      "documentDate": "2021-02-19",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2021-02-23",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-382678ffe65d62e7",
+      "year": 2022,
+      "category": "sporting",
+      "title": "Formula 1 - Sporting Regulations - 2022 - published on 27.05.2020",
+      "sourceUrl": "https://www.fia.com/sites/default/files/2022_formula_1_sporting_regulations_-_iss_1_-_2020-05-27_0.pdf",
+      "version": null,
+      "documentDate": null,
+      "documentDateBasis": "unconfirmed",
+      "datePrecision": "unconfirmed",
+      "registryPublishedAt": "2020-05-27",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-d0280fe80925336f",
+      "year": 2022,
+      "category": "technical",
+      "title": "FIA 2022 Formula 1 Technical Regulations - Issue 13 - 2022-08-16",
+      "sourceUrl": "https://www.fia.com/sites/default/files/fia_2022_formula_1_technical_regulations_-_issue_13_-_2022-08-16.pdf",
+      "version": "13",
+      "documentDate": "2022-08-16",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2022-08-16",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-d0f9578abc85e04c",
+      "year": 2022,
+      "category": "technical",
+      "title": "Formula 1 - Technical Regulations - 2022 - Issue 12 - 2022-06-29",
+      "sourceUrl": "https://www.fia.com/sites/default/files/fia_2022_formula_1_technical_regulations_-_issue_12_-_2022-06-29.pdf",
+      "version": "12",
+      "documentDate": "2022-06-29",
+      "documentDateBasis": "pdf-cover-published-date",
+      "datePrecision": "day",
+      "registryPublishedAt": "2022-06-29",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-pdf-cover-checked",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日",
+      "pdfPageCount": 177,
+      "sha256": "19f6091498fc76089f99e94e6be9ecc84e158d940a334e1b724753f594890a93",
+      "retrievedAt": "2026-10-23T03:23:26.335766+00:00",
+      "reviewedLocator": "PDF第1页：文档标题、日期与版本；未宣称全文逐条核验"
+    },
+    {
+      "id": "fia-document-fcc33be3cf3c4b04",
+      "year": 2022,
+      "category": "technical",
+      "title": "Formula 1 - Technical Regulations - 2022 - iss 11 - 2022-04-29",
+      "sourceUrl": "https://www.fia.com/sites/default/files/formula_1_-_technical_regulations_-_2022_-_iss_11_-_2022-04-29.pdf",
+      "version": "11",
+      "documentDate": "2022-04-29",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2022-04-29",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-766e1c5293090748",
+      "year": 2022,
+      "category": "technical",
+      "title": "Formula 1 - Technical Regulations - 2022 - iss 10 - 2022-03-17",
+      "sourceUrl": "https://www.fia.com/sites/default/files/2022_formula_1_technical_regulations_-_issue_10_-_2022-03-17.pdf",
+      "version": "10",
+      "documentDate": "2022-03-17",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2022-03-17",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-23b278cd521948d9",
+      "year": 2022,
+      "category": "technical",
+      "title": "Formula 1 - Technical Regulations - 2022 - iss 9 - 2022-02-18",
+      "sourceUrl": "https://www.fia.com/sites/default/files/formula_1_-_technical_regulations_-_2022_-_iss_9_-_2022-02-18.pdf",
+      "version": "9",
+      "documentDate": "2022-02-18",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2022-02-18",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-298e75c3b54a5db0",
+      "year": 2022,
+      "category": "technical",
+      "title": "Formula 1 - Technical Regulations - 2022 - Iss 8 - 2021-12-15",
+      "sourceUrl": "https://www.fia.com/sites/default/files/formula_1_-_technical_regulations_-_2022_-_iss_8_-_2021-12-15.pdf",
+      "version": "8",
+      "documentDate": "2021-12-15",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2021-12-15",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-81844b6b075a8017",
+      "year": 2022,
+      "category": "technical",
+      "title": "Formula 1 - Technical Regulations - 2022 - iss 7 - 2021-10-15",
+      "sourceUrl": "https://www.fia.com/sites/default/files/formula_1_-_technical_regulations_-_2022_-_iss_7_-_2021-10-15.pdf",
+      "version": "7",
+      "documentDate": "2021-10-15",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2021-10-15",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-da168c013569195c",
+      "year": 2022,
+      "category": "technical",
+      "title": "Formula 1 - Technical Regulations - 2022 - iss 6 - 2021-09-13",
+      "sourceUrl": "https://www.fia.com/sites/default/files/2022_formula_1_technical_regulations_-_iss_6_-_2021-09-13_0.pdf",
+      "version": "6",
+      "documentDate": "2021-09-13",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2021-09-13",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-d346a8b2c2e700fa",
+      "year": 2022,
+      "category": "technical",
+      "title": "Formula 1 - Technical Regulations - 2022 - iss 5 - 2021-07-08",
+      "sourceUrl": "https://www.fia.com/sites/default/files/2022_formula_1_technical_regulations_-_iss_5_-_2021-07-08.pdf",
+      "version": "5",
+      "documentDate": "2021-07-08",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2021-07-13",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-ddff85c5cacfa656",
+      "year": 2022,
+      "category": "technical",
+      "title": "Formula 1 - Technical Regulations - 2022 - iss 4 - 2021-04-30",
+      "sourceUrl": "https://www.fia.com/sites/default/files/2022_formula_1_technical_regulations_-_iss_4_-_2021-04-30.pdf",
+      "version": "4",
+      "documentDate": "2021-04-30",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2021-04-30",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-da3352dfccf0837f",
+      "year": 2022,
+      "category": "technical",
+      "title": "Formula 1 - Technical Regulations - 2022 - iss 3 - 2021-02-19",
+      "sourceUrl": "https://www.fia.com/sites/default/files/2022_formula_1_technical_regulations_-_iss_3_-_2021-02-19.pdf",
+      "version": "3",
+      "documentDate": "2021-02-19",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2021-02-23",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-68ffdec12c11ecaa",
+      "year": 2022,
+      "category": "technical",
+      "title": "Formula 1 - Technical Regulations - 2022 - iss 2 - published on 30.10.2020",
+      "sourceUrl": "https://www.fia.com/sites/default/files/2022_formula_1_technical_regulations_-_iss_2_-_2020-10-30.pdf",
+      "version": "2",
+      "documentDate": null,
+      "documentDateBasis": "unconfirmed",
+      "datePrecision": "unconfirmed",
+      "registryPublishedAt": "2020-10-30",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-8549d3ea06520350",
+      "year": 2022,
+      "category": "technical",
+      "title": "Formula 1 - Technical Regulations - 2022 - published on 30.03.2020",
+      "sourceUrl": "https://www.fia.com/sites/default/files/2022_formula_1_technical_regulations_-_iss_1_-_2020-03-30.pdf",
+      "version": null,
+      "documentDate": null,
+      "documentDateBasis": "unconfirmed",
+      "datePrecision": "unconfirmed",
+      "registryPublishedAt": "2020-03-30",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-2b7baf405c1178da",
+      "year": 2022,
+      "category": "financial",
+      "title": "FIA Formula 1 Financial Regulations - issue 13 - 2022-07-12",
+      "sourceUrl": "https://www.fia.com/sites/default/files/fia_formula_1_financial_regulations_iss.13.pdf",
+      "version": "13",
+      "documentDate": "2022-07-12",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2022-12-07",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-8f1839954fca3efb",
+      "year": 2022,
+      "category": "financial",
+      "title": "FIA Formula 1 Financial Regulations - issue 12 - 2022-09-30",
+      "sourceUrl": "https://www.fia.com/sites/default/files/fia_formula_1_financial_regulations_iss.12.pdf",
+      "version": "12",
+      "documentDate": "2022-09-30",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2022-09-30",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-d5e9e005f097a405",
+      "year": 2022,
+      "category": "financial",
+      "title": "FIA Formula 1 Financial Regulations - issue 11 - 2022-07-19",
+      "sourceUrl": "https://www.fia.com/sites/default/files/fia_formula_1_financial_regulations_iss.11.pdf",
+      "version": "11",
+      "documentDate": "2022-07-19",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2022-07-19",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-fdebdaa62be7953f",
+      "year": 2022,
+      "category": "financial",
+      "title": "Formula 1 - Financial Regulations - iss 10 - 2022-04-29",
+      "sourceUrl": "https://www.fia.com/sites/default/files/formula_1_-_financial_regulations_-_iss_10_-_2022-04-29.pdf",
+      "version": "10",
+      "documentDate": "2022-04-29",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2022-04-29",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-63af38a1cb65e133",
+      "year": 2022,
+      "category": "financial",
+      "title": "Formula 1 - Financial Regulations - iss 9 - 2022-02-18",
+      "sourceUrl": "https://www.fia.com/sites/default/files/formula_1_-_financial_regulations_-_iss_9_-_2022-02-18.pdf",
+      "version": "9",
+      "documentDate": "2022-02-18",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2022-02-18",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-73ddf45c74288112",
+      "year": 2021,
+      "category": "sporting",
+      "title": "Formula 1 - Sporting Regulations - 2021 - iss 13 - 2021-12-08",
+      "sourceUrl": "https://www.fia.com/sites/default/files/2021_formula_1_sporting_regulations_-_iss_13_-_2021-12-08.pdf",
+      "version": "13",
+      "documentDate": "2021-12-08",
+      "documentDateBasis": "pdf-cover-published-date",
+      "datePrecision": "day",
+      "registryPublishedAt": "2021-12-08",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-pdf-cover-checked",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日",
+      "pdfPageCount": 98,
+      "sha256": "71b0b386e6cd1a58e6db7906fece9dfa95280ded325c480a7eb0c7ec55c9abf4",
+      "retrievedAt": "2026-10-23T03:17:26.967227+00:00",
+      "reviewedLocator": "PDF第1页：文档标题、日期与版本；未宣称全文逐条核验"
+    },
+    {
+      "id": "fia-document-58511ed6396b3b48",
+      "year": 2021,
+      "category": "sporting",
+      "title": "Formula 1 - Sporting Regulations - 2021 - iss 12 - 2021-11-11",
+      "sourceUrl": "https://www.fia.com/sites/default/files/formula_1_-_sporting_regulations_-_2021_-_iss_12_-_2021-11-11.pdf",
+      "version": "12",
+      "documentDate": "2021-11-11",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2021-11-11",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-702d6f4307928853",
+      "year": 2021,
+      "category": "sporting",
+      "title": "Formula 1 - Sporting Regulations - 2021 - iss 11 - 2021-07-12",
+      "sourceUrl": "https://www.fia.com/sites/default/files/2021_formula_1_sporting_regulations_-_iss_11-_2021-07-12.pdf",
+      "version": "11",
+      "documentDate": "2021-07-12",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2021-07-13",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-24e5553e642cb630",
+      "year": 2021,
+      "category": "sporting",
+      "title": "Formula 1 - Sporting Regulations - 2021 - iss 10 - 2021-07-01",
+      "sourceUrl": "https://www.fia.com/sites/default/files/2021_formula_1_sporting_regulations_-_iss_10_-_2021-07-01.pdf",
+      "version": "10",
+      "documentDate": "2021-07-01",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2021-07-01",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-293af21ee11738f6",
+      "year": 2021,
+      "category": "sporting",
+      "title": "Formula 1 - Sporting Regulations - 2021 - iss 9 - 2021-05-17",
+      "sourceUrl": "https://www.fia.com/sites/default/files/2021_formula_1_sporting_regulations_-_iss_9_-_2021-05-17.pdf",
+      "version": "9",
+      "documentDate": "2021-05-17",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2021-05-17",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-61b72f692f46fc47",
+      "year": 2021,
+      "category": "sporting",
+      "title": "Formula 1 - Sporting Regulations - 2021 - iss 8 - 2021-04-28",
+      "sourceUrl": "https://www.fia.com/sites/default/files/2021_formula_1_sporting_regulations_-_iss_8_-_2021-04-28_1.pdf",
+      "version": "8",
+      "documentDate": "2021-04-28",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2021-04-28",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-7af4a7a319966a09",
+      "year": 2021,
+      "category": "sporting",
+      "title": "Formula 1 - Sporting Regulations - 2021 - iss 7 - 2021-03-19",
+      "sourceUrl": "https://www.fia.com/sites/default/files/2021_formula_1_sporting_regulations_-_iss_7_-_2021-03-19.pdf",
+      "version": "7",
+      "documentDate": "2021-03-19",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2021-03-19",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-8172a66fc4b2e9a4",
+      "year": 2021,
+      "category": "sporting",
+      "title": "Formula 1 - Sporting Regulations - 2021 - iss 6 - 2021-02-19",
+      "sourceUrl": "https://www.fia.com/sites/default/files/2021_formula_1_sporting_regulations_-_iss_6_-_2021-02-19.pdf",
+      "version": "6",
+      "documentDate": "2021-02-19",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2021-02-23",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-77197a070cf4d98f",
+      "year": 2021,
+      "category": "sporting",
+      "title": "Formula 1 - Sporting Regulations - 2021 - iss 5 - published on 16.12.2020",
+      "sourceUrl": "https://www.fia.com/sites/default/files/2021_formula_1_sporting_regulations_-_iss_5_-_2020-12-16.pdf",
+      "version": "5",
+      "documentDate": null,
+      "documentDateBasis": "unconfirmed",
+      "datePrecision": "unconfirmed",
+      "registryPublishedAt": "2020-12-16",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-f14214f6aa36e069",
+      "year": 2021,
+      "category": "sporting",
+      "title": "Formula 1 - Sporting Regulations - 2021 - iss 4 - published on 30.10.2020",
+      "sourceUrl": "https://www.fia.com/sites/default/files/2021_formula_1_sporting_regulations_-_iss_4_-_2020-10-30.pdf",
+      "version": "4",
+      "documentDate": null,
+      "documentDateBasis": "unconfirmed",
+      "datePrecision": "unconfirmed",
+      "registryPublishedAt": "2020-10-30",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-2de8db9771b6ce42",
+      "year": 2021,
+      "category": "sporting",
+      "title": "Formula 1 - Sporting Regulations - 2021 - published on 19.06.2020",
+      "sourceUrl": "https://www.fia.com/sites/default/files/2021_formula_1_sporting_regulations_-_iss_3_-_2020-06-19_0.pdf",
+      "version": null,
+      "documentDate": null,
+      "documentDateBasis": "unconfirmed",
+      "datePrecision": "unconfirmed",
+      "registryPublishedAt": "2020-06-19",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-37a78df34613d246",
+      "year": 2021,
+      "category": "sporting",
+      "title": "Formula 1 - Sporting Regulations - 2021 - published on 27.05.2020",
+      "sourceUrl": "https://www.fia.com/sites/default/files/2021_formula_1_sporting_regulations_-_iss_2_-_2020-05-27_0.pdf",
+      "version": null,
+      "documentDate": null,
+      "documentDateBasis": "unconfirmed",
+      "datePrecision": "unconfirmed",
+      "registryPublishedAt": "2020-05-27",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-c3ea277a85bc6aac",
+      "year": 2021,
+      "category": "sporting",
+      "title": "2021 Formula 1 Sporting Regulations - 2019-10-31",
+      "sourceUrl": "https://www.fia.com/sites/default/files/2021_formula_1_sporting_regulations_-_2019-10-31.pdf",
+      "version": null,
+      "documentDate": "2019-10-31",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2019-10-31",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-edc8a18657e1ed45",
+      "year": 2021,
+      "category": "technical",
+      "title": "Formula 1 - Technical Regulations - 2021 - iss 10 - 2021-06-28",
+      "sourceUrl": "https://www.fia.com/sites/default/files/2021_formula_1_technical_regulations_-_iss_10_-_2021-06-28.pdf",
+      "version": "10",
+      "documentDate": "2021-06-28",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2021-06-28",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-c4752cdd61cae0fd",
+      "year": 2021,
+      "category": "technical",
+      "title": "Formula 1 - Technical Regulations - 2021 - iss 9 - 2021-03-05",
+      "sourceUrl": "https://www.fia.com/sites/default/files/2021_formula_1_technical_regulations_-_iss_9_-_2021-03-05.pdf",
+      "version": "9",
+      "documentDate": "2021-03-05",
+      "documentDateBasis": "pdf-cover-published-date",
+      "datePrecision": "day",
+      "registryPublishedAt": "2021-03-05",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-pdf-cover-checked",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日",
+      "pdfPageCount": 137,
+      "sha256": "48d6fac473a45bd2d969f2e41d39df0064a2e419ea36c0042d4238c6a251d911",
+      "retrievedAt": "2026-10-23T03:23:24.350137+00:00",
+      "reviewedLocator": "PDF第1页：文档标题、日期与版本；未宣称全文逐条核验"
+    },
+    {
+      "id": "fia-document-7fffec707197bdbf",
+      "year": 2021,
+      "category": "technical",
+      "title": "Formula 1 - Technical Regulations - 2021 - iss 8 - 2021-02-19",
+      "sourceUrl": "https://www.fia.com/sites/default/files/2021_formula_1_technical_regulations_-_iss_8_-_2021-02-19.pdf",
+      "version": "8",
+      "documentDate": "2021-02-19",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2021-02-23",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-357281c4f338e7ee",
+      "year": 2021,
+      "category": "technical",
+      "title": "Formula 1 - Technical Regulations - 2021 - iss 7 - published on 16.12.2020",
+      "sourceUrl": "https://www.fia.com/sites/default/files/2021_formula_1_technical_regulations_-_iss_7_-_2020-12-16.pdf",
+      "version": "7",
+      "documentDate": null,
+      "documentDateBasis": "unconfirmed",
+      "datePrecision": "unconfirmed",
+      "registryPublishedAt": "2020-12-16",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-bafbfbfc7fa90160",
+      "year": 2021,
+      "category": "technical",
+      "title": "Formula 1 - Technical Regulations - 2021 - iss 6 - published on 30.10.2020",
+      "sourceUrl": "https://www.fia.com/sites/default/files/2021_formula_1_technical_regulations_-_iss_6_-_2020-10-30.pdf",
+      "version": "6",
+      "documentDate": null,
+      "documentDateBasis": "unconfirmed",
+      "datePrecision": "unconfirmed",
+      "registryPublishedAt": "2020-10-30",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-4d726a644c0e75af",
+      "year": 2021,
+      "category": "technical",
+      "title": "Formula 1 - Technical Regulations - 2021 - published on 19.06.2020",
+      "sourceUrl": "https://www.fia.com/sites/default/files/2021_formula_1_technical_regulations_-_iss_5_-_2020-06-19_1.pdf",
+      "version": null,
+      "documentDate": null,
+      "documentDateBasis": "unconfirmed",
+      "datePrecision": "unconfirmed",
+      "registryPublishedAt": "2020-06-19",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-b4369c7504e674b2",
+      "year": 2021,
+      "category": "technical",
+      "title": "Formula 1 - Technical Regulations - 2021 - published on 27.05.2020",
+      "sourceUrl": "https://www.fia.com/sites/default/files/2021_formula_1_technical_regulations_-_iss_4_-_2020-05-27_0.pdf",
+      "version": null,
+      "documentDate": null,
+      "documentDateBasis": "unconfirmed",
+      "datePrecision": "unconfirmed",
+      "registryPublishedAt": "2020-05-27",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-7f7b7f7e34dcafee",
+      "year": 2021,
+      "category": "technical",
+      "title": "2021 Formula 1 Technical Regulations - 2020-03-30",
+      "sourceUrl": "https://www.fia.com/sites/default/files/2021_formula_1_technical_regulations_-_iss_3b_-_2020-03-30.pdf",
+      "version": null,
+      "documentDate": "2020-03-30",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2020-03-30",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-347906c93b4fefee",
+      "year": 2021,
+      "category": "technical",
+      "title": "Formula 1 - Technical Regulations - 2021 - published on 6.03.2020",
+      "sourceUrl": "https://www.fia.com/sites/default/files/2021_formula_1_technical_regulations_-_iss_2_-_2020-03-06_0.pdf",
+      "version": null,
+      "documentDate": null,
+      "documentDateBasis": "unconfirmed",
+      "datePrecision": "unconfirmed",
+      "registryPublishedAt": "2020-03-06",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-0f2e72d9a87b1559",
+      "year": 2021,
+      "category": "technical",
+      "title": "2021 Formula 1 Technical Regulations - 2019-10-31",
+      "sourceUrl": "https://www.fia.com/sites/default/files/2021_formula_1_technical_regulations_-_2019-10-31.pdf",
+      "version": null,
+      "documentDate": "2019-10-31",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2019-10-31",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-27f89cecc88f7cf2",
+      "year": 2021,
+      "category": "financial",
+      "title": "Formula 1 - Financial Regulations - 2021 - iss 8 - 2021-10-15",
+      "sourceUrl": "https://www.fia.com/sites/default/files/formula_1_-_financial_regulations_-_2021_-_iss_8_-_2021-10-15.pdf",
+      "version": "8",
+      "documentDate": "2021-10-15",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2021-10-15",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-88aa83fea30e53c9",
+      "year": 2021,
+      "category": "financial",
+      "title": "Formula 1 - Financial Regulations - 2021 - iss 7 - 2021-09-08",
+      "sourceUrl": "https://www.fia.com/sites/default/files/2021_formula_1_financial_regulations_-_iss_7_-_2021-09-08.pdf",
+      "version": "7",
+      "documentDate": "2021-09-08",
+      "documentDateBasis": "pdf-cover-published-date",
+      "datePrecision": "day",
+      "registryPublishedAt": "2021-09-08",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-pdf-cover-checked",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日",
+      "pdfPageCount": 49,
+      "sha256": "8d171afcd92e2cd6f89f40727ed1b526f0906d57f7b04a5290dc12b648edf2b8",
+      "retrievedAt": "2026-10-23T03:23:24.475955+00:00",
+      "reviewedLocator": "PDF第1页：文档标题、日期与版本；未宣称全文逐条核验"
+    },
+    {
+      "id": "fia-document-41234b5d8e0d01d4",
+      "year": 2021,
+      "category": "financial",
+      "title": "Formula 1 - Financial Regulations - 2021 - iss 6 - 2021-06-28",
+      "sourceUrl": "https://www.fia.com/sites/default/files/2021_formula_1_financial_regulations_-_iss_6_-_2021-06-28.pdf",
+      "version": "6",
+      "documentDate": "2021-06-28",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2021-06-28",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-5d38266b7a67c0ca",
+      "year": 2021,
+      "category": "financial",
+      "title": "Formula 1 - Financial Regulations - 2021 - iss 5 - published on 30.04.2021",
+      "sourceUrl": "https://www.fia.com/sites/default/files/2021_formula_1_financial_regulations_-_iss_5_-_2020-04-30.pdf",
+      "version": "5",
+      "documentDate": null,
+      "documentDateBasis": "unconfirmed",
+      "datePrecision": "unconfirmed",
+      "registryPublishedAt": "2021-04-30",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-dc1f709d4be9cefa",
+      "year": 2021,
+      "category": "financial",
+      "title": "Formula 1 - Financial Regulations - 2021 - iss 4 - published on 30.10.2020",
+      "sourceUrl": "https://www.fia.com/sites/default/files/2021_formula_1_financial_regulations_-_iss_4_-_2020-10-30.pdf",
+      "version": "4",
+      "documentDate": null,
+      "documentDateBasis": "unconfirmed",
+      "datePrecision": "unconfirmed",
+      "registryPublishedAt": "2020-10-30",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-e9f88f238e2bc3c7",
+      "year": 2021,
+      "category": "financial",
+      "title": "Formula 1 - Financial Regulations - 2021 - published on 27.05.2020",
+      "sourceUrl": "https://www.fia.com/sites/default/files/2021_formula_1_financial_regulations_-_iss_3_-_2020-05-27_0.pdf",
+      "version": null,
+      "documentDate": null,
+      "documentDateBasis": "unconfirmed",
+      "datePrecision": "unconfirmed",
+      "registryPublishedAt": "2020-05-27",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-ea9efcb9fc82bab1",
+      "year": 2021,
+      "category": "financial",
+      "title": "2021 Formula 1 Financial Regulations - 2019-03-06",
+      "sourceUrl": "https://www.fia.com/sites/default/files/financial_regulations_06.03.20_clean_published_fia_website_0.pdf",
+      "version": null,
+      "documentDate": "2019-03-06",
+      "documentDateBasis": "registry-document-title",
+      "datePrecision": "day",
+      "registryPublishedAt": "2020-03-06",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-7f2356d1327e9df7",
+      "year": 2020,
+      "category": "sporting",
+      "title": "Formula 1 - Sporting Regulations - 2020 - iss 14 - published on 23.11.2020",
+      "sourceUrl": "https://www.fia.com/sites/default/files/2020_formula_1_sporting_regulations_-_iss_14_-_2020-11-23.pdf",
+      "version": "14",
+      "documentDate": "2020-11-23",
+      "documentDateBasis": "pdf-cover-published-date",
+      "datePrecision": "day",
+      "registryPublishedAt": "2020-11-23",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-pdf-cover-checked",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日",
+      "pdfPageCount": 83,
+      "sha256": "910cbdba2d6dc21b927637042cb0816bc526811fd3c26d1d13737bf8fe32372c",
+      "retrievedAt": "2026-10-23T03:17:24.551488+00:00",
+      "reviewedLocator": "PDF第1页：文档标题、日期与版本；未宣称全文逐条核验"
+    },
+    {
+      "id": "fia-document-292d1396536de358",
+      "year": 2020,
+      "category": "sporting",
+      "title": "Formula 1 - Sporting Regulations - 2020 - iss 13 - published on 04.11.2020",
+      "sourceUrl": "https://www.fia.com/sites/default/files/2020_formula_1_sporting_regulations_-_iss_13_-_2020-11-04.pdf",
+      "version": "13",
+      "documentDate": null,
+      "documentDateBasis": "unconfirmed",
+      "datePrecision": "unconfirmed",
+      "registryPublishedAt": "2020-11-04",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-726a4ff98225955a",
+      "year": 2020,
+      "category": "sporting",
+      "title": "Formula 1 - Sporting Regulations - 2020 - published on 26.10.2020",
+      "sourceUrl": "https://www.fia.com/sites/default/files/2020_formula_1_sporting_regulations_-_iss_12_-_2020-10-26.pdf",
+      "version": null,
+      "documentDate": null,
+      "documentDateBasis": "unconfirmed",
+      "datePrecision": "unconfirmed",
+      "registryPublishedAt": "2020-10-26",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-bfb6213aeac457d7",
+      "year": 2020,
+      "category": "sporting",
+      "title": "Formula 1 - Sporting Regulations - 2020 - published on 25.08.2020",
+      "sourceUrl": "https://www.fia.com/sites/default/files/2020_formula_1_sporting_regulations_-_iss_11_-_2020-08-25.pdf",
+      "version": null,
+      "documentDate": null,
+      "documentDateBasis": "unconfirmed",
+      "datePrecision": "unconfirmed",
+      "registryPublishedAt": "2020-08-25",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-aed6f362d0e75a00",
+      "year": 2020,
+      "category": "sporting",
+      "title": "Formula 1 - Sporting Regulations - 2020 - published on 29.07.2020",
+      "sourceUrl": "https://www.fia.com/sites/default/files/2020_formula_1_sporting_regulations_-_iss_10_-_2020-07-29.pdf",
+      "version": null,
+      "documentDate": null,
+      "documentDateBasis": "unconfirmed",
+      "datePrecision": "unconfirmed",
+      "registryPublishedAt": "2020-07-29",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-9e313d6bea459794",
+      "year": 2020,
+      "category": "sporting",
+      "title": "Formula 1 - Sporting Regulations - 2020 - published on 19.06.2020",
+      "sourceUrl": "https://www.fia.com/sites/default/files/2020_formula_1_sporting_regulations_-_iss_9_-_2020-06-19_0.pdf",
+      "version": null,
+      "documentDate": null,
+      "documentDateBasis": "unconfirmed",
+      "datePrecision": "unconfirmed",
+      "registryPublishedAt": "2020-06-19",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-249563747a47b249",
+      "year": 2020,
+      "category": "sporting",
+      "title": "Formula 1 - Sporting Regulations - 2020 - published on 27.05.2020",
+      "sourceUrl": "https://www.fia.com/sites/default/files/2020_formula_1_sporting_regulations_-_iss_8_-_2020-05-27_0.pdf",
+      "version": null,
+      "documentDate": null,
+      "documentDateBasis": "unconfirmed",
+      "datePrecision": "unconfirmed",
+      "registryPublishedAt": "2020-05-27",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-a33759d8bfa15f48",
+      "year": 2020,
+      "category": "sporting",
+      "title": "Formula 1 - Sporting Regulations - 2020 - published on 28.04.2020",
+      "sourceUrl": "https://www.fia.com/sites/default/files/2020_formula_1_sporting_regulations_-_iss_7-_2020-04-28.pdf",
+      "version": null,
+      "documentDate": null,
+      "documentDateBasis": "unconfirmed",
+      "datePrecision": "unconfirmed",
+      "registryPublishedAt": "2020-04-28",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-9c99152f575b9e93",
+      "year": 2020,
+      "category": "sporting",
+      "title": "Formula 1 - Sporting Regulations - 2020 - published on 07.04.2020",
+      "sourceUrl": "https://www.fia.com/sites/default/files/2020_formula_1_sporting_regulations_-_iss_6_-_2020-04-07.pdf",
+      "version": null,
+      "documentDate": null,
+      "documentDateBasis": "unconfirmed",
+      "datePrecision": "unconfirmed",
+      "registryPublishedAt": "2020-04-07",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-0e1a238c5122d25c",
+      "year": 2020,
+      "category": "sporting",
+      "title": "Formula 1 - Sporting Regulations - 2020 - published on 30.03.2020",
+      "sourceUrl": "https://www.fia.com/sites/default/files/2020_formula_1_sporting_regulations_-_iss_5_-_2020-03-30.pdf",
+      "version": null,
+      "documentDate": null,
+      "documentDateBasis": "unconfirmed",
+      "datePrecision": "unconfirmed",
+      "registryPublishedAt": "2020-03-30",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-9ed7a756be2acd4e",
+      "year": 2020,
+      "category": "sporting",
+      "title": "Formula 1 - Sporting Regulations - 2020 - published on 18.03.2020",
+      "sourceUrl": "https://www.fia.com/sites/default/files/2020_formula_1_sporting_regulations_-_iss_4_-_2020-03-18.pdf",
+      "version": null,
+      "documentDate": null,
+      "documentDateBasis": "unconfirmed",
+      "datePrecision": "unconfirmed",
+      "registryPublishedAt": "2020-03-18",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-1c6d428a3d6f6fa2",
+      "year": 2020,
+      "category": "sporting",
+      "title": "Formula 1 - Sporting Regulations - 2020 - published on 6.03.2020",
+      "sourceUrl": "https://www.fia.com/sites/default/files/2020_formula_1_sporting_regulations_-_iss_3_-_2020-03-06.pdf",
+      "version": null,
+      "documentDate": null,
+      "documentDateBasis": "unconfirmed",
+      "datePrecision": "unconfirmed",
+      "registryPublishedAt": "2020-03-06",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-1e49d2a66b23633b",
+      "year": 2020,
+      "category": "sporting",
+      "title": "Formula One - Sporting Regulations - 2020",
+      "sourceUrl": "https://www.fia.com/sites/default/files/2020_formula_1_sporting_regulations_-_2019-12-04.pdf",
+      "version": null,
+      "documentDate": null,
+      "documentDateBasis": "unconfirmed",
+      "datePrecision": "unconfirmed",
+      "registryPublishedAt": "2019-12-04",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-4589f17133bbef95",
+      "year": 2020,
+      "category": "sporting",
+      "title": "Formula One - Sporting Regulations - 2020",
+      "sourceUrl": "https://www.fia.com/sites/default/files/2020_sporting_regulations_-_2019-04-30.pdf",
+      "version": null,
+      "documentDate": null,
+      "documentDateBasis": "unconfirmed",
+      "datePrecision": "unconfirmed",
+      "registryPublishedAt": "2019-04-30",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-a950f0537255e6e4",
+      "year": 2020,
+      "category": "technical",
+      "title": "Formula 1 - Technical Regulations - 2020 - published on 19.06.2020",
+      "sourceUrl": "https://www.fia.com/sites/default/files/2020_formula_1_technical_regulations_-_iss_5_-_2020-06-19_1.pdf",
+      "version": "5",
+      "documentDate": "2020-06-19",
+      "documentDateBasis": "pdf-cover-published-date",
+      "datePrecision": "day",
+      "registryPublishedAt": "2020-06-19",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-pdf-cover-checked",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日",
+      "pdfPageCount": 111,
+      "sha256": "5fbc3b81aa2b2ee841770914bfa1ef81d4b3055b32c88da4c76e9648a3a7d63b",
+      "retrievedAt": "2026-10-23T03:17:27.142618+00:00",
+      "reviewedLocator": "PDF第1页：文档标题、日期与版本；未宣称全文逐条核验"
+    },
+    {
+      "id": "fia-document-aba3a448c6fe4758",
+      "year": 2020,
+      "category": "technical",
+      "title": "Formula 1 - Technical Regulations - 2020 - published on 27.05.2020",
+      "sourceUrl": "https://www.fia.com/sites/default/files/2020_formula_1_technical_regulations_-_iss_4_-_2020-05-27_0.pdf",
+      "version": null,
+      "documentDate": null,
+      "documentDateBasis": "unconfirmed",
+      "datePrecision": "unconfirmed",
+      "registryPublishedAt": "2020-05-27",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-2cbd57ec35ef457a",
+      "year": 2020,
+      "category": "technical",
+      "title": "Formula 1 - Technical Regulations - 2020 - published on 6.03.2020",
+      "sourceUrl": "https://www.fia.com/sites/default/files/2020_formula_1_technical_regulations_-_iss_3_-_2020-03-06.pdf",
+      "version": null,
+      "documentDate": null,
+      "documentDateBasis": "unconfirmed",
+      "datePrecision": "unconfirmed",
+      "registryPublishedAt": "2020-03-06",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-d6624e924b1b7974",
+      "year": 2020,
+      "category": "technical",
+      "title": "Formula One - Technical Regulations - 2020",
+      "sourceUrl": "https://www.fia.com/sites/default/files/2020_formula_1technical_regulations_-_2019-12-04.pdf",
+      "version": null,
+      "documentDate": null,
+      "documentDateBasis": "unconfirmed",
+      "datePrecision": "unconfirmed",
+      "registryPublishedAt": "2019-12-04",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-f96ef6c81f168e07",
+      "year": 2020,
+      "category": "technical",
+      "title": "Formula One - Technical Regulations - 2020",
+      "sourceUrl": "https://www.fia.com/sites/default/files/2020_technical_regulations_-_2019-04-30.pdf",
+      "version": null,
+      "documentDate": null,
+      "documentDateBasis": "unconfirmed",
+      "datePrecision": "unconfirmed",
+      "registryPublishedAt": "2019-04-30",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-68353a8520c369b1",
+      "year": 2019,
+      "category": "sporting",
+      "title": "Formula One - Sporting Regulations - 2019",
+      "sourceUrl": "https://www.fia.com/sites/default/files/2019_sporting_regulations_-_2019-03-12.pdf",
+      "version": null,
+      "documentDate": null,
+      "documentDateBasis": "unconfirmed",
+      "datePrecision": "unconfirmed",
+      "registryPublishedAt": "2019-03-12",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-fb1d9bd7dd757929",
+      "year": 2019,
+      "category": "sporting",
+      "title": "Formula One - Sporting Regulations - 2019",
+      "sourceUrl": "https://www.fia.com/sites/default/files/1-2019_sporting_regulations_2018-12-05.pdf",
+      "version": null,
+      "documentDate": "2018-12-05",
+      "documentDateBasis": "pdf-cover-published-date",
+      "datePrecision": "day",
+      "registryPublishedAt": "2018-12-20",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-pdf-cover-checked",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日",
+      "pdfPageCount": 71,
+      "sha256": "157d8fa3c55aff3d251395d0bcdf8a20733e674f3e48871b322fd5b69d5e7c0b",
+      "retrievedAt": "2026-10-23T03:23:24.576260+00:00",
+      "reviewedLocator": "PDF第1页：文档标题、日期与版本；未宣称全文逐条核验"
+    },
+    {
+      "id": "fia-document-2015c2685ae6e186",
+      "year": 2019,
+      "category": "sporting",
+      "title": "Formula One - Sporting Regulations - 2019",
+      "sourceUrl": "https://www.fia.com/sites/default/files/1-2019_sporting_regulations_2018-10-12_0.pdf",
+      "version": null,
+      "documentDate": null,
+      "documentDateBasis": "unconfirmed",
+      "datePrecision": "unconfirmed",
+      "registryPublishedAt": "2018-10-15",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-ee3139c9c4fd2e2b",
+      "year": 2019,
+      "category": "technical",
+      "title": "Formula One - Technical Regulations - 2019",
+      "sourceUrl": "https://www.fia.com/sites/default/files/2019_technical_regulations_-_2019-03-12.pdf",
+      "version": null,
+      "documentDate": "2019-03-12",
+      "documentDateBasis": "pdf-cover-published-date",
+      "datePrecision": "day",
+      "registryPublishedAt": "2019-03-12",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-pdf-cover-checked",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日",
+      "pdfPageCount": 111,
+      "sha256": "ea2c29d39fb8bb66b0ac662b3cdbe8b6ad7e824499af2a353fcb04099dad8490",
+      "retrievedAt": "2026-10-23T03:17:26.913336+00:00",
+      "reviewedLocator": "PDF第1页：文档标题、日期与版本；未宣称全文逐条核验"
+    },
+    {
+      "id": "fia-document-cdf0b4fd1a699718",
+      "year": 2019,
+      "category": "technical",
+      "title": "Formula One - Technical Regulations - 2019",
+      "sourceUrl": "https://www.fia.com/sites/default/files/2019_technical_regulations_-_2018-12-05.pdf",
+      "version": null,
+      "documentDate": null,
+      "documentDateBasis": "unconfirmed",
+      "datePrecision": "unconfirmed",
+      "registryPublishedAt": "2018-12-20",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-a2e49e7b6905a653",
+      "year": 2018,
+      "category": "sporting",
+      "title": "Formula One - Sporting Regulations - 2018",
+      "sourceUrl": "https://www.fia.com/sites/default/files/1-2018_sporting_regulations_2018-07-17.pdf",
+      "version": null,
+      "documentDate": "2018-07-17",
+      "documentDateBasis": "pdf-cover-published-date",
+      "datePrecision": "day",
+      "registryPublishedAt": "2018-07-17",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-pdf-cover-checked",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日",
+      "pdfPageCount": 70,
+      "sha256": "c40b5e129b40d616dcd16208962882b16bd126f6ea00f57ddbed01c6e5b4e386",
+      "retrievedAt": "2026-10-23T03:17:22.073297+00:00",
+      "reviewedLocator": "PDF第1页：文档标题、日期与版本；未宣称全文逐条核验"
+    },
+    {
+      "id": "fia-document-1e060e020dec2d75",
+      "year": 2018,
+      "category": "sporting",
+      "title": "Formula One - Sporting Regulations - 2018",
+      "sourceUrl": "https://www.fia.com/sites/default/files/1-2018_sporting_regulations_2018-06-07.pdf",
+      "version": null,
+      "documentDate": null,
+      "documentDateBasis": "unconfirmed",
+      "datePrecision": "unconfirmed",
+      "registryPublishedAt": "2018-06-07",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-5fa25903b3c41178",
+      "year": 2018,
+      "category": "sporting",
+      "title": "Formula One - Sporting Regulations - 2018",
+      "sourceUrl": "https://www.fia.com/sites/default/files/1-2018_sporting_regulations_2017-12-19.pdf",
+      "version": null,
+      "documentDate": null,
+      "documentDateBasis": "unconfirmed",
+      "datePrecision": "unconfirmed",
+      "registryPublishedAt": "2017-12-07",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-dd2fbc90bd8f836b",
+      "year": 2018,
+      "category": "sporting",
+      "title": "Formula One - Sporting Regulations - 2018",
+      "sourceUrl": "https://www.fia.com/sites/default/files/2018_sporting_regulations_2017-09-21.pdf",
+      "version": null,
+      "documentDate": null,
+      "documentDateBasis": "unconfirmed",
+      "datePrecision": "unconfirmed",
+      "registryPublishedAt": "2017-09-21",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-4d103f792c1a5b3e",
+      "year": 2018,
+      "category": "sporting",
+      "title": "Formula One - Sporting Regulations - 2018",
+      "sourceUrl": "https://www.fia.com/sites/default/files/2018_sporting_regulations_2017-04-30.pdf",
+      "version": null,
+      "documentDate": null,
+      "documentDateBasis": "unconfirmed",
+      "datePrecision": "unconfirmed",
+      "registryPublishedAt": "2017-04-30",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-b39188341af9bc38",
+      "year": 2019,
+      "category": "technical",
+      "title": "Formula One - Technical Regulations - 2019",
+      "sourceUrl": "https://www.fia.com/sites/default/files/2019_technical_regulations_-_2018-10-12.pdf",
+      "version": null,
+      "documentDate": null,
+      "documentDateBasis": "unconfirmed",
+      "datePrecision": "unconfirmed",
+      "registryPublishedAt": "2018-10-15",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-c4f5a3dd052541ca",
+      "year": 2018,
+      "category": "technical",
+      "title": "1. Formula One - Technical Regulations - 2018",
+      "sourceUrl": "https://www.fia.com/sites/default/files/1-2018_technical_regulations_2017-12-19_0.pdf",
+      "version": null,
+      "documentDate": "2017-12-19",
+      "documentDateBasis": "pdf-cover-published-date",
+      "datePrecision": "day",
+      "registryPublishedAt": "2017-12-07",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-pdf-cover-checked",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日",
+      "pdfPageCount": 105,
+      "sha256": "d7728c9ede0d93731fa4179ed506945d03f80d7b99d4ee1f7f5c13ea68874d99",
+      "retrievedAt": "2026-10-23T03:17:22.598528+00:00",
+      "reviewedLocator": "PDF第1页：文档标题、日期与版本；未宣称全文逐条核验"
+    },
+    {
+      "id": "fia-document-b55789059109f5b2",
+      "year": 2018,
+      "category": "technical",
+      "title": "2. Formula One - Technical Regulations - 2018",
+      "sourceUrl": "https://www.fia.com/sites/default/files/2018_technical_regulations_2017-09-21.pdf",
+      "version": null,
+      "documentDate": null,
+      "documentDateBasis": "unconfirmed",
+      "datePrecision": "unconfirmed",
+      "registryPublishedAt": "2017-09-21",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    },
+    {
+      "id": "fia-document-e205984de235e824",
+      "year": 2018,
+      "category": "technical",
+      "title": "3. Formula One - Technical Regulations - 2018",
+      "sourceUrl": "https://www.fia.com/sites/default/files/2018_technical_regulations_2017-04-30.pdf",
+      "version": null,
+      "documentDate": null,
+      "documentDateBasis": "unconfirmed",
+      "datePrecision": "unconfirmed",
+      "registryPublishedAt": "2017-04-30",
+      "registryRetrievedAt": "2026-10-23",
+      "sourceIds": [
+        "fia-regulations-registry-20261023"
+      ],
+      "verification": "official-index-listed",
+      "applicabilityStatus": "逐场适用版本尚待核验；文件日期不等于所有条款生效日"
+    }
+  ],
+  "excluded": [
+    {
+      "url": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_c_technical_-_iss_21_-_2026-10-19.pdf",
+      "title": "FIA 2026 F1 Regulations - Section C [Technical] - Iss 21 - 2026-10-19",
+      "reason": "文件日期晚于原资料核验基准2026-10-16"
+    },
+    {
+      "url": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_e_financial_-_pu_manufacturers_-_iss_07_-_2026-10-19.pdf",
+      "title": "FIA 2026 F1 Regulations - Section E [Financial – PU Manufacturers] - Iss 07 - 2026-10-19",
+      "reason": "文件日期晚于原资料核验基准2026-10-16"
+    }
+  ],
+  "sources": [
+    {
+      "id": "fia-regulations-registry-20261023",
+      "title": "FIA Formula One规则原件目录（2026-10-23读取，保留网页日期与文件日期）",
+      "url": "https://www.fia.com/regulation/category/110/technical-regulations",
+      "publisher": "FIA",
+      "accessed": "2026-10-23",
+      "license": "仅整理文档元数据与链接，规则原文版权归FIA"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+.topbar .archive-share,.share-panel button{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:42px;border:1px solid #dfc48b55;border-radius:7px;color:#ecd39f;background:transparent;padding:0 13px;font-size:.9rem;white-space:nowrap;cursor:pointer}
+.topbar .archive-share:hover,.share-panel button:hover{background:#dfc48b20}
+.share-panel{margin:auto;width:min(92vw,460px);background:#142334;color:#f6f6fc;border:1px solid #435063;border-radius:14px;padding:0;box-shadow:0 18px 70px #0007}
+.share-panel::backdrop{background:#040b16b8;backdrop-filter:blur(4px)}
+.share-panel section{padding:26px}
+.share-panel h2{font-size:1.4rem;margin:0 0 18px}
+.share-panel p{font-size:1rem;color:#becddd;margin:10px 0;line-height:1.65}
+.share-panel input{display:block;width:100%;padding:12px;background:#0d1825;color:white;border:1px solid #46556a;border-radius:6px;margin-bottom:18px;font-size:1rem}
+.share-panel .share-close{position:absolute;right:14px;top:14px;border:0}
+.share-panel .share-copy{background:#ebd29d;color:#122032;font-weight:600;margin-right:12px}
+.share-panel .share-copy:hover{background:#ffe4ad}
+.share-panel [role=status]{display:inline-block;font-size:.875rem}
+.champion-grid .champion-card{display:flex;flex-direction:column}
+.champion-card .driver-photo.legend,.champion-card .driver-monogram.legend{order:-1;width:100%;height:auto;aspect-ratio:1.28;object-fit:cover;border-radius:4px;margin-bottom:12px;filter:saturate(.76)}
+.champion-grid .champion-card>svg{top:auto;bottom:15px;right:12px;width:17px;height:17px}
+.champion-grid .champion-card>div{margin-top:auto;font-size:.875rem;padding-right:20px}
+.champion-grid .champion-card h3{font-size:1rem;min-height:0;line-height:1.45}
+.champion-grid .champion-card>span:not(.champ-year){font-size:.875rem;padding-bottom:14px}
+@media(max-width:1050px){.topbar .archive-share span{display:none}.topbar .archive-share{min-width:42px;padding:0}.topbar .global-search{min-width:0;flex-shrink:1}}
+@media(max-width:600px){.app-shell .topbar{gap:8px;padding-inline:12px}.topbar .global-search input{min-width:0}.topbar .breadcrumb{flex-shrink:0}}
+.race-highlights{margin:28px 0}
+.race-highlights h2{font-size:1.3rem;margin:0 0 16px}
+.finish-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(290px,100%),1fr));gap:15px}
+.finish-grid article{border:1px solid #ffffff22;border-top:3px solid;border-radius:9px;padding:18px;background:linear-gradient(135deg,#203343,#13212f 65%);font-size:1rem;font-variant-numeric:tabular-nums}
+
+
+
+
+.finish-row{display:flex;align-items:center;gap:10px;min-height:49px;border-top:1px solid #ffffff14}
+.finish-row strong{margin-left:auto}
+.finish-grid article p,.finish-note{color:#c5d2e1;line-height:1.8;margin:12px 0}
+.finish-grid article>a:last-child,.finish-note a{color:#edd09b;text-decoration:underline;text-underline-offset:4px}
+.finish-grid .finish-row{border:0;line-height:1.45}
+.finish-row small{display:block;font-size:.875rem;color:#b9c9d8}
+.finish-row img.driver-photo{width:48px;height:54px;object-fit:cover;border-radius:6px}
+.lap-strip{display:flex;align-items:center;flex-wrap:wrap;gap:12px 22px;padding:16px;background:#182839;margin-top:10px;border-radius:8px;font-size:1rem}
+.lap-strip strong{color:#dbbcff}
+.lap-strip>a{margin-left:auto;color:#eed6a4;text-decoration:underline;text-underline-offset:4px}

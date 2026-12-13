@@ -1,0 +1,38 @@
+{
+  "date": "2026-10-18",
+  "raceCutoff": "2026-10-11",
+  "researchReferenceDate": "2026-10-16",
+  "status": "local-preview-verified; public-deployment-pending",
+  "regressions": {
+    "passed": 32,
+    "failed": 0
+  },
+  "productionBuild": {
+    "status": "passed",
+    "javascript": [
+      "index-mjSJRt4y.js"
+    ],
+    "css": [
+      "index-D2GmyE5D.css"
+    ]
+  },
+  "coverage": {
+    "driverChineseNames": 305,
+    "circuitChineseNames": 78,
+    "driverPhotos": 28,
+    "displayedTeamMarks": 8,
+    "linkOnlyTeamMarks": 5
+  },
+  "browserChecks": [
+    "2026 pole and sprint statistics table",
+    "sorting before changing driver/constructor/awards tabs",
+    "1960 Cooper Climax 48 points/6 wins; Maserati and Castellotti 3 points/0 wins separately",
+    "Ferrari Mercedes McLaren Williams marks loaded",
+    "Michael Schumacher 7 titles / 91 wins / 155 podiums and per-circuit podium table",
+    "circuit ordering Monza Monaco Silverstone; latest-layout race records",
+    "390x844 driver and circuit layouts; no horizontal document overflow; menu navigation"
+  ],
+  "poster": "Original non-official vector season visual; official team poster linked only",
+  "screenshot": "qa/season-preview-2026-10-18.jpg",
+  "publicationBlocker": "Restricted source helper could not resolve Sites Git endpoint (getaddrinfo thread failed). Earlier automatic review rejected credential use in external publishing terminal because of managed-proxy routing. No public version saved or deployed."
+}

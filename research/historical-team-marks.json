@@ -1,0 +1,4061 @@
+{
+  "teams": {
+    "afm": {
+      "constructorId": "afm",
+      "name": "AFM",
+      "url": "/media/teams-history/afm.jpg",
+      "imageKind": "badge",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:AFM_badge.jpg",
+      "identitySourceUrl": "https://en.wikipedia.org/wiki/Alex_von_Falkenhausen_Motorenbau",
+      "fileName": "AFM badge.jpg",
+      "remoteUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/AFM_badge.jpg/330px-AFM_badge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "date": "2015-03-07",
+      "dateRaw": "2015-03-07 13:39:11",
+      "dateMeaning": "来源记录的文件/拍摄日期；不是车队成立日或标志首用日。",
+      "era": {
+        "constructorFrom": 1952,
+        "constructorTo": 1953,
+        "note": "德国AFM实物车徽照片；不是同缩写的现代企业。",
+        "markFirstUse": null,
+        "markLastUse": null
+      },
+      "caption": "德国AFM实物车徽照片；不是同缩写的现代企业。",
+      "sourceCaption": "AFM badge, Hamburg Prototyp Museum, 2015",
+      "creator": "In Vitrio",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "license": "来源文件页标注：CC BY-SA 4.0；底层品牌与商标权利保留，仅作历史档案的小尺寸身份识别。",
+      "rights": {
+        "fileLicenseAsReported": "CC BY-SA 4.0",
+        "fileLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "underlyingMarkRights": "品牌标识版权及商标仍归各权利人；摄影者上传许可不等于对底层商标授权。",
+        "permissionScope": "small editorial historical identification; no endorsement asserted",
+        "sourceCredit": "Own work",
+        "copyrightedAsReported": "True",
+        "categoriesAsReported": "Self-published work|Car badges"
+      },
+      "rightsStatus": "source-license-and-reserved-trademark",
+      "creditLine": "In Vitrio · AFM badge.jpg · CC BY-SA 4.0",
+      "attribution": "In Vitrio",
+      "attributionRequired": true,
+      "displayAllowed": true,
+      "displayPolicy": "small-historical-identification-with-credit",
+      "accessed": "2026-10-18",
+      "displayReviewed": "2026-10-18",
+      "sourceWidth": 3441,
+      "sourceHeight": 2581,
+      "modifications": [
+        "Original source artwork; downloaded thumbnail where available. No AI generation or manual reconstruction."
+      ],
+      "fileSha256": "a7b936cdfecdfc027753e87c445025121a549dc61252f0692898af2e6ebf6cef",
+      "bytes": 26181,
+      "width": 330,
+      "height": 248
+    },
+    "ags": {
+      "constructorId": "ags",
+      "name": "AGS",
+      "url": "/media/teams-history/ags.png",
+      "imageKind": "logo",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Automobiles_Gonfaronnaises_Sportives_(France)_1986-1981.png",
+      "identitySourceUrl": "https://en.wikipedia.org/wiki/Automobiles_Gonfaronnaises_Sportives",
+      "fileName": "Automobiles Gonfaronnaises Sportives (France) 1986-1981.png",
+      "remoteUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Automobiles_Gonfaronnaises_Sportives_%28France%29_1986-1981.png/330px-Automobiles_Gonfaronnaises_Sportives_%28France%29_1986-1981.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "date": "2026-02-19",
+      "dateRaw": "2026-02-19",
+      "dateMeaning": "来源记录的文件/拍摄日期；不是车队成立日或标志首用日。",
+      "era": {
+        "constructorFrom": 1986,
+        "constructorTo": 1991,
+        "note": "AGS历史标志；原文件名年份存在疑似笔误，按F1DB绑定1986–1991参赛实体，不采用文件名错误作历史日期。",
+        "markFirstUse": null,
+        "markLastUse": null
+      },
+      "caption": "AGS历史标志；原文件名年份存在疑似笔误，按F1DB绑定1986–1991参赛实体，不采用文件名错误作历史日期。",
+      "sourceCaption": "Automobiles Gonfaronnaises Sportives Logo (France) 1986-1981",
+      "creator": "CLRiviera",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "license": "来源文件页标注：CC BY-SA 4.0；底层品牌与商标权利保留，仅作历史档案的小尺寸身份识别。",
+      "rights": {
+        "fileLicenseAsReported": "CC BY-SA 4.0",
+        "fileLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "underlyingMarkRights": "品牌标识版权及商标仍归各权利人；摄影者上传许可不等于对底层商标授权。",
+        "permissionScope": "small editorial historical identification; no endorsement asserted",
+        "sourceCredit": "Own work",
+        "copyrightedAsReported": "True",
+        "categoriesAsReported": "Logos of companies of France|Self-published work"
+      },
+      "rightsStatus": "source-license-and-reserved-trademark",
+      "creditLine": "CLRiviera · Automobiles Gonfaronnaises Sportives (France) 1986-1981.png · CC BY-SA 4.0",
+      "attribution": "CLRiviera",
+      "attributionRequired": true,
+      "displayAllowed": true,
+      "displayPolicy": "small-historical-identification-with-credit",
+      "accessed": "2026-10-18",
+      "displayReviewed": "2026-10-18",
+      "sourceWidth": 1150,
+      "sourceHeight": 1150,
+      "modifications": [
+        "Original source artwork; downloaded thumbnail where available. No AI generation or manual reconstruction."
+      ],
+      "fileSha256": "ff130396c835582f4fc79feb0b7b030a64bc75c660e8d078a698c972c530a20c",
+      "bytes": 63010,
+      "width": 330,
+      "height": 330
+    },
+    "alta": {
+      "constructorId": "alta",
+      "name": "Alta",
+      "url": "/media/teams-history/alta.jpg",
+      "imageKind": "badge",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alta_badge.jpg",
+      "identitySourceUrl": "https://en.wikipedia.org/wiki/Alta_Car_and_Engineering_Company",
+      "fileName": "Alta badge.jpg",
+      "remoteUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Alta_badge.jpg/330px-Alta_badge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "date": "2013-06-15",
+      "dateRaw": "2013-06-15 13:49:06",
+      "dateMeaning": "来源记录的文件/拍摄日期；不是车队成立日或标志首用日。",
+      "era": {
+        "constructorFrom": 1950,
+        "constructorTo": 1952,
+        "note": "Alta历史实物车徽照片。",
+        "markFirstUse": null,
+        "markLastUse": null
+      },
+      "caption": "Alta历史实物车徽照片。",
+      "sourceCaption": "Alta badge, Goodwood Festival of Speed, 2013",
+      "creator": "In Vitrio",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "license": "来源文件页标注：CC BY-SA 4.0；底层品牌与商标权利保留，仅作历史档案的小尺寸身份识别。",
+      "rights": {
+        "fileLicenseAsReported": "CC BY-SA 4.0",
+        "fileLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "underlyingMarkRights": "品牌标识版权及商标仍归各权利人；摄影者上传许可不等于对底层商标授权。",
+        "permissionScope": "small editorial historical identification; no endorsement asserted",
+        "sourceCredit": "Own work",
+        "copyrightedAsReported": "True",
+        "categoriesAsReported": "Self-published work|Car badges"
+      },
+      "rightsStatus": "source-license-and-reserved-trademark",
+      "creditLine": "In Vitrio · Alta badge.jpg · CC BY-SA 4.0",
+      "attribution": "In Vitrio",
+      "attributionRequired": true,
+      "displayAllowed": true,
+      "displayPolicy": "small-historical-identification-with-credit",
+      "accessed": "2026-10-18",
+      "displayReviewed": "2026-10-18",
+      "sourceWidth": 2950,
+      "sourceHeight": 2213,
+      "modifications": [
+        "Original source artwork; downloaded thumbnail where available. No AI generation or manual reconstruction."
+      ],
+      "fileSha256": "f46e2394c1a1b47cc390f9e7c1fa945d774670b693686570284dbfd91b844fca",
+      "bytes": 17432,
+      "width": 330,
+      "height": 248
+    },
+    "andrea-moda": {
+      "constructorId": "andrea-moda",
+      "name": "Andrea Moda",
+      "url": "/media/teams-history/andrea-moda.png",
+      "imageKind": "logo",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Andrea_moda.png",
+      "identitySourceUrl": "https://en.wikipedia.org/wiki/Andrea_Moda_Formula",
+      "fileName": "Andrea moda.png",
+      "remoteUrl": "https://upload.wikimedia.org/wikipedia/en/1/1b/Andrea_moda.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "date": null,
+      "dateRaw": null,
+      "dateMeaning": "来源记录的文件/拍摄日期；不是车队成立日或标志首用日。",
+      "era": {
+        "constructorFrom": 1992,
+        "constructorTo": 1992,
+        "note": "1992年Andrea Moda Formula历史识别标志。",
+        "markFirstUse": null,
+        "markLastUse": null
+      },
+      "caption": "1992年Andrea Moda Formula历史识别标志。",
+      "sourceCaption": "Andrea Moda Formula logo.",
+      "creator": "Andrea Moda Formula",
+      "licenseName": "PD",
+      "licenseUrl": null,
+      "license": "来源文件页标注：PD；底层品牌与商标权利保留，仅作历史档案的小尺寸身份识别。",
+      "rights": {
+        "fileLicenseAsReported": "PD",
+        "fileLicenseUrl": null,
+        "underlyingMarkRights": "品牌标识版权及商标仍归各权利人；摄影者上传许可不等于对底层商标授权。",
+        "permissionScope": "small editorial historical identification; no endorsement asserted",
+        "sourceCredit": "www.f1ultra.pl",
+        "copyrightedAsReported": "False",
+        "categoriesAsReported": "Formula One logos|All free in US media|Wikipedia files not suitable for Commons|Files ineligible for copyright in the United States but not in their source countries"
+      },
+      "rightsStatus": "source-license-and-reserved-trademark",
+      "creditLine": "Andrea Moda Formula · Andrea moda.png · PD",
+      "attribution": "Andrea Moda Formula",
+      "attributionRequired": true,
+      "displayAllowed": true,
+      "displayPolicy": "small-historical-identification-with-credit",
+      "accessed": "2026-10-18",
+      "displayReviewed": "2026-10-18",
+      "sourceWidth": 130,
+      "sourceHeight": 29,
+      "modifications": [
+        "Original source artwork; downloaded thumbnail where available. No AI generation or manual reconstruction."
+      ],
+      "fileSha256": "ff048a73f7a9b49fce61393123ac4de5dd2c2c65a06a959aaa481698a26002f7",
+      "bytes": 1399,
+      "width": 130,
+      "height": 29
+    },
+    "arrows": {
+      "constructorId": "arrows",
+      "name": "Arrows",
+      "url": "/media/teams-history/arrows.png",
+      "imageKind": "logo",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arrows_Grand_Prix_logo.png",
+      "identitySourceUrl": "https://en.wikipedia.org/wiki/Arrows_Grand_Prix_International",
+      "fileName": "Arrows Grand Prix logo.png",
+      "remoteUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Arrows_Grand_Prix_logo.png/330px-Arrows_Grand_Prix_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "date": "2019-08-03",
+      "dateRaw": "2019-08-03",
+      "dateMeaning": "来源记录的文件/拍摄日期；不是车队成立日或标志首用日。",
+      "era": {
+        "constructorFrom": 1978,
+        "constructorTo": 2002,
+        "note": "应任务点名额外收录：Arrows延续至2002年，不属于全部参赛年份早于2000年的严格集合。",
+        "markFirstUse": null,
+        "markLastUse": null
+      },
+      "caption": "应任务点名额外收录：Arrows延续至2002年，不属于全部参赛年份早于2000年的严格集合。",
+      "sourceCaption": "Arrows Grand Prix logo",
+      "creator": "Arrows Grand Prix International",
+      "licenseName": "Public domain",
+      "licenseUrl": null,
+      "license": "来源文件页标注：Public domain；底层品牌与商标权利保留，仅作历史档案的小尺寸身份识别。",
+      "rights": {
+        "fileLicenseAsReported": "Public domain",
+        "fileLicenseUrl": null,
+        "underlyingMarkRights": "品牌标识版权及商标仍归各权利人；摄影者上传许可不等于对底层商标授权。",
+        "permissionScope": "small editorial historical identification; no endorsement asserted",
+        "sourceCredit": "https://www.formula1.it/scuderia/7/arrows-grand-prix-international",
+        "copyrightedAsReported": "False",
+        "categoriesAsReported": "Text logos|With trademark|Arrows Grand Prix|PD textlogo"
+      },
+      "rightsStatus": "source-license-and-reserved-trademark",
+      "creditLine": "Arrows Grand Prix International · Arrows Grand Prix logo.png · Public domain",
+      "attribution": "Arrows Grand Prix International",
+      "attributionRequired": true,
+      "displayAllowed": true,
+      "displayPolicy": "small-historical-identification-with-credit",
+      "accessed": "2026-10-18",
+      "displayReviewed": "2026-10-18",
+      "sourceWidth": 840,
+      "sourceHeight": 806,
+      "modifications": [
+        "Original source artwork; downloaded thumbnail where available. No AI generation or manual reconstruction."
+      ],
+      "fileSha256": "a97b119bd876ccf5835fb160d64d363a7e13ea747b89f9a7e859e60fabab8080",
+      "bytes": 42737,
+      "width": 330,
+      "height": 317
+    },
+    "ats": {
+      "constructorId": "ats",
+      "name": "ATS",
+      "url": "/media/teams-history/ats.png",
+      "imageKind": "logo",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:ATS_Formula_One.png",
+      "identitySourceUrl": "https://en.wikipedia.org/wiki/Automobili_Turismo_e_Sport",
+      "fileName": "ATS Formula One.png",
+      "remoteUrl": "https://upload.wikimedia.org/wikipedia/en/9/93/ATS_Formula_One.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "date": null,
+      "dateRaw": null,
+      "dateMeaning": "来源记录的文件/拍摄日期；不是车队成立日或标志首用日。",
+      "era": {
+        "constructorFrom": 1963,
+        "constructorTo": 1963,
+        "note": "1963年意大利Automobili Turismo e Sport历史F1标志；不是德国ATS Wheels。",
+        "markFirstUse": null,
+        "markLastUse": null
+      },
+      "caption": "1963年意大利Automobili Turismo e Sport历史F1标志；不是德国ATS Wheels。",
+      "sourceCaption": "",
+      "creator": "Unknown author / rights holder not identified on source metadata",
+      "licenseName": "Fair use",
+      "licenseUrl": null,
+      "license": "来源文件页标注：Fair use；底层品牌与商标权利保留，仅作历史档案的小尺寸身份识别。",
+      "rights": {
+        "fileLicenseAsReported": "Fair use",
+        "fileLicenseUrl": null,
+        "underlyingMarkRights": "品牌标识版权及商标仍归各权利人；摄影者上传许可不等于对底层商标授权。",
+        "permissionScope": "small editorial historical identification; no endorsement asserted",
+        "sourceCredit": "www.f1technical.net",
+        "copyrightedAsReported": "True",
+        "categoriesAsReported": "All non-free logos|All non-free media|Files with no machine-readable author|Files with no machine-readable description|Wikipedia non-free files with NFUR stated|Noindexed pages|Wikipedia non-free files with valid backlink|Completed non-free use rationale logo transclusions"
+      },
+      "rightsStatus": "source-license-and-reserved-trademark",
+      "creditLine": "Unknown author / rights holder not identified on source metadata · ATS Formula One.png · Fair use",
+      "attribution": "Unknown author / rights holder not identified on source metadata",
+      "attributionRequired": true,
+      "displayAllowed": true,
+      "displayPolicy": "small-historical-identification-with-credit",
+      "accessed": "2026-10-18",
+      "displayReviewed": "2026-10-18",
+      "sourceWidth": 70,
+      "sourceHeight": 70,
+      "modifications": [
+        "Original source artwork; downloaded thumbnail where available. No AI generation or manual reconstruction."
+      ],
+      "fileSha256": "0f41c79db3d8e6d61ac64eb09f55c00241ebc04148bb1caf254a73a981453a52",
+      "bytes": 2764,
+      "width": 70,
+      "height": 70
+    },
+    "ats-wheels": {
+      "constructorId": "ats-wheels",
+      "name": "ATS",
+      "url": "/media/teams-history/ats-wheels.gif",
+      "imageKind": "logo",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ATS_logo.gif",
+      "identitySourceUrl": "https://en.wikipedia.org/wiki/ATS_Wheels",
+      "fileName": "ATS logo.gif",
+      "remoteUrl": "https://upload.wikimedia.org/wikipedia/commons/8/81/ATS_logo.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "date": "2008",
+      "dateRaw": "5 May 2008 (original upload date)",
+      "dateMeaning": "来源记录的文件/拍摄日期；不是车队成立日或标志首用日。",
+      "era": {
+        "constructorFrom": 1978,
+        "constructorTo": 1984,
+        "note": "德国ATS Wheels历史F1车队所属品牌；不是1963年意大利ATS车队。",
+        "markFirstUse": null,
+        "markLastUse": null
+      },
+      "caption": "德国ATS Wheels历史F1车队所属品牌；不是1963年意大利ATS车队。",
+      "sourceCaption": "ATS -tallin logo.",
+      "creator": "The original uploader was Vici at Finnish Wikipedia .",
+      "licenseName": "Public domain",
+      "licenseUrl": null,
+      "license": "来源文件页标注：Public domain；底层品牌与商标权利保留，仅作历史档案的小尺寸身份识别。",
+      "rights": {
+        "fileLicenseAsReported": "Public domain",
+        "fileLicenseUrl": null,
+        "underlyingMarkRights": "品牌标识版权及商标仍归各权利人；摄影者上传许可不等于对底层商标授权。",
+        "permissionScope": "small editorial historical identification; no endorsement asserted",
+        "sourceCredit": "Transferred from fi.wikipedia to Commons.",
+        "copyrightedAsReported": "False",
+        "categoriesAsReported": "Text logos|Auto Technisches Spezialzubehör|With trademark|PD textlogo|Logo images that should use vector graphics|Formula One constructor logos|GIF that should be converted to SVG|Logos of ATS"
+      },
+      "rightsStatus": "source-license-and-reserved-trademark",
+      "creditLine": "The original uploader was Vici at Finnish Wikipedia . · ATS logo.gif · Public domain",
+      "attribution": "The original uploader was Vici at Finnish Wikipedia .",
+      "attributionRequired": true,
+      "displayAllowed": true,
+      "displayPolicy": "small-historical-identification-with-credit",
+      "accessed": "2026-10-18",
+      "displayReviewed": "2026-10-18",
+      "sourceWidth": 160,
+      "sourceHeight": 50,
+      "modifications": [
+        "Original source artwork; downloaded thumbnail where available. No AI generation or manual reconstruction."
+      ],
+      "fileSha256": "6f9c88238b0f335afe7293e75d455c6047aa782d2d687e6d2a7b092cb92242f4",
+      "bytes": 3079,
+      "width": 160,
+      "height": 50
+    },
+    "brabham": {
+      "constructorId": "brabham",
+      "name": "Brabham",
+      "url": "/media/teams-history/brabham.jpg",
+      "imageKind": "badge",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Repco_Brabham_logo,_1963_BT6.jpg",
+      "identitySourceUrl": "https://en.wikipedia.org/wiki/Brabham",
+      "fileName": "Repco Brabham logo, 1963 BT6.jpg",
+      "remoteUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Repco_Brabham_logo%2C_1963_BT6.jpg/330px-Repco_Brabham_logo%2C_1963_BT6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "date": "2014-08-31",
+      "dateRaw": "2014-08-31",
+      "dateMeaning": "来源记录的文件/拍摄日期；不是车队成立日或标志首用日。",
+      "era": {
+        "constructorFrom": 1962,
+        "constructorTo": 1992,
+        "note": "1963年Brabham BT6实物徽标；标志照片，不是重绘。",
+        "markFirstUse": null,
+        "markLastUse": null
+      },
+      "caption": "1963年Brabham BT6实物徽标；标志照片，不是重绘。",
+      "sourceCaption": "The Repco-Brabham logo on the nosecone of a 1963 Repco-Brabham BT6 seen at the 2014 Lime Rock Concours d'Élegance. Raced by Sharon Adelman of Free Union, VA.",
+      "creator": "Mr.choppers",
+      "licenseName": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "license": "来源文件页标注：CC BY-SA 3.0；底层品牌与商标权利保留，仅作历史档案的小尺寸身份识别。",
+      "rights": {
+        "fileLicenseAsReported": "CC BY-SA 3.0",
+        "fileLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "underlyingMarkRights": "品牌标识版权及商标仍归各权利人；摄影者上传许可不等于对底层商标授权。",
+        "permissionScope": "small editorial historical identification; no endorsement asserted",
+        "sourceCredit": "Own work",
+        "copyrightedAsReported": "True",
+        "categoriesAsReported": "Logos of automobiles|GFDL|Taken with Canon EOS 6D|License migration redundant|Self-published work|Own work - files by User:Mr.choppers 2014|Files with coordinates missing SDC location of creation|Repco Brabham BT6"
+      },
+      "rightsStatus": "source-license-and-reserved-trademark",
+      "creditLine": "Mr.choppers · Repco Brabham logo, 1963 BT6.jpg · CC BY-SA 3.0",
+      "attribution": "Mr.choppers",
+      "attributionRequired": true,
+      "displayAllowed": true,
+      "displayPolicy": "small-historical-identification-with-credit",
+      "accessed": "2026-10-18",
+      "displayReviewed": "2026-10-18",
+      "sourceWidth": 1566,
+      "sourceHeight": 1452,
+      "modifications": [
+        "Original source artwork; downloaded thumbnail where available. No AI generation or manual reconstruction."
+      ],
+      "fileSha256": "bddded41b3b991faa43e1f9af0b029d21d3d96e3a5cea3b77b46735e050d6eb7",
+      "bytes": 30175,
+      "width": 330,
+      "height": 306
+    },
+    "brm": {
+      "constructorId": "brm",
+      "name": "BRM",
+      "url": "/media/teams-history/brm.png",
+      "imageKind": "logo",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:BritishRacingMotorsLogo.png",
+      "identitySourceUrl": "https://en.wikipedia.org/wiki/British_Racing_Motors",
+      "fileName": "BritishRacingMotorsLogo.png",
+      "remoteUrl": "https://upload.wikimedia.org/wikipedia/en/b/bd/BritishRacingMotorsLogo.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "date": null,
+      "dateRaw": null,
+      "dateMeaning": "来源记录的文件/拍摄日期；不是车队成立日或标志首用日。",
+      "era": {
+        "constructorFrom": 1951,
+        "constructorTo": 1977,
+        "note": "British Racing Motors历史品牌标志；非同缩写腕表或其他公司。",
+        "markFirstUse": null,
+        "markLastUse": null
+      },
+      "caption": "British Racing Motors历史品牌标志；非同缩写腕表或其他公司。",
+      "sourceCaption": "",
+      "creator": "Unknown author / rights holder not identified on source metadata",
+      "licenseName": "Fair use",
+      "licenseUrl": null,
+      "license": "来源文件页标注：Fair use；底层品牌与商标权利保留，仅作历史档案的小尺寸身份识别。",
+      "rights": {
+        "fileLicenseAsReported": "Fair use",
+        "fileLicenseUrl": null,
+        "underlyingMarkRights": "品牌标识版权及商标仍归各权利人；摄影者上传许可不等于对底层商标授权。",
+        "permissionScope": "small editorial historical identification; no endorsement asserted",
+        "sourceCredit": "catrype.org",
+        "copyrightedAsReported": "True",
+        "categoriesAsReported": "All non-free logos|All non-free media|Files with no machine-readable author|Files with no machine-readable description|Wikipedia non-free files with NFUR stated|Noindexed pages|Wikipedia non-free files with valid backlink|Wikipedia non-free files with NFUR stated (bot-assessed)|Completed non-free use rationale logo transclusions"
+      },
+      "rightsStatus": "source-license-and-reserved-trademark",
+      "creditLine": "Unknown author / rights holder not identified on source metadata · BritishRacingMotorsLogo.png · Fair use",
+      "attribution": "Unknown author / rights holder not identified on source metadata",
+      "attributionRequired": true,
+      "displayAllowed": true,
+      "displayPolicy": "small-historical-identification-with-credit",
+      "accessed": "2026-10-18",
+      "displayReviewed": "2026-10-18",
+      "sourceWidth": 150,
+      "sourceHeight": 179,
+      "modifications": [
+        "Original source artwork; downloaded thumbnail where available. No AI generation or manual reconstruction."
+      ],
+      "fileSha256": "0140048510b7e9ffb16b73ccfdeaa17927bbc41f40a652a5b35a4c8e4cb8a13a",
+      "bytes": 9579,
+      "width": 150,
+      "height": 179
+    },
+    "coloni": {
+      "constructorId": "coloni",
+      "name": "Coloni",
+      "url": "/media/teams-history/coloni.jpg",
+      "imageKind": "period-car-photo",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Coloni_1989.jpg",
+      "identitySourceUrl": "https://en.wikipedia.org/wiki/Scuderia_Coloni",
+      "fileName": "Coloni 1989.jpg",
+      "remoteUrl": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/fb/Coloni_1989.jpg/330px-Coloni_1989.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "date": null,
+      "dateRaw": null,
+      "dateMeaning": "来源记录的文件/拍摄日期；不是车队成立日或标志首用日。",
+      "era": {
+        "constructorFrom": 1987,
+        "constructorTo": 1991,
+        "note": "1989年Coloni F1赛车档案图；不借用后来GP2车队的新标志。",
+        "markFirstUse": null,
+        "markLastUse": null
+      },
+      "caption": "1989年Coloni F1赛车档案图；不借用后来GP2车队的新标志。",
+      "sourceCaption": "",
+      "creator": "Unknown author / rights holder not identified on source metadata",
+      "licenseName": "Fair use",
+      "licenseUrl": null,
+      "license": "来源文件页标注：Fair use；底层品牌与商标权利保留，仅作历史档案的小尺寸身份识别。",
+      "rights": {
+        "fileLicenseAsReported": "Fair use",
+        "fileLicenseUrl": null,
+        "underlyingMarkRights": "品牌标识版权及商标仍归各权利人；摄影者上传许可不等于对底层商标授权。",
+        "permissionScope": "small editorial historical identification; no endorsement asserted",
+        "sourceCredit": "",
+        "copyrightedAsReported": "True",
+        "categoriesAsReported": "All non-free media|Wikipedia non-free images|Wikipedia non-free files for NFUR review|Files with no machine-readable author|Files with no machine-readable description|Files with no machine-readable source|Noindexed pages"
+      },
+      "rightsStatus": "source-license-and-reserved-trademark",
+      "creditLine": "Unknown author / rights holder not identified on source metadata · Coloni 1989.jpg · Fair use",
+      "attribution": "Unknown author / rights holder not identified on source metadata",
+      "attributionRequired": true,
+      "displayAllowed": true,
+      "displayPolicy": "small-historical-identification-with-credit",
+      "accessed": "2026-10-18",
+      "displayReviewed": "2026-10-18",
+      "sourceWidth": 440,
+      "sourceHeight": 226,
+      "modifications": [
+        "Original source artwork; downloaded thumbnail where available. No AI generation or manual reconstruction."
+      ],
+      "fileSha256": "c12d6bd0d04b7e625e8a4e9c55bc2af74bf42e83a73a96b2d6d228db249f7107",
+      "bytes": 18788,
+      "width": 330,
+      "height": 169
+    },
+    "connaught": {
+      "constructorId": "connaught",
+      "name": "Connaught",
+      "url": "/media/teams-history/connaught.jpg",
+      "imageKind": "badge",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Connaught_badge.jpg",
+      "identitySourceUrl": "https://en.wikipedia.org/wiki/Connaught_Engineering",
+      "fileName": "Connaught badge.jpg",
+      "remoteUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Connaught_badge.jpg/330px-Connaught_badge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "date": "2021-09-17",
+      "dateRaw": "2021-09-17 10:19:14",
+      "dateMeaning": "来源记录的文件/拍摄日期；不是车队成立日或标志首用日。",
+      "era": {
+        "constructorFrom": 1952,
+        "constructorTo": 1959,
+        "note": "Connaught实物徽标照片；现代摄影日期与1950年代赛车身份分列。",
+        "markFirstUse": null,
+        "markLastUse": null
+      },
+      "caption": "Connaught实物徽标照片；现代摄影日期与1950年代赛车身份分列。",
+      "sourceCaption": "Connaught Engineering badge, Goodwood Revival Meeting 2021",
+      "creator": "In Vitrio",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "license": "来源文件页标注：CC BY-SA 4.0；底层品牌与商标权利保留，仅作历史档案的小尺寸身份识别。",
+      "rights": {
+        "fileLicenseAsReported": "CC BY-SA 4.0",
+        "fileLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "underlyingMarkRights": "品牌标识版权及商标仍归各权利人；摄影者上传许可不等于对底层商标授权。",
+        "permissionScope": "small editorial historical identification; no endorsement asserted",
+        "sourceCredit": "Own work",
+        "copyrightedAsReported": "True",
+        "categoriesAsReported": "Grand Prix automobiles|Self-published work"
+      },
+      "rightsStatus": "source-license-and-reserved-trademark",
+      "creditLine": "In Vitrio · Connaught badge.jpg · CC BY-SA 4.0",
+      "attribution": "In Vitrio",
+      "attributionRequired": true,
+      "displayAllowed": true,
+      "displayPolicy": "small-historical-identification-with-credit",
+      "accessed": "2026-10-18",
+      "displayReviewed": "2026-10-18",
+      "sourceWidth": 3359,
+      "sourceHeight": 2519,
+      "modifications": [
+        "Original source artwork; downloaded thumbnail where available. No AI generation or manual reconstruction."
+      ],
+      "fileSha256": "117080805231057df1c61dedf5c9c6618d658ecd7001b511edf79f183497ee4e",
+      "bytes": 13324,
+      "width": 330,
+      "height": 247
+    },
+    "cooper": {
+      "constructorId": "cooper",
+      "name": "Cooper",
+      "url": "/media/teams-history/cooper.png",
+      "imageKind": "logo",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cooper_car_company.png",
+      "identitySourceUrl": "https://en.wikipedia.org/wiki/Cooper_Car_Company",
+      "fileName": "Cooper car company.png",
+      "remoteUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Cooper_car_company.png/330px-Cooper_car_company.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "date": "2025-03-06",
+      "dateRaw": "2025-03-06",
+      "dateMeaning": "来源记录的文件/拍摄日期；不是车队成立日或标志首用日。",
+      "era": {
+        "constructorFrom": 1950,
+        "constructorTo": 1969,
+        "note": "Cooper Car Company品牌标志；文件取得于2025年，标志首用年份未核定。",
+        "markFirstUse": null,
+        "markLastUse": null
+      },
+      "caption": "Cooper Car Company品牌标志；文件取得于2025年，标志首用年份未核定。",
+      "sourceCaption": "logo of cooper car company",
+      "creator": "Unknown author Unknown author",
+      "licenseName": "Public domain",
+      "licenseUrl": null,
+      "license": "来源文件页标注：Public domain；底层品牌与商标权利保留，仅作历史档案的小尺寸身份识别。",
+      "rights": {
+        "fileLicenseAsReported": "Public domain",
+        "fileLicenseUrl": null,
+        "underlyingMarkRights": "品牌标识版权及商标仍归各权利人；摄影者上传许可不等于对底层商标授权。",
+        "permissionScope": "small editorial historical identification; no endorsement asserted",
+        "sourceCredit": "https://www.coopercarcompany.com/",
+        "copyrightedAsReported": "False",
+        "categoriesAsReported": "Text logos|Cooper Car Company|PD textlogo|Template Unknown (author)"
+      },
+      "rightsStatus": "source-license-and-reserved-trademark",
+      "creditLine": "Unknown author Unknown author · Cooper car company.png · Public domain",
+      "attribution": "Unknown author Unknown author",
+      "attributionRequired": true,
+      "displayAllowed": true,
+      "displayPolicy": "small-historical-identification-with-credit",
+      "accessed": "2026-10-18",
+      "displayReviewed": "2026-10-18",
+      "sourceWidth": 794,
+      "sourceHeight": 794,
+      "modifications": [
+        "Original source artwork; downloaded thumbnail where available. No AI generation or manual reconstruction."
+      ],
+      "fileSha256": "110225dee1888f7c9d5d7635b863a229ce95e11806f21a71ed3d342f7dbedae9",
+      "bytes": 31764,
+      "width": 330,
+      "height": 330
+    },
+    "dallara": {
+      "constructorId": "dallara",
+      "name": "Dallara",
+      "url": "/media/teams-history/dallara.jpg",
+      "imageKind": "period-car-photo",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dallara_191_front-right_2010_Pavilion_Pit_Stop.jpg",
+      "identitySourceUrl": "https://en.wikipedia.org/wiki/Dallara_F191",
+      "fileName": "Dallara 191 front-right 2010 Pavilion Pit Stop.jpg",
+      "remoteUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Dallara_191_front-right_2010_Pavilion_Pit_Stop.jpg/330px-Dallara_191_front-right_2010_Pavilion_Pit_Stop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "date": "2010-04-01",
+      "dateRaw": "2010-04-01",
+      "dateMeaning": "来源记录的文件/拍摄日期；不是车队成立日或标志首用日。",
+      "era": {
+        "constructorFrom": 1988,
+        "constructorTo": 1992,
+        "note": "1991年Dallara F191实车，2010年拍摄；不是现代Dallara标志。",
+        "markFirstUse": null,
+        "markLastUse": null
+      },
+      "caption": "1991年Dallara F191实车，2010年拍摄；不是现代Dallara标志。",
+      "sourceCaption": "Pavilion Pit Stop 2010: Dallara 191 ( Emanuele Pirro 's car, but the car number is incorrect)",
+      "creator": "Morio",
+      "licenseName": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "license": "来源文件页标注：CC BY-SA 3.0；底层品牌与商标权利保留，仅作历史档案的小尺寸身份识别。",
+      "rights": {
+        "fileLicenseAsReported": "CC BY-SA 3.0",
+        "fileLicenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "underlyingMarkRights": "品牌标识版权及商标仍归各权利人；摄影者上传许可不等于对底层商标授权。",
+        "permissionScope": "small editorial historical identification; no endorsement asserted",
+        "sourceCredit": "Own work",
+        "copyrightedAsReported": "True",
+        "categoriesAsReported": "GFDL|Dallara 191|License migration redundant|Self-published work|Pavilion Pit Stop 2010|Photos taken by Morio/Formula One/2010 Pavilion Pit Stop"
+      },
+      "rightsStatus": "source-license-and-reserved-trademark",
+      "creditLine": "Morio · Dallara 191 front-right 2010 Pavilion Pit Stop.jpg · CC BY-SA 3.0",
+      "attribution": "Morio",
+      "attributionRequired": true,
+      "displayAllowed": true,
+      "displayPolicy": "small-historical-identification-with-credit",
+      "accessed": "2026-10-18",
+      "displayReviewed": "2026-10-18",
+      "sourceWidth": 2560,
+      "sourceHeight": 1791,
+      "modifications": [
+        "Original source artwork; downloaded thumbnail where available. No AI generation or manual reconstruction."
+      ],
+      "fileSha256": "6103e85c9819f0add6878969d8a8366a0fa72b910862e13f7fb3a53515ef5a70",
+      "bytes": 30437,
+      "width": 330,
+      "height": 231
+    },
+    "eagle": {
+      "constructorId": "eagle",
+      "name": "Eagle",
+      "url": "/media/teams-history/eagle.svg",
+      "imageKind": "logo",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Anglo_American_Racers_logo.svg",
+      "identitySourceUrl": "https://en.wikipedia.org/wiki/All_American_Racers",
+      "fileName": "Anglo American Racers logo.svg",
+      "remoteUrl": "https://upload.wikimedia.org/wikipedia/en/5/55/Anglo_American_Racers_logo.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "date": null,
+      "dateRaw": null,
+      "dateMeaning": "来源记录的文件/拍摄日期；不是车队成立日或标志首用日。",
+      "era": {
+        "constructorFrom": 1966,
+        "constructorTo": 1969,
+        "note": "Dan Gurney的Anglo American Racers/Eagle历史F1识别标志。",
+        "markFirstUse": null,
+        "markLastUse": null
+      },
+      "caption": "Dan Gurney的Anglo American Racers/Eagle历史F1识别标志。",
+      "sourceCaption": "",
+      "creator": "Unknown author / rights holder not identified on source metadata",
+      "licenseName": "Fair use",
+      "licenseUrl": null,
+      "license": "来源文件页标注：Fair use；底层品牌与商标权利保留，仅作历史档案的小尺寸身份识别。",
+      "rights": {
+        "fileLicenseAsReported": "Fair use",
+        "fileLicenseUrl": null,
+        "underlyingMarkRights": "品牌标识版权及商标仍归各权利人；摄影者上传许可不等于对底层商标授权。",
+        "permissionScope": "small editorial historical identification; no endorsement asserted",
+        "sourceCredit": "Extracted from an unknown PDF file by Kalel2007 ( talk )",
+        "copyrightedAsReported": "True",
+        "categoriesAsReported": "Motorsport logos|All non-free logos|All non-free media|Files with no machine-readable author|Files with no machine-readable description|SVG images of trademarks|Wikipedia non-free files with NFUR stated|Noindexed pages|Wikipedia images in SVG format|Wikipedia non-free files with valid backlink|Completed non-free use rationale logo transclusions"
+      },
+      "rightsStatus": "source-license-and-reserved-trademark",
+      "creditLine": "Unknown author / rights holder not identified on source metadata · Anglo American Racers logo.svg · Fair use",
+      "attribution": "Unknown author / rights holder not identified on source metadata",
+      "attributionRequired": true,
+      "displayAllowed": true,
+      "displayPolicy": "small-historical-identification-with-credit",
+      "accessed": "2026-10-18",
+      "displayReviewed": "2026-10-18",
+      "sourceWidth": 193,
+      "sourceHeight": 250,
+      "modifications": [
+        "Original source artwork; downloaded thumbnail where available. No AI generation or manual reconstruction."
+      ],
+      "fileSha256": "0f3366df4e3f836faf821ca0b80f7da98d3ab5612532279d6eaedde4e448e917",
+      "bytes": 2840,
+      "width": 193,
+      "height": 250
+    },
+    "ensign": {
+      "constructorId": "ensign",
+      "name": "Ensign",
+      "url": "/media/teams-history/ensign.jpg",
+      "imageKind": "badge",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ensign_team_logo_from_the_N180,_Silverstone_Classic,_2017.jpg",
+      "identitySourceUrl": "https://en.wikipedia.org/wiki/Ensign_Racing",
+      "fileName": "Ensign team logo from the N180, Silverstone Classic, 2017.jpg",
+      "remoteUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Ensign_team_logo_from_the_N180%2C_Silverstone_Classic%2C_2017.jpg/330px-Ensign_team_logo_from_the_N180%2C_Silverstone_Classic%2C_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "date": "2017-07-29",
+      "dateRaw": "2017-07-29 14:34:22",
+      "dateMeaning": "来源记录的文件/拍摄日期；不是车队成立日或标志首用日。",
+      "era": {
+        "constructorFrom": 1973,
+        "constructorTo": 1982,
+        "note": "Ensign N180实车上的历史队标；2017年Silverstone Classic拍摄。",
+        "markFirstUse": null,
+        "markLastUse": null
+      },
+      "caption": "Ensign N180实车上的历史队标；2017年Silverstone Classic拍摄。",
+      "sourceCaption": "Ensign team logo from the N180, Silverstone Classic, 2017",
+      "creator": "In Vitrio",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "license": "来源文件页标注：CC BY-SA 4.0；底层品牌与商标权利保留，仅作历史档案的小尺寸身份识别。",
+      "rights": {
+        "fileLicenseAsReported": "CC BY-SA 4.0",
+        "fileLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "underlyingMarkRights": "品牌标识版权及商标仍归各权利人；摄影者上传许可不等于对底层商标授权。",
+        "permissionScope": "small editorial historical identification; no endorsement asserted",
+        "sourceCredit": "Own work",
+        "copyrightedAsReported": "True",
+        "categoriesAsReported": "Self-published work|Racing cars of the United Kingdom|Sports logos of the United Kingdom"
+      },
+      "rightsStatus": "source-license-and-reserved-trademark",
+      "creditLine": "In Vitrio · Ensign team logo from the N180, Silverstone Classic, 2017.jpg · CC BY-SA 4.0",
+      "attribution": "In Vitrio",
+      "attributionRequired": true,
+      "displayAllowed": true,
+      "displayPolicy": "small-historical-identification-with-credit",
+      "accessed": "2026-10-18",
+      "displayReviewed": "2026-10-18",
+      "sourceWidth": 2432,
+      "sourceHeight": 803,
+      "modifications": [
+        "Original source artwork; downloaded thumbnail where available. No AI generation or manual reconstruction."
+      ],
+      "fileSha256": "97cb0b9812a787d91ae0e5ffc4b3a0f9f21fa204ddff863f314ce08761c83ec6",
+      "bytes": 5920,
+      "width": 330,
+      "height": 109
+    },
+    "eurobrun": {
+      "constructorId": "eurobrun",
+      "name": "EuroBrun",
+      "url": "/media/teams-history/eurobrun.jpg",
+      "imageKind": "period-car-photo",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:EurobrunER189_RaceHistoryOnTrack_HH2011.jpg",
+      "identitySourceUrl": "https://en.wikipedia.org/wiki/EuroBrun",
+      "fileName": "EurobrunER189 RaceHistoryOnTrack HH2011.jpg",
+      "remoteUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/EurobrunER189_RaceHistoryOnTrack_HH2011.jpg/330px-EurobrunER189_RaceHistoryOnTrack_HH2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "date": null,
+      "dateRaw": null,
+      "dateMeaning": "来源记录的文件/拍摄日期；不是车队成立日或标志首用日。",
+      "era": {
+        "constructorFrom": 1988,
+        "constructorTo": 1990,
+        "note": "EuroBrun ER189历史赛车，2011年活动照片；不是独立队徽。",
+        "markFirstUse": null,
+        "markLastUse": null
+      },
+      "caption": "EuroBrun ER189历史赛车，2011年活动照片；不是独立队徽。",
+      "sourceCaption": "Heinrich Bücherl driving a Eurobrun ER189 at the Hockenheim Historic presentation RaceHistoryOnTrack 2011.",
+      "creator": "DoomWarrior",
+      "licenseName": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "license": "来源文件页标注：CC BY-SA 3.0；底层品牌与商标权利保留，仅作历史档案的小尺寸身份识别。",
+      "rights": {
+        "fileLicenseAsReported": "CC BY-SA 3.0",
+        "fileLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "underlyingMarkRights": "品牌标识版权及商标仍归各权利人；摄影者上传许可不等于对底层商标授权。",
+        "permissionScope": "small editorial historical identification; no endorsement asserted",
+        "sourceCredit": "Own work",
+        "copyrightedAsReported": "True",
+        "categoriesAsReported": "Taken with Canon EOS 450D|Taken with Sigma 120-400mm F4.5-5.6 DG OS HSM|EuroBrun ER189|Self-published work|Images with extracted images|Hockenheim Historic|Jägermeister-colored racing automobiles|Number 33 on Formula One cars"
+      },
+      "rightsStatus": "source-license-and-reserved-trademark",
+      "creditLine": "DoomWarrior · EurobrunER189 RaceHistoryOnTrack HH2011.jpg · CC BY-SA 3.0",
+      "attribution": "DoomWarrior",
+      "attributionRequired": true,
+      "displayAllowed": true,
+      "displayPolicy": "small-historical-identification-with-credit",
+      "accessed": "2026-10-18",
+      "displayReviewed": "2026-10-18",
+      "sourceWidth": 1800,
+      "sourceHeight": 1200,
+      "modifications": [
+        "Original source artwork; downloaded thumbnail where available. No AI generation or manual reconstruction."
+      ],
+      "fileSha256": "5e4eb9c2bb774d1aae1195b3026d2a8df4dccfd5061312438d547b8f37da2637",
+      "bytes": 20804,
+      "width": 330,
+      "height": 220
+    },
+    "fittipaldi": {
+      "constructorId": "fittipaldi",
+      "name": "Fittipaldi",
+      "url": "/media/teams-history/fittipaldi.jpg",
+      "imageKind": "period-car-photo",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Copersucar_FD04_1976.jpg",
+      "identitySourceUrl": "https://en.wikipedia.org/wiki/Fittipaldi_Automotive",
+      "fileName": "Copersucar FD04 1976.jpg",
+      "remoteUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Copersucar_FD04_1976.jpg/330px-Copersucar_FD04_1976.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "date": null,
+      "dateRaw": "Autódromo José Carlos Pace , São Paulo city , Brasil",
+      "dateMeaning": "来源记录的文件/拍摄日期；不是车队成立日或标志首用日。",
+      "era": {
+        "constructorFrom": 1975,
+        "constructorTo": 1982,
+        "note": "1976年Copersucar/Fittipaldi FD04实车档案图；不是队徽。",
+        "markFirstUse": null,
+        "markLastUse": null
+      },
+      "caption": "1976年Copersucar/Fittipaldi FD04实车档案图；不是队徽。",
+      "sourceCaption": "Copersucar FD04 1976",
+      "creator": "photo takeb by Paulo Carmona Sanches Neto . Cropped by Morio",
+      "licenseName": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "license": "来源文件页标注：CC BY-SA 3.0；底层品牌与商标权利保留，仅作历史档案的小尺寸身份识别。",
+      "rights": {
+        "fileLicenseAsReported": "CC BY-SA 3.0",
+        "fileLicenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "underlyingMarkRights": "品牌标识版权及商标仍归各权利人；摄影者上传许可不等于对底层商标授权。",
+        "permissionScope": "small editorial historical identification; no endorsement asserted",
+        "sourceCredit": "photo taken by Paulo Carmona Sanches Neto pt:Imagem:Copersucar pic01.jpg",
+        "copyrightedAsReported": "True",
+        "categoriesAsReported": "GFDL|1976 in Formula One|Autódromo de Interlagos|License migration redundant|Self-published work|Fittipaldi FD04 of Emerson Fittipaldi in 1976"
+      },
+      "rightsStatus": "source-license-and-reserved-trademark",
+      "creditLine": "photo takeb by Paulo Carmona Sanches Neto . Cropped by Morio · Copersucar FD04 1976.jpg · CC BY-SA 3.0",
+      "attribution": "photo takeb by Paulo Carmona Sanches Neto . Cropped by Morio",
+      "attributionRequired": true,
+      "displayAllowed": true,
+      "displayPolicy": "small-historical-identification-with-credit",
+      "accessed": "2026-10-18",
+      "displayReviewed": "2026-10-18",
+      "sourceWidth": 522,
+      "sourceHeight": 275,
+      "modifications": [
+        "Original source artwork; downloaded thumbnail where available. No AI generation or manual reconstruction."
+      ],
+      "fileSha256": "4dae7ea35aabb466def0f00da4139cba60e9aca2d200c04b5e6db31ce536b3d0",
+      "bytes": 16641,
+      "width": 330,
+      "height": 174
+    },
+    "fondmetal": {
+      "constructorId": "fondmetal",
+      "name": "Fondmetal",
+      "url": "/media/teams-history/fondmetal.jpg",
+      "imageKind": "period-car-photo",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1992_Andrea_Chiesa_Fondmetal.jpg",
+      "identitySourceUrl": "https://en.wikipedia.org/wiki/Fondmetal",
+      "fileName": "1992 Andrea Chiesa Fondmetal.jpg",
+      "remoteUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/1992_Andrea_Chiesa_Fondmetal.jpg/330px-1992_Andrea_Chiesa_Fondmetal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "date": "1992-05-28",
+      "dateRaw": "1992-05-28 00:00",
+      "dateMeaning": "来源记录的文件/拍摄日期；不是车队成立日或标志首用日。",
+      "era": {
+        "constructorFrom": 1991,
+        "constructorTo": 1992,
+        "note": "1992年Andrea Chiesa驾驶的Fondmetal赛车档案照；不是2022年品牌字标。",
+        "markFirstUse": null,
+        "markLastUse": null
+      },
+      "caption": "1992年Andrea Chiesa驾驶的Fondmetal赛车档案照；不是2022年品牌字标。",
+      "sourceCaption": "Andrea Chiesa approaching Piscine in Thursday practice of 1992 Monaco Grand Prix.",
+      "creator": "Iwao from Tokyo, Japan",
+      "licenseName": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "license": "来源文件页标注：CC BY 2.0；底层品牌与商标权利保留，仅作历史档案的小尺寸身份识别。",
+      "rights": {
+        "fileLicenseAsReported": "CC BY 2.0",
+        "fileLicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "underlyingMarkRights": "品牌标识版权及商标仍归各权利人；摄影者上传许可不等于对底层商标授权。",
+        "permissionScope": "small editorial historical identification; no endorsement asserted",
+        "sourceCredit": "AndreaChiesa01",
+        "copyrightedAsReported": "True",
+        "categoriesAsReported": "Andrea Chiesa|1992 Monaco Grand Prix|Fondmetal GR01|Flickr images reviewed by File Upload Bot (Magnus Manske)|Number 14 on Formula One cars|Files with coordinates missing SDC location of creation|Photographs by Iwao|Louis Chiron (Circuit de Monaco)"
+      },
+      "rightsStatus": "source-license-and-reserved-trademark",
+      "creditLine": "Iwao from Tokyo, Japan · 1992 Andrea Chiesa Fondmetal.jpg · CC BY 2.0",
+      "attribution": "Iwao from Tokyo, Japan",
+      "attributionRequired": true,
+      "displayAllowed": true,
+      "displayPolicy": "small-historical-identification-with-credit",
+      "accessed": "2026-10-18",
+      "displayReviewed": "2026-10-18",
+      "sourceWidth": 1024,
+      "sourceHeight": 683,
+      "modifications": [
+        "Original source artwork; downloaded thumbnail where available. No AI generation or manual reconstruction."
+      ],
+      "fileSha256": "37389700229ee8346f0cea27800e67febeefe0d356c0c5a10fd46e4195d2005f",
+      "bytes": 29659,
+      "width": 330,
+      "height": 220
+    },
+    "footwork": {
+      "constructorId": "footwork",
+      "name": "Footwork",
+      "url": "/media/teams-history/footwork.png",
+      "imageKind": "logo",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Footwork_logo.png",
+      "identitySourceUrl": "https://en.wikipedia.org/wiki/Footwork_Arrows",
+      "fileName": "Footwork logo.png",
+      "remoteUrl": "https://upload.wikimedia.org/wikipedia/en/3/36/Footwork_logo.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "date": null,
+      "dateRaw": null,
+      "dateMeaning": "来源记录的文件/拍摄日期；不是车队成立日或标志首用日。",
+      "era": {
+        "constructorFrom": 1991,
+        "constructorTo": 1996,
+        "note": "1991–1996年Footwork Arrows实体标志；不是Arrows后期Orange组合标。",
+        "markFirstUse": null,
+        "markLastUse": null
+      },
+      "caption": "1991–1996年Footwork Arrows实体标志；不是Arrows后期Orange组合标。",
+      "sourceCaption": "",
+      "creator": "Unknown author / rights holder not identified on source metadata",
+      "licenseName": "Fair use",
+      "licenseUrl": null,
+      "license": "来源文件页标注：Fair use；底层品牌与商标权利保留，仅作历史档案的小尺寸身份识别。",
+      "rights": {
+        "fileLicenseAsReported": "Fair use",
+        "fileLicenseUrl": null,
+        "underlyingMarkRights": "品牌标识版权及商标仍归各权利人；摄影者上传许可不等于对底层商标授权。",
+        "permissionScope": "small editorial historical identification; no endorsement asserted",
+        "sourceCredit": "Source: [1]",
+        "copyrightedAsReported": "True",
+        "categoriesAsReported": "Formula One logos|All non-free logos|All non-free media|Files with no machine-readable author|Files with no machine-readable description|Wikipedia non-free files with NFUR stated|Noindexed pages|Wikipedia non-free files with valid backlink|Possibly free images|Completed non-free use rationale logo transclusions"
+      },
+      "rightsStatus": "source-license-and-reserved-trademark",
+      "creditLine": "Unknown author / rights holder not identified on source metadata · Footwork logo.png · Fair use",
+      "attribution": "Unknown author / rights holder not identified on source metadata",
+      "attributionRequired": true,
+      "displayAllowed": true,
+      "displayPolicy": "small-historical-identification-with-credit",
+      "accessed": "2026-10-18",
+      "displayReviewed": "2026-10-18",
+      "sourceWidth": 171,
+      "sourceHeight": 109,
+      "modifications": [
+        "Original source artwork; downloaded thumbnail where available. No AI generation or manual reconstruction."
+      ],
+      "fileSha256": "01a48450201a6b4dbf28fc062fd1b2de7617b224a5aebae72e531ab2a80480db",
+      "bytes": 4486,
+      "width": 171,
+      "height": 109
+    },
+    "forti": {
+      "constructorId": "forti",
+      "name": "Forti",
+      "url": "/media/teams-history/forti.png",
+      "imageKind": "logo",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Forti_logo.png",
+      "identitySourceUrl": "https://en.wikipedia.org/wiki/Forti",
+      "fileName": "Forti logo.png",
+      "remoteUrl": "https://upload.wikimedia.org/wikipedia/en/a/a8/Forti_logo.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "date": null,
+      "dateRaw": null,
+      "dateMeaning": "来源记录的文件/拍摄日期；不是车队成立日或标志首用日。",
+      "era": {
+        "constructorFrom": 1995,
+        "constructorTo": 1996,
+        "note": "1995–1996年Forti F1车队识别标志。",
+        "markFirstUse": null,
+        "markLastUse": null
+      },
+      "caption": "1995–1996年Forti F1车队识别标志。",
+      "sourceCaption": "",
+      "creator": "Unknown author / rights holder not identified on source metadata",
+      "licenseName": "Fair use",
+      "licenseUrl": null,
+      "license": "来源文件页标注：Fair use；底层品牌与商标权利保留，仅作历史档案的小尺寸身份识别。",
+      "rights": {
+        "fileLicenseAsReported": "Fair use",
+        "fileLicenseUrl": null,
+        "underlyingMarkRights": "品牌标识版权及商标仍归各权利人；摄影者上传许可不等于对底层商标授权。",
+        "permissionScope": "small editorial historical identification; no endorsement asserted",
+        "sourceCredit": "http://www.allf1.info/logo/forti.gif",
+        "copyrightedAsReported": "True",
+        "categoriesAsReported": "Formula One logos|All non-free logos|All non-free media|Files with no machine-readable author|Files with no machine-readable description|Wikipedia non-free files with NFUR stated|Noindexed pages|Wikipedia non-free files with valid backlink|Possibly free images"
+      },
+      "rightsStatus": "source-license-and-reserved-trademark",
+      "creditLine": "Unknown author / rights holder not identified on source metadata · Forti logo.png · Fair use",
+      "attribution": "Unknown author / rights holder not identified on source metadata",
+      "attributionRequired": true,
+      "displayAllowed": true,
+      "displayPolicy": "small-historical-identification-with-credit",
+      "accessed": "2026-10-18",
+      "displayReviewed": "2026-10-18",
+      "sourceWidth": 120,
+      "sourceHeight": 41,
+      "modifications": [
+        "Original source artwork; downloaded thumbnail where available. No AI generation or manual reconstruction."
+      ],
+      "fileSha256": "0e68d7789167a99af5b11b1b46a7c652bc45eba9ceedd323ae7e2c3b7b4e3058",
+      "bytes": 1348,
+      "width": 120,
+      "height": 41
+    },
+    "gordini": {
+      "constructorId": "gordini",
+      "name": "Gordini",
+      "url": "/media/teams-history/gordini.jpg",
+      "imageKind": "period-car-photo",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gordini_Type_16_(1952),_Paris_Motor_Show_2018,_IMG_0321.jpg",
+      "identitySourceUrl": "https://en.wikipedia.org/wiki/Gordini_Type_16",
+      "fileName": "Gordini Type 16 (1952), Paris Motor Show 2018, IMG 0321.jpg",
+      "remoteUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Gordini_Type_16_%281952%29%2C_Paris_Motor_Show_2018%2C_IMG_0321.jpg/330px-Gordini_Type_16_%281952%29%2C_Paris_Motor_Show_2018%2C_IMG_0321.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "date": "2018-10-02",
+      "dateRaw": "2018-10-02 11:11:49",
+      "dateMeaning": "来源记录的文件/拍摄日期；不是车队成立日或标志首用日。",
+      "era": {
+        "constructorFrom": 1952,
+        "constructorTo": 1956,
+        "note": "1952年Gordini Type 16实车，2018年巴黎车展拍摄；替代来源为现代Renault宣传册的字标，不把现代字标充作1950年代队标。",
+        "markFirstUse": null,
+        "markLastUse": null
+      },
+      "caption": "1952年Gordini Type 16实车，2018年巴黎车展拍摄；替代来源为现代Renault宣传册的字标，不把现代字标充作1950年代队标。",
+      "sourceCaption": "Gordini Type 16 (1952) at Paris Motor Show 2018",
+      "creator": "Alexander Migl",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "license": "来源文件页标注：CC BY-SA 4.0；底层品牌与商标权利保留，仅作历史档案的小尺寸身份识别。",
+      "rights": {
+        "fileLicenseAsReported": "CC BY-SA 4.0",
+        "fileLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "underlyingMarkRights": "品牌标识版权及商标仍归各权利人；摄影者上传许可不等于对底层商标授权。",
+        "permissionScope": "small editorial historical identification; no endorsement asserted",
+        "sourceCredit": "Own work",
+        "copyrightedAsReported": "True",
+        "categoriesAsReported": "Mondial de l’Automobile de Paris 2018 (supported by WMFR & WMDE)|Gordini type 16 monoplace Grand Prix (M.N.A.1104) 1952|Self-published work|Automobiles at Mondial de l’Automobile de Paris 2018|Musée National de l'Automobile at Mondial de l’Automobile de Paris 2018|User Alexander Migl - Paris Motor Show 2018 supported by WMFR & WMDE"
+      },
+      "rightsStatus": "source-license-and-reserved-trademark",
+      "creditLine": "Alexander Migl · Gordini Type 16 (1952), Paris Motor Show 2018, IMG 0321.jpg · CC BY-SA 4.0",
+      "attribution": "Alexander Migl",
+      "attributionRequired": true,
+      "displayAllowed": true,
+      "displayPolicy": "small-historical-identification-with-credit",
+      "accessed": "2026-10-18",
+      "displayReviewed": "2026-10-18",
+      "sourceWidth": 5391,
+      "sourceHeight": 3593,
+      "modifications": [
+        "Original source artwork; downloaded thumbnail where available. No AI generation or manual reconstruction."
+      ],
+      "fileSha256": "2b3df22c732dcd98ebe126a3dd869fc5c30ac47fb3598ddee69177cc91e755da",
+      "bytes": 35870,
+      "width": 330,
+      "height": 220
+    },
+    "hesketh": {
+      "constructorId": "hesketh",
+      "name": "Hesketh",
+      "url": "/media/teams-history/hesketh.jpg",
+      "imageKind": "badge",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hesketh_%22teddy_bear%22_logo_used_in_1974_and_1975.jpg",
+      "identitySourceUrl": "https://en.wikipedia.org/wiki/Hesketh_Racing",
+      "fileName": "Hesketh \"teddy bear\" logo used in 1974 and 1975.jpg",
+      "remoteUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Hesketh_%22teddy_bear%22_logo_used_in_1974_and_1975.jpg/330px-Hesketh_%22teddy_bear%22_logo_used_in_1974_and_1975.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "date": "2015-06-25",
+      "dateRaw": "2015-06-25 10:34:45",
+      "dateMeaning": "来源记录的文件/拍摄日期；不是车队成立日或标志首用日。",
+      "era": {
+        "constructorFrom": 1974,
+        "constructorTo": 1978,
+        "note": "文件说明为1974–1975年Hesketh熊图案实物照片；摄影许可与底层图案版权分开记录。",
+        "markFirstUse": null,
+        "markLastUse": null
+      },
+      "caption": "文件说明为1974–1975年Hesketh熊图案实物照片；摄影许可与底层图案版权分开记录。",
+      "sourceCaption": "Hesketh \"teddy bear\" logo used in 1974 and 1975, Goodwood Festival of Speed, 2015",
+      "creator": "In Vitrio",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "license": "来源文件页标注：CC BY-SA 4.0；底层品牌与商标权利保留，仅作历史档案的小尺寸身份识别。 原文件有删除讨论；不将摄影层许可扩张为底层标志的开放版权许可。",
+      "rights": {
+        "fileLicenseAsReported": "CC BY-SA 4.0",
+        "fileLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "underlyingMarkRights": "品牌标识版权及商标仍归各权利人；摄影者上传许可不等于对底层商标授权。",
+        "permissionScope": "small editorial historical identification; no endorsement asserted",
+        "sourceCredit": "Own work",
+        "copyrightedAsReported": "True",
+        "categoriesAsReported": "Grand Prix automobiles|Hesketh 308|Self-published work|Deletion requests July 2026",
+        "sourceDeletionDiscussion": true
+      },
+      "rightsStatus": "copyright-reserved-identification-with-source-discussion",
+      "creditLine": "In Vitrio · Hesketh \"teddy bear\" logo used in 1974 and 1975.jpg · CC BY-SA 4.0",
+      "attribution": "In Vitrio",
+      "attributionRequired": true,
+      "displayAllowed": true,
+      "displayPolicy": "small-historical-identification-with-credit",
+      "accessed": "2026-10-18",
+      "displayReviewed": "2026-10-18",
+      "sourceWidth": 2638,
+      "sourceHeight": 3518,
+      "modifications": [
+        "Original source artwork; downloaded thumbnail where available. No AI generation or manual reconstruction."
+      ],
+      "fileSha256": "8e859b818d3a0ef7bf9d783844c9de365b9b5f24b680e02c5cff08cff673eee9",
+      "bytes": 31609,
+      "width": 330,
+      "height": 440
+    },
+    "hwm": {
+      "constructorId": "hwm",
+      "name": "HWM",
+      "url": "/media/teams-history/hwm.jpg",
+      "imageKind": "badge",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:HWM_badge,_Shelsey_Walsh_2025.jpg",
+      "identitySourceUrl": "https://en.wikipedia.org/wiki/Hersham_and_Walton_Motors",
+      "fileName": "HWM badge, Shelsey Walsh 2025.jpg",
+      "remoteUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/HWM_badge%2C_Shelsey_Walsh_2025.jpg/330px-HWM_badge%2C_Shelsey_Walsh_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "date": "2025-08-10",
+      "dateRaw": "2025-08-10 09:45:34",
+      "dateMeaning": "来源记录的文件/拍摄日期；不是车队成立日或标志首用日。",
+      "era": {
+        "constructorFrom": 1951,
+        "constructorTo": 1955,
+        "note": "Hersham and Walton Motors实物车徽，2025年拍摄；不是同缩写枪械或博物馆品牌。",
+        "markFirstUse": null,
+        "markLastUse": null
+      },
+      "caption": "Hersham and Walton Motors实物车徽，2025年拍摄；不是同缩写枪械或博物馆品牌。",
+      "sourceCaption": "HWM badge, Stovebolt Special, Shelsey Walsh 2025",
+      "creator": "In Vitrio",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "license": "来源文件页标注：CC BY-SA 4.0；底层品牌与商标权利保留，仅作历史档案的小尺寸身份识别。",
+      "rights": {
+        "fileLicenseAsReported": "CC BY-SA 4.0",
+        "fileLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "underlyingMarkRights": "品牌标识版权及商标仍归各权利人；摄影者上传许可不等于对底层商标授权。",
+        "permissionScope": "small editorial historical identification; no endorsement asserted",
+        "sourceCredit": "Own work",
+        "copyrightedAsReported": "True",
+        "categoriesAsReported": "HWM racing cars|Shelsley Walsh Speed Hill Climb|Self-published work|Car badges"
+      },
+      "rightsStatus": "source-license-and-reserved-trademark",
+      "creditLine": "In Vitrio · HWM badge, Shelsey Walsh 2025.jpg · CC BY-SA 4.0",
+      "attribution": "In Vitrio",
+      "attributionRequired": true,
+      "displayAllowed": true,
+      "displayPolicy": "small-historical-identification-with-credit",
+      "accessed": "2026-10-18",
+      "displayReviewed": "2026-10-18",
+      "sourceWidth": 4501,
+      "sourceHeight": 3375,
+      "modifications": [
+        "Original source artwork; downloaded thumbnail where available. No AI generation or manual reconstruction."
+      ],
+      "fileSha256": "691335aa1cf2112fc46f30fb6b0aa749208e452724ef801d9c66aa250dfc106f",
+      "bytes": 15354,
+      "width": 330,
+      "height": 247
+    },
+    "kojima": {
+      "constructorId": "kojima",
+      "name": "Kojima",
+      "url": "/media/teams-history/kojima.png",
+      "imageKind": "logo",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kojima_Engineering_(Japan)_1976-1977.png",
+      "identitySourceUrl": "https://en.wikipedia.org/wiki/Kojima_Engineering",
+      "fileName": "Kojima Engineering (Japan) 1976-1977.png",
+      "remoteUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Kojima_Engineering_%28Japan%29_1976-1977.png/330px-Kojima_Engineering_%28Japan%29_1976-1977.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "date": "2026-02-20",
+      "dateRaw": "2026-02-20",
+      "dateMeaning": "来源记录的文件/拍摄日期；不是车队成立日或标志首用日。",
+      "era": {
+        "constructorFrom": 1976,
+        "constructorTo": 1977,
+        "note": "1976–1977年日本Kojima Engineering历史识别标志。",
+        "markFirstUse": null,
+        "markLastUse": null
+      },
+      "caption": "1976–1977年日本Kojima Engineering历史识别标志。",
+      "sourceCaption": "Kojima Engineering Logo (Japan) 1976-1977",
+      "creator": "CLRiviera",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "license": "来源文件页标注：CC BY-SA 4.0；底层品牌与商标权利保留，仅作历史档案的小尺寸身份识别。",
+      "rights": {
+        "fileLicenseAsReported": "CC BY-SA 4.0",
+        "fileLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "underlyingMarkRights": "品牌标识版权及商标仍归各权利人；摄影者上传许可不等于对底层商标授权。",
+        "permissionScope": "small editorial historical identification; no endorsement asserted",
+        "sourceCredit": "Own work",
+        "copyrightedAsReported": "True",
+        "categoriesAsReported": "Logos of companies of Japan|Self-published work"
+      },
+      "rightsStatus": "source-license-and-reserved-trademark",
+      "creditLine": "CLRiviera · Kojima Engineering (Japan) 1976-1977.png · CC BY-SA 4.0",
+      "attribution": "CLRiviera",
+      "attributionRequired": true,
+      "displayAllowed": true,
+      "displayPolicy": "small-historical-identification-with-credit",
+      "accessed": "2026-10-18",
+      "displayReviewed": "2026-10-18",
+      "sourceWidth": 961,
+      "sourceHeight": 591,
+      "modifications": [
+        "Original source artwork; downloaded thumbnail where available. No AI generation or manual reconstruction."
+      ],
+      "fileSha256": "6619204dbb114aed23d7585c8c539557787d98d96770a0e6fb0a46f27f0592bd",
+      "bytes": 49485,
+      "width": 330,
+      "height": 203
+    },
+    "kurtis-kraft": {
+      "constructorId": "kurtis-kraft",
+      "name": "Kurtis Kraft",
+      "url": "/media/teams-history/kurtis-kraft.jpg",
+      "imageKind": "badge",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kurtis_Kraft_car_badge.jpg",
+      "identitySourceUrl": "https://en.wikipedia.org/wiki/Kurtis_Kraft",
+      "fileName": "Kurtis Kraft car badge.jpg",
+      "remoteUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Kurtis_Kraft_car_badge.jpg/330px-Kurtis_Kraft_car_badge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "date": "2014-03-30",
+      "dateRaw": "2014-03-30 11:48:29",
+      "dateMeaning": "来源记录的文件/拍摄日期；不是车队成立日或标志首用日。",
+      "era": {
+        "constructorFrom": 1950,
+        "constructorTo": 1960,
+        "note": "Kurtis Kraft历史实物车徽，2014年Goodwood拍摄；包含在F1锦标赛的Indy 500制造商。",
+        "markFirstUse": null,
+        "markLastUse": null
+      },
+      "caption": "Kurtis Kraft历史实物车徽，2014年Goodwood拍摄；包含在F1锦标赛的Indy 500制造商。",
+      "sourceCaption": "Kurtis Kraft car badge, Goodwood Members' Meeting 2014",
+      "creator": "In Vitrio",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "license": "来源文件页标注：CC BY-SA 4.0；底层品牌与商标权利保留，仅作历史档案的小尺寸身份识别。",
+      "rights": {
+        "fileLicenseAsReported": "CC BY-SA 4.0",
+        "fileLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "underlyingMarkRights": "品牌标识版权及商标仍归各权利人；摄影者上传许可不等于对底层商标授权。",
+        "permissionScope": "small editorial historical identification; no endorsement asserted",
+        "sourceCredit": "Own work",
+        "copyrightedAsReported": "True",
+        "categoriesAsReported": "Kurtis Kraft|Self-published work|Kurtis racing cars|Car badges"
+      },
+      "rightsStatus": "source-license-and-reserved-trademark",
+      "creditLine": "In Vitrio · Kurtis Kraft car badge.jpg · CC BY-SA 4.0",
+      "attribution": "In Vitrio",
+      "attributionRequired": true,
+      "displayAllowed": true,
+      "displayPolicy": "small-historical-identification-with-credit",
+      "accessed": "2026-10-18",
+      "displayReviewed": "2026-10-18",
+      "sourceWidth": 2478,
+      "sourceHeight": 1858,
+      "modifications": [
+        "Original source artwork; downloaded thumbnail where available. No AI generation or manual reconstruction."
+      ],
+      "fileSha256": "9b616849a6b02b366edc3de4978126e8cc047904866d41655233f4b46108a95d",
+      "bytes": 22779,
+      "width": 330,
+      "height": 247
+    },
+    "larrousse": {
+      "constructorId": "larrousse",
+      "name": "Larrousse",
+      "url": "/media/teams-history/larrousse.png",
+      "imageKind": "logo",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Larrousse_logo.png",
+      "identitySourceUrl": "https://en.wikipedia.org/wiki/Larrousse",
+      "fileName": "Larrousse logo.png",
+      "remoteUrl": "https://upload.wikimedia.org/wikipedia/en/f/f5/Larrousse_logo.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "date": null,
+      "dateRaw": null,
+      "dateMeaning": "来源记录的文件/拍摄日期；不是车队成立日或标志首用日。",
+      "era": {
+        "constructorFrom": 1993,
+        "constructorTo": 1994,
+        "note": "历史Larrousse F1标志；与Lola作为制造商的记录分列。",
+        "markFirstUse": null,
+        "markLastUse": null
+      },
+      "caption": "历史Larrousse F1标志；与Lola作为制造商的记录分列。",
+      "sourceCaption": "",
+      "creator": "Unknown author / rights holder not identified on source metadata",
+      "licenseName": "Fair use",
+      "licenseUrl": null,
+      "license": "来源文件页标注：Fair use；底层品牌与商标权利保留，仅作历史档案的小尺寸身份识别。",
+      "rights": {
+        "fileLicenseAsReported": "Fair use",
+        "fileLicenseUrl": null,
+        "underlyingMarkRights": "品牌标识版权及商标仍归各权利人；摄影者上传许可不等于对底层商标授权。",
+        "permissionScope": "small editorial historical identification; no endorsement asserted",
+        "sourceCredit": "",
+        "copyrightedAsReported": "True",
+        "categoriesAsReported": "Formula One logos|All non-free logos|All non-free media|Wikipedia non-free files for NFUR review|Files with no machine-readable author|Files with no machine-readable description|Files with no machine-readable source|Noindexed pages"
+      },
+      "rightsStatus": "source-license-and-reserved-trademark",
+      "creditLine": "Unknown author / rights holder not identified on source metadata · Larrousse logo.png · Fair use",
+      "attribution": "Unknown author / rights holder not identified on source metadata",
+      "attributionRequired": true,
+      "displayAllowed": true,
+      "displayPolicy": "small-historical-identification-with-credit",
+      "accessed": "2026-10-18",
+      "displayReviewed": "2026-10-18",
+      "sourceWidth": 197,
+      "sourceHeight": 74,
+      "modifications": [
+        "Original source artwork; downloaded thumbnail where available. No AI generation or manual reconstruction."
+      ],
+      "fileSha256": "8c3b4ab00968ce1c6e5dd96313c1414fd515ff661fb3addb27d9edec55e73a57",
+      "bytes": 5601,
+      "width": 197,
+      "height": 74
+    },
+    "life": {
+      "constructorId": "life",
+      "name": "Life",
+      "url": "/media/teams-history/life.png",
+      "imageKind": "logo",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Life_Engines_Logo_(from_Vector).png",
+      "identitySourceUrl": "https://en.wikipedia.org/wiki/Life_Racing_Engines",
+      "fileName": "Life Engines Logo (from Vector).png",
+      "remoteUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Life_Engines_Logo_%28from_Vector%29.png/330px-Life_Engines_Logo_%28from_Vector%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "date": "2026-08-23",
+      "dateRaw": "2026-08-23",
+      "dateMeaning": "来源记录的文件/拍摄日期；不是车队成立日或标志首用日。",
+      "era": {
+        "constructorFrom": 1990,
+        "constructorTo": 1990,
+        "note": "1990年Life Racing Engines历史识别标志。",
+        "markFirstUse": null,
+        "markLastUse": null
+      },
+      "caption": "1990年Life Racing Engines历史识别标志。",
+      "sourceCaption": "Raster from a vector logo of \"Life Racing Engines\" logo.",
+      "creator": "Raulongo",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "license": "来源文件页标注：CC BY-SA 4.0；底层品牌与商标权利保留，仅作历史档案的小尺寸身份识别。",
+      "rights": {
+        "fileLicenseAsReported": "CC BY-SA 4.0",
+        "fileLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "underlyingMarkRights": "品牌标识版权及商标仍归各权利人；摄影者上传许可不等于对底层商标授权。",
+        "permissionScope": "small editorial historical identification; no endorsement asserted",
+        "sourceCredit": "Own work",
+        "copyrightedAsReported": "True",
+        "categoriesAsReported": "Unidentified logos|Self-published work"
+      },
+      "rightsStatus": "source-license-and-reserved-trademark",
+      "creditLine": "Raulongo · Life Engines Logo (from Vector).png · CC BY-SA 4.0",
+      "attribution": "Raulongo",
+      "attributionRequired": true,
+      "displayAllowed": true,
+      "displayPolicy": "small-historical-identification-with-credit",
+      "accessed": "2026-10-18",
+      "displayReviewed": "2026-10-18",
+      "sourceWidth": 5000,
+      "sourceHeight": 5000,
+      "modifications": [
+        "Original source artwork; downloaded thumbnail where available. No AI generation or manual reconstruction."
+      ],
+      "fileSha256": "cdb447eed0517c017cef147d816627cc1ac965935424f8c55dbe13f2d57a7ab9",
+      "bytes": 117040,
+      "width": 330,
+      "height": 330
+    },
+    "ligier": {
+      "constructorId": "ligier",
+      "name": "Ligier",
+      "url": "/media/teams-history/ligier.jpg",
+      "imageKind": "period-car-photo",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ligier_JS11_2008_Goodwood.jpg",
+      "identitySourceUrl": "https://en.wikipedia.org/wiki/Ligier",
+      "fileName": "Ligier JS11 2008 Goodwood.jpg",
+      "remoteUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Ligier_JS11_2008_Goodwood.jpg/330px-Ligier_JS11_2008_Goodwood.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "date": "2008-07-12",
+      "dateRaw": "2008-07-12 13:05",
+      "dateMeaning": "来源记录的文件/拍摄日期；不是车队成立日或标志首用日。",
+      "era": {
+        "constructorFrom": 1976,
+        "constructorTo": 1996,
+        "note": "1979年Ligier JS11的2008年历史活动照片；不是队徽，也未套用2017年车标。",
+        "markFirstUse": null,
+        "markLastUse": null
+      },
+      "caption": "1979年Ligier JS11的2008年历史活动照片；不是队徽，也未套用2017年车标。",
+      "sourceCaption": "The Ligier JS11 being demonstrated at the 2008 Goodwood Festival of Speed .",
+      "creator": "Darren",
+      "licenseName": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "license": "来源文件页标注：CC BY 2.0；底层品牌与商标权利保留，仅作历史档案的小尺寸身份识别。",
+      "rights": {
+        "fileLicenseAsReported": "CC BY 2.0",
+        "fileLicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "underlyingMarkRights": "品牌标识版权及商标仍归各权利人；摄影者上传许可不等于对底层商标授权。",
+        "permissionScope": "small editorial historical identification; no endorsement asserted",
+        "sourceCredit": "DT123990",
+        "copyrightedAsReported": "True",
+        "categoriesAsReported": "Taken with Olympus E-510|Flickr images reviewed by FlickreviewR|Photographs by Darren Teagles|Ligier JS11/15 of Jacques Laffite|Formula One cars at the Goodwood Festival of Speed 2008"
+      },
+      "rightsStatus": "source-license-and-reserved-trademark",
+      "creditLine": "Darren · Ligier JS11 2008 Goodwood.jpg · CC BY 2.0",
+      "attribution": "Darren",
+      "attributionRequired": true,
+      "displayAllowed": true,
+      "displayPolicy": "small-historical-identification-with-credit",
+      "accessed": "2026-10-18",
+      "displayReviewed": "2026-10-18",
+      "sourceWidth": 1600,
+      "sourceHeight": 1200,
+      "modifications": [
+        "Original source artwork; downloaded thumbnail where available. No AI generation or manual reconstruction."
+      ],
+      "fileSha256": "29d6217bc032dc16c6ce64b968f4da6d39fd57bb6767e8fb9ad92037606dad54",
+      "bytes": 23183,
+      "width": 330,
+      "height": 247
+    },
+    "lola": {
+      "constructorId": "lola",
+      "name": "Lola",
+      "url": "/media/teams-history/lola.jpg",
+      "imageKind": "period-car-photo",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:F1Lola1997.jpg",
+      "identitySourceUrl": "https://en.wikipedia.org/wiki/Lola_T97/30",
+      "fileName": "F1Lola1997.jpg",
+      "remoteUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/F1Lola1997.jpg/330px-F1Lola1997.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "date": "2008-10-01",
+      "dateRaw": "2008-10-01",
+      "dateMeaning": "来源记录的文件/拍摄日期；不是车队成立日或标志首用日。",
+      "era": {
+        "constructorFrom": 1962,
+        "constructorTo": 1997,
+        "note": "1997年Lola T97/30实车档案照片；不是2024年重组品牌标志。",
+        "markFirstUse": null,
+        "markLastUse": null
+      },
+      "caption": "1997年Lola T97/30实车档案照片；不是2024年重组品牌标志。",
+      "sourceCaption": "The 1997 Lola F1 car.",
+      "creator": "Mathijs Diepraam",
+      "licenseName": "Public domain",
+      "licenseUrl": null,
+      "license": "来源文件页标注：Public domain；底层品牌与商标权利保留，仅作历史档案的小尺寸身份识别。",
+      "rights": {
+        "fileLicenseAsReported": "Public domain",
+        "fileLicenseUrl": null,
+        "underlyingMarkRights": "品牌标识版权及商标仍归各权利人；摄影者上传许可不等于对底层商标授权。",
+        "permissionScope": "small editorial historical identification; no endorsement asserted",
+        "sourceCredit": "Own work",
+        "copyrightedAsReported": "False",
+        "categoriesAsReported": "1997 Australian Grand Prix|Lola T97/30|Vincenzo Sospiri|Self-published work|PD-self|Number 24 on Formula One cars|March 1997 in Victoria, Australia"
+      },
+      "rightsStatus": "source-license-and-reserved-trademark",
+      "creditLine": "Mathijs Diepraam · F1Lola1997.jpg · Public domain",
+      "attribution": "Mathijs Diepraam",
+      "attributionRequired": true,
+      "displayAllowed": true,
+      "displayPolicy": "small-historical-identification-with-credit",
+      "accessed": "2026-10-18",
+      "displayReviewed": "2026-10-18",
+      "sourceWidth": 600,
+      "sourceHeight": 251,
+      "modifications": [
+        "Original source artwork; downloaded thumbnail where available. No AI generation or manual reconstruction."
+      ],
+      "fileSha256": "70e95360cd038189b03405e9794490732d229ec8bc233830f6bdd4ee14d6b29e",
+      "bytes": 17054,
+      "width": 330,
+      "height": 138
+    },
+    "lotus": {
+      "constructorId": "lotus",
+      "name": "Lotus",
+      "url": "/media/teams-history/lotus.jpg",
+      "imageKind": "logo",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:TeamLotus.jpg",
+      "identitySourceUrl": "https://en.wikipedia.org/wiki/Team_Lotus",
+      "fileName": "TeamLotus.jpg",
+      "remoteUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9e/TeamLotus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "date": "2015-10-15",
+      "dateRaw": "2015-10-15 16:36:24",
+      "dateMeaning": "来源记录的文件/拍摄日期；不是车队成立日或标志首用日。",
+      "era": {
+        "constructorFrom": 1958,
+        "constructorTo": 1994,
+        "note": "文件描述为1960年代Team Lotus标志；不是2010或2012年同名车队。",
+        "markFirstUse": null,
+        "markLastUse": null
+      },
+      "caption": "文件描述为1960年代Team Lotus标志；不是2010或2012年同名车队。",
+      "sourceCaption": "This is the Team Lotus logo as used in the '60s",
+      "creator": "IKnowLotus",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "license": "来源文件页标注：CC BY-SA 4.0；底层品牌与商标权利保留，仅作历史档案的小尺寸身份识别。",
+      "rights": {
+        "fileLicenseAsReported": "CC BY-SA 4.0",
+        "fileLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "underlyingMarkRights": "品牌标识版权及商标仍归各权利人；摄影者上传许可不等于对底层商标授权。",
+        "permissionScope": "small editorial historical identification; no endorsement asserted",
+        "sourceCredit": "Own work",
+        "copyrightedAsReported": "True",
+        "categoriesAsReported": "Unidentified logos|Self-published work"
+      },
+      "rightsStatus": "source-license-and-reserved-trademark",
+      "creditLine": "IKnowLotus · TeamLotus.jpg · CC BY-SA 4.0",
+      "attribution": "IKnowLotus",
+      "attributionRequired": true,
+      "displayAllowed": true,
+      "displayPolicy": "small-historical-identification-with-credit",
+      "accessed": "2026-10-18",
+      "displayReviewed": "2026-10-18",
+      "sourceWidth": 80,
+      "sourceHeight": 80,
+      "modifications": [
+        "Original source artwork; downloaded thumbnail where available. No AI generation or manual reconstruction."
+      ],
+      "fileSha256": "446fb43a584624f271364986cca1abb02ab46601e933a20fbc7ea1eca6f191ae",
+      "bytes": 23597,
+      "width": 80,
+      "height": 80
+    },
+    "march": {
+      "constructorId": "march",
+      "name": "March",
+      "url": "/media/teams-history/march.png",
+      "imageKind": "logo",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:March_Engineering.png",
+      "identitySourceUrl": "https://en.wikipedia.org/wiki/March_Engineering",
+      "fileName": "March Engineering.png",
+      "remoteUrl": "https://upload.wikimedia.org/wikipedia/en/0/02/March_Engineering.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "date": null,
+      "dateRaw": null,
+      "dateMeaning": "来源记录的文件/拍摄日期；不是车队成立日或标志首用日。",
+      "era": {
+        "constructorFrom": 1970,
+        "constructorTo": 1992,
+        "note": "March Engineering历史识别标志；首用年份未核定。",
+        "markFirstUse": null,
+        "markLastUse": null
+      },
+      "caption": "March Engineering历史识别标志；首用年份未核定。",
+      "sourceCaption": "",
+      "creator": "Unknown author / rights holder not identified on source metadata",
+      "licenseName": "Fair use",
+      "licenseUrl": null,
+      "license": "来源文件页标注：Fair use；底层品牌与商标权利保留，仅作历史档案的小尺寸身份识别。",
+      "rights": {
+        "fileLicenseAsReported": "Fair use",
+        "fileLicenseUrl": null,
+        "underlyingMarkRights": "品牌标识版权及商标仍归各权利人；摄影者上传许可不等于对底层商标授权。",
+        "permissionScope": "small editorial historical identification; no endorsement asserted",
+        "sourceCredit": "www.f1technical.net",
+        "copyrightedAsReported": "True",
+        "categoriesAsReported": "Formula One logos|All non-free logos|All non-free media|Files with no machine-readable author|Files with no machine-readable description|Wikipedia non-free files with NFUR stated|Noindexed pages|Wikipedia non-free files with valid backlink|Possibly free images|Wikipedia non-free files with NFUR stated (bot-assessed)|Completed non-free use rationale logo transclusions"
+      },
+      "rightsStatus": "source-license-and-reserved-trademark",
+      "creditLine": "Unknown author / rights holder not identified on source metadata · March Engineering.png · Fair use",
+      "attribution": "Unknown author / rights holder not identified on source metadata",
+      "attributionRequired": true,
+      "displayAllowed": true,
+      "displayPolicy": "small-historical-identification-with-credit",
+      "accessed": "2026-10-18",
+      "displayReviewed": "2026-10-18",
+      "sourceWidth": 105,
+      "sourceHeight": 76,
+      "modifications": [
+        "Original source artwork; downloaded thumbnail where available. No AI generation or manual reconstruction."
+      ],
+      "fileSha256": "6351526e365eb026d7cdd6863598a12ab93e8adcc45e581bdc5e7cf0ce85a4f8",
+      "bytes": 236,
+      "width": 105,
+      "height": 76
+    },
+    "matra": {
+      "constructorId": "matra",
+      "name": "Matra",
+      "url": "/media/teams-history/matra.svg",
+      "imageKind": "logo",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Matra_sports_logo.svg",
+      "identitySourceUrl": "https://en.wikipedia.org/wiki/Equipe_Matra_Sports",
+      "fileName": "Matra sports logo.svg",
+      "remoteUrl": "https://upload.wikimedia.org/wikipedia/commons/a/af/Matra_sports_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "date": null,
+      "dateRaw": "Unknown date",
+      "dateMeaning": "来源记录的文件/拍摄日期；不是车队成立日或标志首用日。",
+      "era": {
+        "constructorFrom": 1966,
+        "constructorTo": 1972,
+        "note": "Matra Sports历史标志；不是Matra现代运输企业标志。",
+        "markFirstUse": null,
+        "markLastUse": null
+      },
+      "caption": "Matra Sports历史标志；不是Matra现代运输企业标志。",
+      "sourceCaption": "Logo von Matra Sports",
+      "creator": "Matra Sports",
+      "licenseName": "Public domain",
+      "licenseUrl": null,
+      "license": "来源文件页标注：Public domain；底层品牌与商标权利保留，仅作历史档案的小尺寸身份识别。",
+      "rights": {
+        "fileLicenseAsReported": "Public domain",
+        "fileLicenseUrl": null,
+        "underlyingMarkRights": "品牌标识版权及商标仍归各权利人；摄影者上传许可不等于对底层商标授权。",
+        "permissionScope": "small editorial historical identification; no endorsement asserted",
+        "sourceCredit": "[1]",
+        "copyrightedAsReported": "False",
+        "categoriesAsReported": "With trademark|Equipe Matra Sports|PD textlogo|SVG text logos|Unknown date|Matra racing cars|Logos of automobile manufacturers"
+      },
+      "rightsStatus": "source-license-and-reserved-trademark",
+      "creditLine": "Matra Sports · Matra sports logo.svg · Public domain",
+      "attribution": "Matra Sports",
+      "attributionRequired": true,
+      "displayAllowed": true,
+      "displayPolicy": "small-historical-identification-with-credit",
+      "accessed": "2026-10-18",
+      "displayReviewed": "2026-10-18",
+      "sourceWidth": 139,
+      "sourceHeight": 139,
+      "modifications": [
+        "Original source artwork; downloaded thumbnail where available. No AI generation or manual reconstruction."
+      ],
+      "fileSha256": "220b59503ded236f617b07aa8d2613f14ce2779582bf429e489f233489155926",
+      "bytes": 12947,
+      "width": 139,
+      "height": 139
+    },
+    "onyx": {
+      "constructorId": "onyx",
+      "name": "Onyx",
+      "url": "/media/teams-history/onyx.jpg",
+      "imageKind": "period-car-photo",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Onyx-Monteverdi_ORE1B-1.jpg",
+      "identitySourceUrl": "https://en.wikipedia.org/wiki/Onyx_Grand_Prix",
+      "fileName": "Onyx-Monteverdi ORE1B-1.jpg",
+      "remoteUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Onyx-Monteverdi_ORE1B-1.jpg/330px-Onyx-Monteverdi_ORE1B-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "date": "2011-03-15",
+      "dateRaw": "2011-03-15",
+      "dateMeaning": "来源记录的文件/拍摄日期；不是车队成立日或标志首用日。",
+      "era": {
+        "constructorFrom": 1989,
+        "constructorTo": 1990,
+        "note": "1990年Onyx-Monteverdi ORE-1B实车照片；用于档案识别，不是队徽。",
+        "markFirstUse": null,
+        "markLastUse": null
+      },
+      "caption": "1990年Onyx-Monteverdi ORE-1B实车照片；用于档案识别，不是队徽。",
+      "sourceCaption": "Onyx-Monteverdi ORE 1B Ford Formula 1 Racing Car (1990)",
+      "creator": "Matthias v.d. Elbe",
+      "licenseName": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "license": "来源文件页标注：CC BY-SA 3.0；底层品牌与商标权利保留，仅作历史档案的小尺寸身份识别。",
+      "rights": {
+        "fileLicenseAsReported": "CC BY-SA 3.0",
+        "fileLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "underlyingMarkRights": "品牌标识版权及商标仍归各权利人；摄影者上传许可不等于对底层商标授权。",
+        "permissionScope": "small editorial historical identification; no endorsement asserted",
+        "sourceCredit": "Own work",
+        "copyrightedAsReported": "True",
+        "categoriesAsReported": "GFDL|Taken with Nikon D40x|Monteverdi Automuseum|License migration redundant|Self-published work|Number 35 on Formula One cars|Onyx ORE-1B"
+      },
+      "rightsStatus": "source-license-and-reserved-trademark",
+      "creditLine": "Matthias v.d. Elbe · Onyx-Monteverdi ORE1B-1.jpg · CC BY-SA 3.0",
+      "attribution": "Matthias v.d. Elbe",
+      "attributionRequired": true,
+      "displayAllowed": true,
+      "displayPolicy": "small-historical-identification-with-credit",
+      "accessed": "2026-10-18",
+      "displayReviewed": "2026-10-18",
+      "sourceWidth": 3872,
+      "sourceHeight": 2592,
+      "modifications": [
+        "Original source artwork; downloaded thumbnail where available. No AI generation or manual reconstruction."
+      ],
+      "fileSha256": "8dbe4bc73ccd046627429345738ccf352fad92a979d040d4f3d37e23ab98d964",
+      "bytes": 31068,
+      "width": 330,
+      "height": 221
+    },
+    "osella": {
+      "constructorId": "osella",
+      "name": "Osella",
+      "url": "/media/teams-history/osella.svg",
+      "imageKind": "logo",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Osella.svg",
+      "identitySourceUrl": "https://en.wikipedia.org/wiki/Osella",
+      "fileName": "Osella.svg",
+      "remoteUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Osella.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "date": "2009-04-14",
+      "dateRaw": "2009-04-14",
+      "dateMeaning": "来源记录的文件/拍摄日期；不是车队成立日或标志首用日。",
+      "era": {
+        "constructorFrom": 1980,
+        "constructorTo": 1990,
+        "note": "Osella品牌识别标志；F1时期版本首用年份尚未核定。",
+        "markFirstUse": null,
+        "markLastUse": null
+      },
+      "caption": "Osella品牌识别标志；F1时期版本首用年份尚未核定。",
+      "sourceCaption": "Logo des ehemaligen F1-Teams Osella",
+      "creator": "Unknown author Unknown author",
+      "licenseName": "Public domain",
+      "licenseUrl": null,
+      "license": "来源文件页标注：Public domain；底层品牌与商标权利保留，仅作历史档案的小尺寸身份识别。",
+      "rights": {
+        "fileLicenseAsReported": "Public domain",
+        "fileLicenseUrl": null,
+        "underlyingMarkRights": "品牌标识版权及商标仍归各权利人；摄影者上传许可不等于对底层商标授权。",
+        "permissionScope": "small editorial historical identification; no endorsement asserted",
+        "sourceCredit": "selbst erstellt von byggxx ™ 18:04, 14. Apr. 2009 (CEST)",
+        "copyrightedAsReported": "False",
+        "categoriesAsReported": "With trademark|Osella (manufacturer)|PD textlogo|SVG text logos|Template Unknown (author)|Media needing category review as of 15 March 2015"
+      },
+      "rightsStatus": "source-license-and-reserved-trademark",
+      "creditLine": "Unknown author Unknown author · Osella.svg · Public domain",
+      "attribution": "Unknown author Unknown author",
+      "attributionRequired": true,
+      "displayAllowed": true,
+      "displayPolicy": "small-historical-identification-with-credit",
+      "accessed": "2026-10-18",
+      "displayReviewed": "2026-10-18",
+      "sourceWidth": 380,
+      "sourceHeight": 569,
+      "modifications": [
+        "Original source artwork; downloaded thumbnail where available. No AI generation or manual reconstruction."
+      ],
+      "fileSha256": "ca80c78ec5a7c4f1164536bd2fb230eaedb3afb908db36add0f17967ee6e76fb",
+      "bytes": 9111,
+      "width": 380,
+      "height": 569
+    },
+    "pacific": {
+      "constructorId": "pacific",
+      "name": "Pacific",
+      "url": "/media/teams-history/pacific.png",
+      "imageKind": "logo",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Pacific_Racing_logo.png",
+      "identitySourceUrl": "https://en.wikipedia.org/wiki/Pacific_Racing",
+      "fileName": "Pacific Racing logo.png",
+      "remoteUrl": "https://upload.wikimedia.org/wikipedia/en/8/8f/Pacific_Racing_logo.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "date": null,
+      "dateRaw": null,
+      "dateMeaning": "来源记录的文件/拍摄日期；不是车队成立日或标志首用日。",
+      "era": {
+        "constructorFrom": 1994,
+        "constructorTo": 1995,
+        "note": "Pacific Racing历史识别标志。",
+        "markFirstUse": null,
+        "markLastUse": null
+      },
+      "caption": "Pacific Racing历史识别标志。",
+      "sourceCaption": "",
+      "creator": "Unknown author / rights holder not identified on source metadata",
+      "licenseName": "Fair use",
+      "licenseUrl": null,
+      "license": "来源文件页标注：Fair use；底层品牌与商标权利保留，仅作历史档案的小尺寸身份识别。",
+      "rights": {
+        "fileLicenseAsReported": "Fair use",
+        "fileLicenseUrl": null,
+        "underlyingMarkRights": "品牌标识版权及商标仍归各权利人；摄影者上传许可不等于对底层商标授权。",
+        "permissionScope": "small editorial historical identification; no endorsement asserted",
+        "sourceCredit": "The logo may be obtained from Pacific Racing.",
+        "copyrightedAsReported": "True",
+        "categoriesAsReported": "Formula One logos|All non-free logos|All non-free media|Files with no machine-readable author|Files with no machine-readable description|Wikipedia non-free files with NFUR stated|Noindexed pages|Wikipedia non-free files with valid backlink|Completed non-free use rationale logo transclusions"
+      },
+      "rightsStatus": "source-license-and-reserved-trademark",
+      "creditLine": "Unknown author / rights holder not identified on source metadata · Pacific Racing logo.png · Fair use",
+      "attribution": "Unknown author / rights holder not identified on source metadata",
+      "attributionRequired": true,
+      "displayAllowed": true,
+      "displayPolicy": "small-historical-identification-with-credit",
+      "accessed": "2026-10-18",
+      "displayReviewed": "2026-10-18",
+      "sourceWidth": 180,
+      "sourceHeight": 50,
+      "modifications": [
+        "Original source artwork; downloaded thumbnail where available. No AI generation or manual reconstruction."
+      ],
+      "fileSha256": "effdaa15838e583ffd6d01e8621e403ea74b4d720b2a02c6b532ff4666d5e1d4",
+      "bytes": 2977,
+      "width": 180,
+      "height": 50
+    },
+    "penske": {
+      "constructorId": "penske",
+      "name": "Penske",
+      "url": "/media/teams-history/penske.jpg",
+      "imageKind": "period-car-photo",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:John_Watson_Penske_55.jpg",
+      "identitySourceUrl": "https://en.wikipedia.org/wiki/Penske_PC4",
+      "fileName": "John Watson Penske 55.jpg",
+      "remoteUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/John_Watson_Penske_55.jpg/330px-John_Watson_Penske_55.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "date": "2013-01-31",
+      "dateRaw": "2013-01-31 13:06:38",
+      "dateMeaning": "来源记录的文件/拍摄日期；不是车队成立日或标志首用日。",
+      "era": {
+        "constructorFrom": 1974,
+        "constructorTo": 1977,
+        "note": "1976年John Watson驾驶的Penske PC4赛车档案照；不是现代Team Penske队标。",
+        "markFirstUse": null,
+        "markLastUse": null
+      },
+      "caption": "1976年John Watson驾驶的Penske PC4赛车档案照；不是现代Team Penske队标。",
+      "sourceCaption": "John Watson with Penske at Brands Hatch",
+      "creator": "Gillfoto",
+      "licenseName": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "license": "来源文件页标注：CC BY-SA 3.0；底层品牌与商标权利保留，仅作历史档案的小尺寸身份识别。",
+      "rights": {
+        "fileLicenseAsReported": "CC BY-SA 3.0",
+        "fileLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "underlyingMarkRights": "品牌标识版权及商标仍归各权利人；摄影者上传许可不等于对底层商标授权。",
+        "permissionScope": "small editorial historical identification; no endorsement asserted",
+        "sourceCredit": "Own work",
+        "copyrightedAsReported": "True",
+        "categoriesAsReported": "1976 British Grand Prix|Self-published work|Files by User:Gillfoto|Penske PC4 of John Watson"
+      },
+      "rightsStatus": "source-license-and-reserved-trademark",
+      "creditLine": "Gillfoto · John Watson Penske 55.jpg · CC BY-SA 3.0",
+      "attribution": "Gillfoto",
+      "attributionRequired": true,
+      "displayAllowed": true,
+      "displayPolicy": "small-historical-identification-with-credit",
+      "accessed": "2026-10-18",
+      "displayReviewed": "2026-10-18",
+      "sourceWidth": 1005,
+      "sourceHeight": 655,
+      "modifications": [
+        "Original source artwork; downloaded thumbnail where available. No AI generation or manual reconstruction."
+      ],
+      "fileSha256": "078f970e493810fbecdf6a2d4274e23cdbe63a39ac89ce0c11d9a7fbdb2c6201",
+      "bytes": 29828,
+      "width": 330,
+      "height": 215
+    },
+    "ram": {
+      "constructorId": "ram",
+      "name": "RAM",
+      "url": "/media/teams-history/ram.jpg",
+      "imageKind": "period-car-photo",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:RAM_01.jpg",
+      "identitySourceUrl": "https://en.wikipedia.org/wiki/RAM_Racing",
+      "fileName": "RAM 01.jpg",
+      "remoteUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/RAM_01.jpg/330px-RAM_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "date": "2014-07-15",
+      "dateRaw": "2014-07-15 11:53:56",
+      "dateMeaning": "来源记录的文件/拍摄日期；不是车队成立日或标志首用日。",
+      "era": {
+        "constructorFrom": 1983,
+        "constructorTo": 1985,
+        "note": "RAM 01历史赛车档案图；不是队徽。",
+        "markFirstUse": null,
+        "markLastUse": null
+      },
+      "caption": "RAM 01历史赛车档案图；不是队徽。",
+      "sourceCaption": "RAM 01 (championnat 1983) ex Eliseo Salazar.",
+      "creator": "Ben Sutherland",
+      "licenseName": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "license": "来源文件页标注：CC BY 2.0；底层品牌与商标权利保留，仅作历史档案的小尺寸身份识别。",
+      "rights": {
+        "fileLicenseAsReported": "CC BY 2.0",
+        "fileLicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "underlyingMarkRights": "品牌标识版权及商标仍归各权利人；摄影者上传许可不等于对底层商标授权。",
+        "permissionScope": "small editorial historical identification; no endorsement asserted",
+        "sourceCredit": "1983 Ram 01 F1 car, driven by Eliseo Salazar",
+        "copyrightedAsReported": "True",
+        "categoriesAsReported": "Flickr images reviewed by FlickreviewR|Flickr images missing SDC source of file|RAM 01 in the Donington Grand Prix Collection"
+      },
+      "rightsStatus": "source-license-and-reserved-trademark",
+      "creditLine": "Ben Sutherland · RAM 01.jpg · CC BY 2.0",
+      "attribution": "Ben Sutherland",
+      "attributionRequired": true,
+      "displayAllowed": true,
+      "displayPolicy": "small-historical-identification-with-credit",
+      "accessed": "2026-10-18",
+      "displayReviewed": "2026-10-18",
+      "sourceWidth": 4928,
+      "sourceHeight": 3264,
+      "modifications": [
+        "Original source artwork; downloaded thumbnail where available. No AI generation or manual reconstruction."
+      ],
+      "fileSha256": "a11065edde9d4457688ee2acd0a30afa5c4be799b14d18ee491bbbd44d7be776",
+      "bytes": 29213,
+      "width": 330,
+      "height": 219
+    },
+    "rial": {
+      "constructorId": "rial",
+      "name": "Rial",
+      "url": "/media/teams-history/rial.gif",
+      "imageKind": "logo",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Rial_racing_logo.gif",
+      "identitySourceUrl": "https://en.wikipedia.org/wiki/Rial_Racing",
+      "fileName": "Rial racing logo.gif",
+      "remoteUrl": "https://thumb.wikimedia.org/wikipedia/en/thumb/d/d5/Rial_racing_logo.gif/330px-Rial_racing_logo.gif?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "date": null,
+      "dateRaw": null,
+      "dateMeaning": "来源记录的文件/拍摄日期；不是车队成立日或标志首用日。",
+      "era": {
+        "constructorFrom": 1988,
+        "constructorTo": 1989,
+        "note": "1988–1989年Rial Racing历史车队标志。",
+        "markFirstUse": null,
+        "markLastUse": null
+      },
+      "caption": "1988–1989年Rial Racing历史车队标志。",
+      "sourceCaption": "",
+      "creator": "Unknown author / rights holder not identified on source metadata",
+      "licenseName": "Fair use",
+      "licenseUrl": null,
+      "license": "来源文件页标注：Fair use；底层品牌与商标权利保留，仅作历史档案的小尺寸身份识别。",
+      "rights": {
+        "fileLicenseAsReported": "Fair use",
+        "fileLicenseUrl": null,
+        "underlyingMarkRights": "品牌标识版权及商标仍归各权利人；摄影者上传许可不等于对底层商标授权。",
+        "permissionScope": "small editorial historical identification; no endorsement asserted",
+        "sourceCredit": "http://rial-racing.de/rial_racing/images/downloads/logos/gif/rial_racing_logo_blau.gif",
+        "copyrightedAsReported": "True",
+        "categoriesAsReported": "All non-free logos|All non-free media|Files with no machine-readable author|Files with no machine-readable description|Wikipedia non-free files with NFUR stated|Noindexed pages|Wikipedia non-free files with valid backlink|Wikipedia non-free files with NFUR stated (bot-assessed)|Completed non-free use rationale logo transclusions"
+      },
+      "rightsStatus": "source-license-and-reserved-trademark",
+      "creditLine": "Unknown author / rights holder not identified on source metadata · Rial racing logo.gif · Fair use",
+      "attribution": "Unknown author / rights holder not identified on source metadata",
+      "attributionRequired": true,
+      "displayAllowed": true,
+      "displayPolicy": "small-historical-identification-with-credit",
+      "accessed": "2026-10-18",
+      "displayReviewed": "2026-10-18",
+      "sourceWidth": 484,
+      "sourceHeight": 206,
+      "modifications": [
+        "Original source artwork; downloaded thumbnail where available. No AI generation or manual reconstruction."
+      ],
+      "fileSha256": "577f02f1a101ce62e1aaacba3860e1567e352b82b16b2bbe49fc6e5348f46079",
+      "bytes": 5970,
+      "width": 330,
+      "height": 140
+    },
+    "scarab": {
+      "constructorId": "scarab",
+      "name": "Scarab",
+      "url": "/media/teams-history/scarab.jpg",
+      "imageKind": "badge",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Scarab_badge.jpg",
+      "identitySourceUrl": "https://en.wikipedia.org/wiki/Scarab_%28constructor%29",
+      "fileName": "Scarab badge.jpg",
+      "remoteUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Scarab_badge.jpg/330px-Scarab_badge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "date": "2018-09-07",
+      "dateRaw": "2018-09-07 09:14:44",
+      "dateMeaning": "来源记录的文件/拍摄日期；不是车队成立日或标志首用日。",
+      "era": {
+        "constructorFrom": 1960,
+        "constructorTo": 1960,
+        "note": "Lance Reventlow的Scarab赛车制造商实物徽标，2018年拍摄。",
+        "markFirstUse": null,
+        "markLastUse": null
+      },
+      "caption": "Lance Reventlow的Scarab赛车制造商实物徽标，2018年拍摄。",
+      "sourceCaption": "The badge of the racing car constructor Scarab, owned by Lance Reventlow.",
+      "creator": "In Vitrio",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "license": "来源文件页标注：CC BY-SA 4.0；底层品牌与商标权利保留，仅作历史档案的小尺寸身份识别。",
+      "rights": {
+        "fileLicenseAsReported": "CC BY-SA 4.0",
+        "fileLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "underlyingMarkRights": "品牌标识版权及商标仍归各权利人；摄影者上传许可不等于对底层商标授权。",
+        "permissionScope": "small editorial historical identification; no endorsement asserted",
+        "sourceCredit": "Own work",
+        "copyrightedAsReported": "True",
+        "categoriesAsReported": "Motor racing|Self-published work|Racing cars of the United States"
+      },
+      "rightsStatus": "source-license-and-reserved-trademark",
+      "creditLine": "In Vitrio · Scarab badge.jpg · CC BY-SA 4.0",
+      "attribution": "In Vitrio",
+      "attributionRequired": true,
+      "displayAllowed": true,
+      "displayPolicy": "small-historical-identification-with-credit",
+      "accessed": "2026-10-18",
+      "displayReviewed": "2026-10-18",
+      "sourceWidth": 2662,
+      "sourceHeight": 1997,
+      "modifications": [
+        "Original source artwork; downloaded thumbnail where available. No AI generation or manual reconstruction."
+      ],
+      "fileSha256": "e1a5352eee60afaad592f17c33b8aef09146de80af6f5ba7668f3a61c0081f64",
+      "bytes": 12438,
+      "width": 330,
+      "height": 248
+    },
+    "shadow": {
+      "constructorId": "shadow",
+      "name": "Shadow",
+      "url": "/media/teams-history/shadow.png",
+      "imageKind": "logo",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:UOP_Shadow_logo.png",
+      "identitySourceUrl": "https://en.wikipedia.org/wiki/Shadow_Racing_Cars",
+      "fileName": "UOP Shadow logo.png",
+      "remoteUrl": "https://upload.wikimedia.org/wikipedia/en/c/c4/UOP_Shadow_logo.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "date": null,
+      "dateRaw": null,
+      "dateMeaning": "来源记录的文件/拍摄日期；不是车队成立日或标志首用日。",
+      "era": {
+        "constructorFrom": 1973,
+        "constructorTo": 1980,
+        "note": "UOP赞助时期Shadow标志；保留组合品牌和底层版权。",
+        "markFirstUse": null,
+        "markLastUse": null
+      },
+      "caption": "UOP赞助时期Shadow标志；保留组合品牌和底层版权。",
+      "sourceCaption": "",
+      "creator": "Unknown author / rights holder not identified on source metadata",
+      "licenseName": "Fair use",
+      "licenseUrl": null,
+      "license": "来源文件页标注：Fair use；底层品牌与商标权利保留，仅作历史档案的小尺寸身份识别。",
+      "rights": {
+        "fileLicenseAsReported": "Fair use",
+        "fileLicenseUrl": null,
+        "underlyingMarkRights": "品牌标识版权及商标仍归各权利人；摄影者上传许可不等于对底层商标授权。",
+        "permissionScope": "small editorial historical identification; no endorsement asserted",
+        "sourceCredit": "Shadow Racing Cars logo",
+        "copyrightedAsReported": "True",
+        "categoriesAsReported": "All non-free logos|All non-free media|Files with no machine-readable author|Files with no machine-readable description|Wikipedia non-free files with NFUR stated|Noindexed pages|Wikipedia non-free files with valid backlink|Completed non-free use rationale logo transclusions"
+      },
+      "rightsStatus": "source-license-and-reserved-trademark",
+      "creditLine": "Unknown author / rights holder not identified on source metadata · UOP Shadow logo.png · Fair use",
+      "attribution": "Unknown author / rights holder not identified on source metadata",
+      "attributionRequired": true,
+      "displayAllowed": true,
+      "displayPolicy": "small-historical-identification-with-credit",
+      "accessed": "2026-10-18",
+      "displayReviewed": "2026-10-18",
+      "sourceWidth": 152,
+      "sourceHeight": 117,
+      "modifications": [
+        "Original source artwork; downloaded thumbnail where available. No AI generation or manual reconstruction."
+      ],
+      "fileSha256": "c7bfc7e8afc1300af21b2df92d16a2730e8e3e6ce2a3fd371607ef083222e29e",
+      "bytes": 5885,
+      "width": 152,
+      "height": 117
+    },
+    "simtek": {
+      "constructorId": "simtek",
+      "name": "Simtek",
+      "url": "/media/teams-history/simtek.svg",
+      "imageKind": "logo",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Simtek_logo.svg",
+      "identitySourceUrl": "https://en.wikipedia.org/wiki/Simtek",
+      "fileName": "Simtek logo.svg",
+      "remoteUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Simtek_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "date": "2007-10-01",
+      "dateRaw": "2007-10-01",
+      "dateMeaning": "来源记录的文件/拍摄日期；不是车队成立日或标志首用日。",
+      "era": {
+        "constructorFrom": 1994,
+        "constructorTo": 1995,
+        "note": "1994–1995年Simtek历史F1车队标志。",
+        "markFirstUse": null,
+        "markLastUse": null
+      },
+      "caption": "1994–1995年Simtek历史F1车队标志。",
+      "sourceCaption": "logo Team MTV Simtek Ford",
+      "creator": "This W3C-unspecified vector image was created with Inkscape by Lispir , dg and Masur as substantive assistance) .",
+      "licenseName": "Public domain",
+      "licenseUrl": null,
+      "license": "来源文件页标注：Public domain；底层品牌与商标权利保留，仅作历史档案的小尺寸身份识别。",
+      "rights": {
+        "fileLicenseAsReported": "Public domain",
+        "fileLicenseUrl": null,
+        "underlyingMarkRights": "品牌标识版权及商标仍归各权利人；摄影者上传许可不等于对底层商标授权。",
+        "permissionScope": "small editorial historical identification; no endorsement asserted",
+        "sourceCredit": "Dane merytoryczne w grafice: MTV Logo.svg FordFiestaLogo.jpg Ratzenberger.jpg Evolution of Car Logos - Neatorama",
+        "copyrightedAsReported": "False",
+        "categoriesAsReported": "Simtek|With trademark|PD shape|PD textlogo|With insignia|Unspec SVG created with Inkscape|SVG text logos|Unspec New SVG created with Inkscape|Unchecked SVG validity"
+      },
+      "rightsStatus": "source-license-and-reserved-trademark",
+      "creditLine": "This W3C-unspecified vector image was created with Inkscape by Lispir , dg and Masur as substantive assistance) . · Simtek logo.svg · Public domain",
+      "attribution": "This W3C-unspecified vector image was created with Inkscape by Lispir , dg and Masur as substantive assistance) .",
+      "attributionRequired": true,
+      "displayAllowed": true,
+      "displayPolicy": "small-historical-identification-with-credit",
+      "accessed": "2026-10-18",
+      "displayReviewed": "2026-10-18",
+      "sourceWidth": 760,
+      "sourceHeight": 1075,
+      "modifications": [
+        "Original source artwork; downloaded thumbnail where available. No AI generation or manual reconstruction."
+      ],
+      "fileSha256": "72f47799e3378c40041245c64cd9349b82ec49ae40ccbdd56a5f31f4c9afd714",
+      "bytes": 103128,
+      "width": 760,
+      "height": 1075
+    },
+    "spirit": {
+      "constructorId": "spirit",
+      "name": "Spirit",
+      "url": "/media/teams-history/spirit.jpg",
+      "imageKind": "period-car-photo",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spirit_101_at_Silverstone_Classic_2011_(1).jpg",
+      "identitySourceUrl": "https://en.wikipedia.org/wiki/Spirit_Racing",
+      "fileName": "Spirit 101 at Silverstone Classic 2011 (1).jpg",
+      "remoteUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Spirit_101_at_Silverstone_Classic_2011_%281%29.jpg/330px-Spirit_101_at_Silverstone_Classic_2011_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "date": "2011-07-22",
+      "dateRaw": "2011-07-22 12:04",
+      "dateMeaning": "来源记录的文件/拍摄日期；不是车队成立日或标志首用日。",
+      "era": {
+        "constructorFrom": 1983,
+        "constructorTo": 1985,
+        "note": "Spirit 101历史赛车，2011年Silverstone Classic照片；不是队徽。",
+        "markFirstUse": null,
+        "markLastUse": null
+      },
+      "caption": "Spirit 101历史赛车，2011年Silverstone Classic照片；不是队徽。",
+      "sourceCaption": "Silverstone Classic 2011",
+      "creator": "David Merrett from Daventry, England",
+      "licenseName": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "license": "来源文件页标注：CC BY 2.0；底层品牌与商标权利保留，仅作历史档案的小尺寸身份识别。",
+      "rights": {
+        "fileLicenseAsReported": "CC BY 2.0",
+        "fileLicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "underlyingMarkRights": "品牌标识版权及商标仍归各权利人；摄影者上传许可不等于对底层商标授权。",
+        "permissionScope": "small editorial historical identification; no endorsement asserted",
+        "sourceCredit": "1984 Spirit 101 Uploaded by Sporti",
+        "copyrightedAsReported": "True",
+        "categoriesAsReported": "Taken with Pentax K-r|Spirit 101|Flickr images reviewed by File Upload Bot (Magnus Manske)|Number 81 on racing cars|Photographs by David Merrett|2011 Silverstone Classic race meeting"
+      },
+      "rightsStatus": "source-license-and-reserved-trademark",
+      "creditLine": "David Merrett from Daventry, England · Spirit 101 at Silverstone Classic 2011 (1).jpg · CC BY 2.0",
+      "attribution": "David Merrett from Daventry, England",
+      "attributionRequired": true,
+      "displayAllowed": true,
+      "displayPolicy": "small-historical-identification-with-credit",
+      "accessed": "2026-10-18",
+      "displayReviewed": "2026-10-18",
+      "sourceWidth": 2144,
+      "sourceHeight": 1424,
+      "modifications": [
+        "Original source artwork; downloaded thumbnail where available. No AI generation or manual reconstruction."
+      ],
+      "fileSha256": "3d088302a81a0a56ce2c40e66b2f1e5296f2ae72c3ee2ff1cb747c84d9154fb9",
+      "bytes": 27831,
+      "width": 330,
+      "height": 219
+    },
+    "stewart": {
+      "constructorId": "stewart",
+      "name": "Stewart",
+      "url": "/media/teams-history/stewart.png",
+      "imageKind": "logo",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Stewart_logo.png",
+      "identitySourceUrl": "https://en.wikipedia.org/wiki/Stewart_Grand_Prix",
+      "fileName": "Stewart logo.png",
+      "remoteUrl": "https://upload.wikimedia.org/wikipedia/en/0/00/Stewart_logo.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "date": null,
+      "dateRaw": null,
+      "dateMeaning": "来源记录的文件/拍摄日期；不是车队成立日或标志首用日。",
+      "era": {
+        "constructorFrom": 1997,
+        "constructorTo": 1999,
+        "note": "1997–1999年Stewart Grand Prix历史标志；不是Jaguar或Red Bull继承队标志。",
+        "markFirstUse": null,
+        "markLastUse": null
+      },
+      "caption": "1997–1999年Stewart Grand Prix历史标志；不是Jaguar或Red Bull继承队标志。",
+      "sourceCaption": "",
+      "creator": "Unknown author / rights holder not identified on source metadata",
+      "licenseName": "Fair use",
+      "licenseUrl": null,
+      "license": "来源文件页标注：Fair use；底层品牌与商标权利保留，仅作历史档案的小尺寸身份识别。",
+      "rights": {
+        "fileLicenseAsReported": "Fair use",
+        "fileLicenseUrl": null,
+        "underlyingMarkRights": "品牌标识版权及商标仍归各权利人；摄影者上传许可不等于对底层商标授权。",
+        "permissionScope": "small editorial historical identification; no endorsement asserted",
+        "sourceCredit": "Downloaded from www.statsf1.com and used under fair use as a logo.",
+        "copyrightedAsReported": "True",
+        "categoriesAsReported": "Formula One logos|All non-free logos|All non-free media|Files with no machine-readable author|Files with no machine-readable description|Wikipedia non-free files with NFUR stated|Noindexed pages|Wikipedia non-free files with valid backlink|Completed non-free use rationale logo transclusions"
+      },
+      "rightsStatus": "source-license-and-reserved-trademark",
+      "creditLine": "Unknown author / rights holder not identified on source metadata · Stewart logo.png · Fair use",
+      "attribution": "Unknown author / rights holder not identified on source metadata",
+      "attributionRequired": true,
+      "displayAllowed": true,
+      "displayPolicy": "small-historical-identification-with-credit",
+      "accessed": "2026-10-18",
+      "displayReviewed": "2026-10-18",
+      "sourceWidth": 172,
+      "sourceHeight": 61,
+      "modifications": [
+        "Original source artwork; downloaded thumbnail where available. No AI generation or manual reconstruction."
+      ],
+      "fileSha256": "bc1fdaccbc77e3a589df3db8a0e50716a4b2b4182c3132c9e7445d61892519ea",
+      "bytes": 4673,
+      "width": 172,
+      "height": 61
+    },
+    "surtees": {
+      "constructorId": "surtees",
+      "name": "Surtees",
+      "url": "/media/teams-history/surtees.png",
+      "imageKind": "logo",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:SurteesLogo.svg",
+      "identitySourceUrl": "https://en.wikipedia.org/wiki/Surtees_Racing_Organisation",
+      "fileName": "SurteesLogo.svg",
+      "remoteUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/SurteesLogo.svg/330px-SurteesLogo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "date": "2009-07-21",
+      "dateRaw": "2009-07-21",
+      "dateMeaning": "来源记录的文件/拍摄日期；不是车队成立日或标志首用日。",
+      "era": {
+        "constructorFrom": 1970,
+        "constructorTo": 1978,
+        "note": "Surtees Racing Organisation历史标志。",
+        "markFirstUse": null,
+        "markLastUse": null
+      },
+      "caption": "Surtees Racing Organisation历史标志。",
+      "sourceCaption": "Logo des ehemaligen Formel-1-Teams Surtees",
+      "creator": "Surtees",
+      "licenseName": "Public domain",
+      "licenseUrl": null,
+      "license": "来源文件页标注：Public domain；底层品牌与商标权利保留，仅作历史档案的小尺寸身份识别。",
+      "rights": {
+        "fileLicenseAsReported": "Public domain",
+        "fileLicenseUrl": null,
+        "underlyingMarkRights": "品牌标识版权及商标仍归各权利人；摄影者上传许可不等于对底层商标授权。",
+        "permissionScope": "small editorial historical identification; no endorsement asserted",
+        "sourceCredit": "eigene Zeichnung mit Inkscape von byggxx ™",
+        "copyrightedAsReported": "False",
+        "categoriesAsReported": "With trademark|Unidentified logos|PD textlogo|SVG text logos"
+      },
+      "rightsStatus": "source-license-and-reserved-trademark",
+      "creditLine": "Surtees · SurteesLogo.svg · Public domain",
+      "attribution": "Surtees",
+      "attributionRequired": true,
+      "displayAllowed": true,
+      "displayPolicy": "small-historical-identification-with-credit",
+      "accessed": "2026-10-18",
+      "displayReviewed": "2026-10-18",
+      "sourceWidth": 571,
+      "sourceHeight": 97,
+      "modifications": [
+        "Original source artwork; downloaded thumbnail where available. No AI generation or manual reconstruction."
+      ],
+      "fileSha256": "fdb2bff4b15fea05ab31c967f7ab74470e13a069fabe19b9fb005f70b646950e",
+      "bytes": 7476,
+      "width": 330,
+      "height": 57
+    },
+    "talbot-lago": {
+      "constructorId": "talbot-lago",
+      "name": "Talbot-Lago",
+      "url": "/media/teams-history/talbot-lago.jpg",
+      "imageKind": "badge",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1951_Talbot-Lago_-_logo_and_hood_ornament-15951952656_(cropped).jpg",
+      "identitySourceUrl": "https://en.wikipedia.org/wiki/Talbot-Lago",
+      "fileName": "1951 Talbot-Lago - logo and hood ornament-15951952656 (cropped).jpg",
+      "remoteUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/1951_Talbot-Lago_-_logo_and_hood_ornament-15951952656_%28cropped%29.jpg/330px-1951_Talbot-Lago_-_logo_and_hood_ornament-15951952656_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "date": "2014",
+      "dateRaw": "1 November 2014, 14:06:37",
+      "dateMeaning": "来源记录的文件/拍摄日期；不是车队成立日或标志首用日。",
+      "era": {
+        "constructorFrom": 1950,
+        "constructorTo": 1951,
+        "note": "1951年Talbot-Lago实车徽标/车头饰物照片；不是现代Talbot品牌。",
+        "markFirstUse": null,
+        "markLastUse": null
+      },
+      "caption": "1951年Talbot-Lago实车徽标/车头饰物照片；不是现代Talbot品牌。",
+      "sourceCaption": "1951 Talbot-Lago T26 Tupelo Automobile Museum Tupelo, Mississippi",
+      "creator": "CapCase",
+      "licenseName": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "license": "来源文件页标注：CC BY 2.0；底层品牌与商标权利保留，仅作历史档案的小尺寸身份识别。",
+      "rights": {
+        "fileLicenseAsReported": "CC BY 2.0",
+        "fileLicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "underlyingMarkRights": "品牌标识版权及商标仍归各权利人；摄影者上传许可不等于对底层商标授权。",
+        "permissionScope": "small editorial historical identification; no endorsement asserted",
+        "sourceCredit": "https://www.flickr.com/photos/7467877@N07/15951952656/",
+        "copyrightedAsReported": "True",
+        "categoriesAsReported": "Hood ornaments|Extracted images|Flickr images reviewed by trusted users|Purple and white vehicles|1950s automobiles in the Tupelo Automobile Museum|Files from James Case Flickr stream|Talbot-Lago logos|Talbot-Lago T26 Record Veth & Zoon cabriolet 1950 (chassis 101 058)"
+      },
+      "rightsStatus": "source-license-and-reserved-trademark",
+      "creditLine": "CapCase · 1951 Talbot-Lago - logo and hood ornament-15951952656 (cropped).jpg · CC BY 2.0",
+      "attribution": "CapCase",
+      "attributionRequired": true,
+      "displayAllowed": true,
+      "displayPolicy": "small-historical-identification-with-credit",
+      "accessed": "2026-10-18",
+      "displayReviewed": "2026-10-18",
+      "sourceWidth": 436,
+      "sourceHeight": 450,
+      "modifications": [
+        "Original source artwork; downloaded thumbnail where available. No AI generation or manual reconstruction."
+      ],
+      "fileSha256": "e92e1f70da0145e0139218093a5d6ed1d183281114e4b84c4ae8761b23e8119e",
+      "bytes": 39377,
+      "width": 330,
+      "height": 341
+    },
+    "toleman": {
+      "constructorId": "toleman",
+      "name": "Toleman",
+      "url": "/media/teams-history/toleman.jpg",
+      "imageKind": "badge",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toleman_badge,_Race_Retro_Stoneleigh_2018.jpg",
+      "identitySourceUrl": "https://en.wikipedia.org/wiki/Toleman",
+      "fileName": "Toleman badge, Race Retro Stoneleigh 2018.jpg",
+      "remoteUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Toleman_badge%2C_Race_Retro_Stoneleigh_2018.jpg/330px-Toleman_badge%2C_Race_Retro_Stoneleigh_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "date": "2018-02-25",
+      "dateRaw": "2018-02-25 09:55:05",
+      "dateMeaning": "来源记录的文件/拍摄日期；不是车队成立日或标志首用日。",
+      "era": {
+        "constructorFrom": 1981,
+        "constructorTo": 1985,
+        "note": "Toleman实物徽标，2018年Race Retro拍摄；摄影日期不是队标创立日期。",
+        "markFirstUse": null,
+        "markLastUse": null
+      },
+      "caption": "Toleman实物徽标，2018年Race Retro拍摄；摄影日期不是队标创立日期。",
+      "sourceCaption": "Toleman badge as o the TG280 Formula 2 car, Race Retro Stoneleigh 2018",
+      "creator": "In Vitrio",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "license": "来源文件页标注：CC BY-SA 4.0；底层品牌与商标权利保留，仅作历史档案的小尺寸身份识别。",
+      "rights": {
+        "fileLicenseAsReported": "CC BY-SA 4.0",
+        "fileLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "underlyingMarkRights": "品牌标识版权及商标仍归各权利人；摄影者上传许可不等于对底层商标授权。",
+        "permissionScope": "small editorial historical identification; no endorsement asserted",
+        "sourceCredit": "Own work",
+        "copyrightedAsReported": "True",
+        "categoriesAsReported": "Self-published work|Toleman racing cars|Car badges"
+      },
+      "rightsStatus": "source-license-and-reserved-trademark",
+      "creditLine": "In Vitrio · Toleman badge, Race Retro Stoneleigh 2018.jpg · CC BY-SA 4.0",
+      "attribution": "In Vitrio",
+      "attributionRequired": true,
+      "displayAllowed": true,
+      "displayPolicy": "small-historical-identification-with-credit",
+      "accessed": "2026-10-18",
+      "displayReviewed": "2026-10-18",
+      "sourceWidth": 2937,
+      "sourceHeight": 715,
+      "modifications": [
+        "Original source artwork; downloaded thumbnail where available. No AI generation or manual reconstruction."
+      ],
+      "fileSha256": "4bf03be849d9bce77282cf2ecaf6ed0b107e8f5e36d20cc0b09d694ba7dde9a6",
+      "bytes": 7300,
+      "width": 330,
+      "height": 80
+    },
+    "tyrrell": {
+      "constructorId": "tyrrell",
+      "name": "Tyrrell",
+      "url": "/media/teams-history/tyrrell.svg",
+      "imageKind": "logo",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tyrrell.svg",
+      "identitySourceUrl": "https://en.wikipedia.org/wiki/Tyrrell_Racing",
+      "fileName": "Tyrrell.svg",
+      "remoteUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Tyrrell.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "date": "2008",
+      "dateRaw": "3 October 2008 (original upload date) SVG: 8 February 2022",
+      "dateMeaning": "来源记录的文件/拍摄日期；不是车队成立日或标志首用日。",
+      "era": {
+        "constructorFrom": 1970,
+        "constructorTo": 1998,
+        "note": "历史Tyrrell Racing识别标志；精确首次使用年份未核定。",
+        "markFirstUse": null,
+        "markLastUse": null
+      },
+      "caption": "历史Tyrrell Racing识别标志；精确首次使用年份未核定。",
+      "sourceCaption": "Tyrrell Racing logo.",
+      "creator": "Original: Unknown Author SVG: DraftSaturn15",
+      "licenseName": "Public domain",
+      "licenseUrl": null,
+      "license": "来源文件页标注：Public domain；底层品牌与商标权利保留，仅作历史档案的小尺寸身份识别。",
+      "rights": {
+        "fileLicenseAsReported": "Public domain",
+        "fileLicenseUrl": null,
+        "underlyingMarkRights": "品牌标识版权及商标仍归各权利人；摄影者上传许可不等于对底层商标授权。",
+        "permissionScope": "small editorial historical identification; no endorsement asserted",
+        "sourceCredit": "Own work based on: Tyrrell.png",
+        "copyrightedAsReported": "False",
+        "categoriesAsReported": "With trademark|Tyrrell Racing|PD textlogo|Bitmap version available|SVG created with Inkscape:Important|SVG text logos|Formula One constructor logos|Valid SVG created with Inkscape:Emblems|SVG blue text logos"
+      },
+      "rightsStatus": "source-license-and-reserved-trademark",
+      "creditLine": "Original: Unknown Author SVG: DraftSaturn15 · Tyrrell.svg · Public domain",
+      "attribution": "Original: Unknown Author SVG: DraftSaturn15",
+      "attributionRequired": true,
+      "displayAllowed": true,
+      "displayPolicy": "small-historical-identification-with-credit",
+      "accessed": "2026-10-18",
+      "displayReviewed": "2026-10-18",
+      "sourceWidth": 391,
+      "sourceHeight": 102,
+      "modifications": [
+        "Original source artwork; downloaded thumbnail where available. No AI generation or manual reconstruction."
+      ],
+      "fileSha256": "dab3f190abd21f4359194dbadb78c7f709569a782e8e89fd27bc9584a594a881",
+      "bytes": 7618,
+      "width": 391,
+      "height": 102
+    },
+    "vanwall": {
+      "constructorId": "vanwall",
+      "name": "Vanwall",
+      "url": "/media/teams-history/vanwall.jpg",
+      "imageKind": "logo",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Vanwall_logo.jpg",
+      "identitySourceUrl": "https://en.wikipedia.org/wiki/Vanwall",
+      "fileName": "Vanwall logo.jpg",
+      "remoteUrl": "https://thumb.wikimedia.org/wikipedia/en/thumb/5/58/Vanwall_logo.jpg/330px-Vanwall_logo.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "date": null,
+      "dateRaw": null,
+      "dateMeaning": "来源记录的文件/拍摄日期；不是车队成立日或标志首用日。",
+      "era": {
+        "constructorFrom": 1954,
+        "constructorTo": 1960,
+        "note": "历史Vanwall条目识别标志；不绑定2020年代复兴赛车。",
+        "markFirstUse": null,
+        "markLastUse": null
+      },
+      "caption": "历史Vanwall条目识别标志；不绑定2020年代复兴赛车。",
+      "sourceCaption": "",
+      "creator": "Unknown author / rights holder not identified on source metadata",
+      "licenseName": "Fair use",
+      "licenseUrl": null,
+      "license": "来源文件页标注：Fair use；底层品牌与商标权利保留，仅作历史档案的小尺寸身份识别。",
+      "rights": {
+        "fileLicenseAsReported": "Fair use",
+        "fileLicenseUrl": null,
+        "underlyingMarkRights": "品牌标识版权及商标仍归各权利人；摄影者上传许可不等于对底层商标授权。",
+        "permissionScope": "small editorial historical identification; no endorsement asserted",
+        "sourceCredit": "The logo is from the following website: http://www.vanwallcars.com/",
+        "copyrightedAsReported": "True",
+        "categoriesAsReported": "All non-free logos|All non-free media|Files with no machine-readable author|Files with no machine-readable description|Wikipedia non-free files with NFUR stated|Noindexed pages|Wikipedia non-free files with valid backlink|Possibly free images|Completed non-free use rationale logo transclusions"
+      },
+      "rightsStatus": "source-license-and-reserved-trademark",
+      "creditLine": "Unknown author / rights holder not identified on source metadata · Vanwall logo.jpg · Fair use",
+      "attribution": "Unknown author / rights holder not identified on source metadata",
+      "attributionRequired": true,
+      "displayAllowed": true,
+      "displayPolicy": "small-historical-identification-with-credit",
+      "accessed": "2026-10-18",
+      "displayReviewed": "2026-10-18",
+      "sourceWidth": 467,
+      "sourceHeight": 214,
+      "modifications": [
+        "Original source artwork; downloaded thumbnail where available. No AI generation or manual reconstruction."
+      ],
+      "fileSha256": "fe1dc78787a215f8d808f8d54f96c66de1ad2116731b9799e1ed6f5d059fc270",
+      "bytes": 6524,
+      "width": 330,
+      "height": 151
+    },
+    "wolf": {
+      "constructorId": "wolf",
+      "name": "Wolf",
+      "url": "/media/teams-history/wolf.png",
+      "imageKind": "logo",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:WalterWolfRacing.png",
+      "identitySourceUrl": "https://en.wikipedia.org/wiki/Walter_Wolf_Racing",
+      "fileName": "WalterWolfRacing.png",
+      "remoteUrl": "https://upload.wikimedia.org/wikipedia/en/0/03/WalterWolfRacing.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "date": null,
+      "dateRaw": null,
+      "dateMeaning": "来源记录的文件/拍摄日期；不是车队成立日或标志首用日。",
+      "era": {
+        "constructorFrom": 1977,
+        "constructorTo": 1979,
+        "note": "Walter Wolf Racing历史标志；区别1976年Wolf-Williams实体。",
+        "markFirstUse": null,
+        "markLastUse": null
+      },
+      "caption": "Walter Wolf Racing历史标志；区别1976年Wolf-Williams实体。",
+      "sourceCaption": "",
+      "creator": "Unknown author / rights holder not identified on source metadata",
+      "licenseName": "Fair use",
+      "licenseUrl": null,
+      "license": "来源文件页标注：Fair use；底层品牌与商标权利保留，仅作历史档案的小尺寸身份识别。",
+      "rights": {
+        "fileLicenseAsReported": "Fair use",
+        "fileLicenseUrl": null,
+        "underlyingMarkRights": "品牌标识版权及商标仍归各权利人；摄影者上传许可不等于对底层商标授权。",
+        "permissionScope": "small editorial historical identification; no endorsement asserted",
+        "sourceCredit": "",
+        "copyrightedAsReported": "True",
+        "categoriesAsReported": "All non-free logos|All non-free media|Files with no machine-readable author|Files with no machine-readable description|Files with no machine-readable source|Wikipedia non-free files with NFUR stated|Noindexed pages"
+      },
+      "rightsStatus": "source-license-and-reserved-trademark",
+      "creditLine": "Unknown author / rights holder not identified on source metadata · WalterWolfRacing.png · Fair use",
+      "attribution": "Unknown author / rights holder not identified on source metadata",
+      "attributionRequired": true,
+      "displayAllowed": true,
+      "displayPolicy": "small-historical-identification-with-credit",
+      "accessed": "2026-10-18",
+      "displayReviewed": "2026-10-18",
+      "sourceWidth": 80,
+      "sourceHeight": 57,
+      "modifications": [
+        "Original source artwork; downloaded thumbnail where available. No AI generation or manual reconstruction."
+      ],
+      "fileSha256": "f84c9505ea6ebeda7b11be55c00a0fe586c03935a39296a59f18e174220a7d58",
+      "bytes": 2213,
+      "width": 80,
+      "height": 57
+    },
+    "zakspeed": {
+      "constructorId": "zakspeed",
+      "name": "Zakspeed",
+      "url": "/media/teams-history/zakspeed.png",
+      "imageKind": "logo",
+      "sourceUrl": "https://en.wikipedia.org/wiki/File:Zakspeed_logo.png",
+      "identitySourceUrl": "https://en.wikipedia.org/wiki/Zakspeed",
+      "fileName": "Zakspeed logo.png",
+      "remoteUrl": "https://upload.wikimedia.org/wikipedia/en/e/ed/Zakspeed_logo.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "date": null,
+      "dateRaw": null,
+      "dateMeaning": "来源记录的文件/拍摄日期；不是车队成立日或标志首用日。",
+      "era": {
+        "constructorFrom": 1985,
+        "constructorTo": 1989,
+        "note": "Zakspeed历史识别标志；精确首用年份未核定。",
+        "markFirstUse": null,
+        "markLastUse": null
+      },
+      "caption": "Zakspeed历史识别标志；精确首用年份未核定。",
+      "sourceCaption": "",
+      "creator": "Unknown author / rights holder not identified on source metadata",
+      "licenseName": "Fair use",
+      "licenseUrl": null,
+      "license": "来源文件页标注：Fair use；底层品牌与商标权利保留，仅作历史档案的小尺寸身份识别。",
+      "rights": {
+        "fileLicenseAsReported": "Fair use",
+        "fileLicenseUrl": null,
+        "underlyingMarkRights": "品牌标识版权及商标仍归各权利人；摄影者上传许可不等于对底层商标授权。",
+        "permissionScope": "small editorial historical identification; no endorsement asserted",
+        "sourceCredit": "Taken from http://www.statsf1.com/ and used under fair use conditions as a logo.",
+        "copyrightedAsReported": "True",
+        "categoriesAsReported": "Formula One logos|All non-free logos|All non-free media|Files with no machine-readable author|Files with no machine-readable description|Wikipedia non-free files with NFUR stated|Noindexed pages|Wikipedia non-free files with valid backlink|Completed non-free use rationale logo transclusions"
+      },
+      "rightsStatus": "source-license-and-reserved-trademark",
+      "creditLine": "Unknown author / rights holder not identified on source metadata · Zakspeed logo.png · Fair use",
+      "attribution": "Unknown author / rights holder not identified on source metadata",
+      "attributionRequired": true,
+      "displayAllowed": true,
+      "displayPolicy": "small-historical-identification-with-credit",
+      "accessed": "2026-10-18",
+      "displayReviewed": "2026-10-18",
+      "sourceWidth": 172,
+      "sourceHeight": 60,
+      "modifications": [
+        "Original source artwork; downloaded thumbnail where available. No AI generation or manual reconstruction."
+      ],
+      "fileSha256": "7d47074e5e89aa54b9ef31dd9e511c65e559aa00140e052c009d2274a02e63c3",
+      "bytes": 1894,
+      "width": 172,
+      "height": 60
+    }
+  },
+  "sources": [
+    {
+      "id": "historical-mark-afm",
+      "title": "AFM badge.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:AFM_badge.jpg",
+      "publisher": "Wikimedia / credited source",
+      "accessed": "2026-10-18"
+    },
+    {
+      "id": "historical-mark-ags",
+      "title": "Automobiles Gonfaronnaises Sportives (France) 1986-1981.png",
+      "url": "https://commons.wikimedia.org/wiki/File:Automobiles_Gonfaronnaises_Sportives_(France)_1986-1981.png",
+      "publisher": "Wikimedia / credited source",
+      "accessed": "2026-10-18"
+    },
+    {
+      "id": "historical-mark-alta",
+      "title": "Alta badge.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Alta_badge.jpg",
+      "publisher": "Wikimedia / credited source",
+      "accessed": "2026-10-18"
+    },
+    {
+      "id": "historical-mark-andrea-moda",
+      "title": "Andrea moda.png",
+      "url": "https://en.wikipedia.org/wiki/File:Andrea_moda.png",
+      "publisher": "Wikimedia / credited source",
+      "accessed": "2026-10-18"
+    },
+    {
+      "id": "historical-mark-arrows",
+      "title": "Arrows Grand Prix logo.png",
+      "url": "https://commons.wikimedia.org/wiki/File:Arrows_Grand_Prix_logo.png",
+      "publisher": "Wikimedia / credited source",
+      "accessed": "2026-10-18"
+    },
+    {
+      "id": "historical-mark-ats",
+      "title": "ATS Formula One.png",
+      "url": "https://en.wikipedia.org/wiki/File:ATS_Formula_One.png",
+      "publisher": "Wikimedia / credited source",
+      "accessed": "2026-10-18"
+    },
+    {
+      "id": "historical-mark-ats-wheels",
+      "title": "ATS logo.gif",
+      "url": "https://commons.wikimedia.org/wiki/File:ATS_logo.gif",
+      "publisher": "Wikimedia / credited source",
+      "accessed": "2026-10-18"
+    },
+    {
+      "id": "historical-mark-brabham",
+      "title": "Repco Brabham logo, 1963 BT6.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Repco_Brabham_logo,_1963_BT6.jpg",
+      "publisher": "Wikimedia / credited source",
+      "accessed": "2026-10-18"
+    },
+    {
+      "id": "historical-mark-brm",
+      "title": "BritishRacingMotorsLogo.png",
+      "url": "https://en.wikipedia.org/wiki/File:BritishRacingMotorsLogo.png",
+      "publisher": "Wikimedia / credited source",
+      "accessed": "2026-10-18"
+    },
+    {
+      "id": "historical-mark-coloni",
+      "title": "Coloni 1989.jpg",
+      "url": "https://en.wikipedia.org/wiki/File:Coloni_1989.jpg",
+      "publisher": "Wikimedia / credited source",
+      "accessed": "2026-10-18"
+    },
+    {
+      "id": "historical-mark-connaught",
+      "title": "Connaught badge.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Connaught_badge.jpg",
+      "publisher": "Wikimedia / credited source",
+      "accessed": "2026-10-18"
+    },
+    {
+      "id": "historical-mark-cooper",
+      "title": "Cooper car company.png",
+      "url": "https://commons.wikimedia.org/wiki/File:Cooper_car_company.png",
+      "publisher": "Wikimedia / credited source",
+      "accessed": "2026-10-18"
+    },
+    {
+      "id": "historical-mark-dallara",
+      "title": "Dallara 191 front-right 2010 Pavilion Pit Stop.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Dallara_191_front-right_2010_Pavilion_Pit_Stop.jpg",
+      "publisher": "Wikimedia / credited source",
+      "accessed": "2026-10-18"
+    },
+    {
+      "id": "historical-mark-eagle",
+      "title": "Anglo American Racers logo.svg",
+      "url": "https://en.wikipedia.org/wiki/File:Anglo_American_Racers_logo.svg",
+      "publisher": "Wikimedia / credited source",
+      "accessed": "2026-10-18"
+    },
+    {
+      "id": "historical-mark-ensign",
+      "title": "Ensign team logo from the N180, Silverstone Classic, 2017.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Ensign_team_logo_from_the_N180,_Silverstone_Classic,_2017.jpg",
+      "publisher": "Wikimedia / credited source",
+      "accessed": "2026-10-18"
+    },
+    {
+      "id": "historical-mark-eurobrun",
+      "title": "EurobrunER189 RaceHistoryOnTrack HH2011.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:EurobrunER189_RaceHistoryOnTrack_HH2011.jpg",
+      "publisher": "Wikimedia / credited source",
+      "accessed": "2026-10-18"
+    },
+    {
+      "id": "historical-mark-fittipaldi",
+      "title": "Copersucar FD04 1976.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Copersucar_FD04_1976.jpg",
+      "publisher": "Wikimedia / credited source",
+      "accessed": "2026-10-18"
+    },
+    {
+      "id": "historical-mark-fondmetal",
+      "title": "1992 Andrea Chiesa Fondmetal.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:1992_Andrea_Chiesa_Fondmetal.jpg",
+      "publisher": "Wikimedia / credited source",
+      "accessed": "2026-10-18"
+    },
+    {
+      "id": "historical-mark-footwork",
+      "title": "Footwork logo.png",
+      "url": "https://en.wikipedia.org/wiki/File:Footwork_logo.png",
+      "publisher": "Wikimedia / credited source",
+      "accessed": "2026-10-18"
+    },
+    {
+      "id": "historical-mark-forti",
+      "title": "Forti logo.png",
+      "url": "https://en.wikipedia.org/wiki/File:Forti_logo.png",
+      "publisher": "Wikimedia / credited source",
+      "accessed": "2026-10-18"
+    },
+    {
+      "id": "historical-mark-gordini",
+      "title": "Gordini Type 16 (1952), Paris Motor Show 2018, IMG 0321.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Gordini_Type_16_(1952),_Paris_Motor_Show_2018,_IMG_0321.jpg",
+      "publisher": "Wikimedia / credited source",
+      "accessed": "2026-10-18"
+    },
+    {
+      "id": "historical-mark-hesketh",
+      "title": "Hesketh \"teddy bear\" logo used in 1974 and 1975.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Hesketh_%22teddy_bear%22_logo_used_in_1974_and_1975.jpg",
+      "publisher": "Wikimedia / credited source",
+      "accessed": "2026-10-18"
+    },
+    {
+      "id": "historical-mark-hwm",
+      "title": "HWM badge, Shelsey Walsh 2025.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:HWM_badge,_Shelsey_Walsh_2025.jpg",
+      "publisher": "Wikimedia / credited source",
+      "accessed": "2026-10-18"
+    },
+    {
+      "id": "historical-mark-kojima",
+      "title": "Kojima Engineering (Japan) 1976-1977.png",
+      "url": "https://commons.wikimedia.org/wiki/File:Kojima_Engineering_(Japan)_1976-1977.png",
+      "publisher": "Wikimedia / credited source",
+      "accessed": "2026-10-18"
+    },
+    {
+      "id": "historical-mark-kurtis-kraft",
+      "title": "Kurtis Kraft car badge.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Kurtis_Kraft_car_badge.jpg",
+      "publisher": "Wikimedia / credited source",
+      "accessed": "2026-10-18"
+    },
+    {
+      "id": "historical-mark-larrousse",
+      "title": "Larrousse logo.png",
+      "url": "https://en.wikipedia.org/wiki/File:Larrousse_logo.png",
+      "publisher": "Wikimedia / credited source",
+      "accessed": "2026-10-18"
+    },
+    {
+      "id": "historical-mark-life",
+      "title": "Life Engines Logo (from Vector).png",
+      "url": "https://commons.wikimedia.org/wiki/File:Life_Engines_Logo_(from_Vector).png",
+      "publisher": "Wikimedia / credited source",
+      "accessed": "2026-10-18"
+    },
+    {
+      "id": "historical-mark-ligier",
+      "title": "Ligier JS11 2008 Goodwood.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Ligier_JS11_2008_Goodwood.jpg",
+      "publisher": "Wikimedia / credited source",
+      "accessed": "2026-10-18"
+    },
+    {
+      "id": "historical-mark-lola",
+      "title": "F1Lola1997.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:F1Lola1997.jpg",
+      "publisher": "Wikimedia / credited source",
+      "accessed": "2026-10-18"
+    },
+    {
+      "id": "historical-mark-lotus",
+      "title": "TeamLotus.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:TeamLotus.jpg",
+      "publisher": "Wikimedia / credited source",
+      "accessed": "2026-10-18"
+    },
+    {
+      "id": "historical-mark-march",
+      "title": "March Engineering.png",
+      "url": "https://en.wikipedia.org/wiki/File:March_Engineering.png",
+      "publisher": "Wikimedia / credited source",
+      "accessed": "2026-10-18"
+    },
+    {
+      "id": "historical-mark-matra",
+      "title": "Matra sports logo.svg",
+      "url": "https://commons.wikimedia.org/wiki/File:Matra_sports_logo.svg",
+      "publisher": "Wikimedia / credited source",
+      "accessed": "2026-10-18"
+    },
+    {
+      "id": "historical-mark-onyx",
+      "title": "Onyx-Monteverdi ORE1B-1.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Onyx-Monteverdi_ORE1B-1.jpg",
+      "publisher": "Wikimedia / credited source",
+      "accessed": "2026-10-18"
+    },
+    {
+      "id": "historical-mark-osella",
+      "title": "Osella.svg",
+      "url": "https://commons.wikimedia.org/wiki/File:Osella.svg",
+      "publisher": "Wikimedia / credited source",
+      "accessed": "2026-10-18"
+    },
+    {
+      "id": "historical-mark-pacific",
+      "title": "Pacific Racing logo.png",
+      "url": "https://en.wikipedia.org/wiki/File:Pacific_Racing_logo.png",
+      "publisher": "Wikimedia / credited source",
+      "accessed": "2026-10-18"
+    },
+    {
+      "id": "historical-mark-penske",
+      "title": "John Watson Penske 55.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:John_Watson_Penske_55.jpg",
+      "publisher": "Wikimedia / credited source",
+      "accessed": "2026-10-18"
+    },
+    {
+      "id": "historical-mark-ram",
+      "title": "RAM 01.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:RAM_01.jpg",
+      "publisher": "Wikimedia / credited source",
+      "accessed": "2026-10-18"
+    },
+    {
+      "id": "historical-mark-rial",
+      "title": "Rial racing logo.gif",
+      "url": "https://en.wikipedia.org/wiki/File:Rial_racing_logo.gif",
+      "publisher": "Wikimedia / credited source",
+      "accessed": "2026-10-18"
+    },
+    {
+      "id": "historical-mark-scarab",
+      "title": "Scarab badge.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Scarab_badge.jpg",
+      "publisher": "Wikimedia / credited source",
+      "accessed": "2026-10-18"
+    },
+    {
+      "id": "historical-mark-shadow",
+      "title": "UOP Shadow logo.png",
+      "url": "https://en.wikipedia.org/wiki/File:UOP_Shadow_logo.png",
+      "publisher": "Wikimedia / credited source",
+      "accessed": "2026-10-18"
+    },
+    {
+      "id": "historical-mark-simtek",
+      "title": "Simtek logo.svg",
+      "url": "https://commons.wikimedia.org/wiki/File:Simtek_logo.svg",
+      "publisher": "Wikimedia / credited source",
+      "accessed": "2026-10-18"
+    },
+    {
+      "id": "historical-mark-spirit",
+      "title": "Spirit 101 at Silverstone Classic 2011 (1).jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Spirit_101_at_Silverstone_Classic_2011_(1).jpg",
+      "publisher": "Wikimedia / credited source",
+      "accessed": "2026-10-18"
+    },
+    {
+      "id": "historical-mark-stewart",
+      "title": "Stewart logo.png",
+      "url": "https://en.wikipedia.org/wiki/File:Stewart_logo.png",
+      "publisher": "Wikimedia / credited source",
+      "accessed": "2026-10-18"
+    },
+    {
+      "id": "historical-mark-talbot-lago",
+      "title": "1951 Talbot-Lago - logo and hood ornament-15951952656 (cropped).jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:1951_Talbot-Lago_-_logo_and_hood_ornament-15951952656_(cropped).jpg",
+      "publisher": "Wikimedia / credited source",
+      "accessed": "2026-10-18"
+    },
+    {
+      "id": "historical-mark-toleman",
+      "title": "Toleman badge, Race Retro Stoneleigh 2018.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Toleman_badge,_Race_Retro_Stoneleigh_2018.jpg",
+      "publisher": "Wikimedia / credited source",
+      "accessed": "2026-10-18"
+    },
+    {
+      "id": "historical-mark-tyrrell",
+      "title": "Tyrrell.svg",
+      "url": "https://commons.wikimedia.org/wiki/File:Tyrrell.svg",
+      "publisher": "Wikimedia / credited source",
+      "accessed": "2026-10-18"
+    },
+    {
+      "id": "historical-mark-vanwall",
+      "title": "Vanwall logo.jpg",
+      "url": "https://en.wikipedia.org/wiki/File:Vanwall_logo.jpg",
+      "publisher": "Wikimedia / credited source",
+      "accessed": "2026-10-18"
+    },
+    {
+      "id": "historical-mark-wolf",
+      "title": "WalterWolfRacing.png",
+      "url": "https://en.wikipedia.org/wiki/File:WalterWolfRacing.png",
+      "publisher": "Wikimedia / credited source",
+      "accessed": "2026-10-18"
+    },
+    {
+      "id": "historical-mark-zakspeed",
+      "title": "Zakspeed logo.png",
+      "url": "https://en.wikipedia.org/wiki/File:Zakspeed_logo.png",
+      "publisher": "Wikimedia / credited source",
+      "accessed": "2026-10-18"
+    },
+    {
+      "id": "historical-mark-surtees",
+      "title": "SurteesLogo.svg",
+      "url": "https://commons.wikimedia.org/wiki/File:SurteesLogo.svg",
+      "publisher": "Wikimedia / credited source",
+      "accessed": "2026-10-18"
+    }
+  ],
+  "gaps": [
+    {
+      "id": "adams",
+      "name": "Adams",
+      "years": [
+        1950
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "alfa-special",
+      "name": "Alfa Special",
+      "years": [
+        1963,
+        1965
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "amon",
+      "name": "Amon",
+      "years": [
+        1974
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "apollon",
+      "name": "Apollon",
+      "years": [
+        1977
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "arzani-volpini",
+      "name": "Arzani-Volpini",
+      "years": [
+        1955
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "aston-butterworth",
+      "name": "Aston Butterworth",
+      "years": [
+        1952
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "balsa",
+      "name": "Balsa",
+      "years": [
+        1952
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "behra-porsche",
+      "name": "Behra-Porsche",
+      "years": [
+        1959,
+        1960
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "bellasi",
+      "name": "Bellasi",
+      "years": [
+        1970,
+        1971
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "bmw",
+      "name": "BMW",
+      "years": [
+        1969
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "boro",
+      "name": "Boro",
+      "years": [
+        1976,
+        1977
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "bromme",
+      "name": "Bromme",
+      "years": [
+        1951,
+        1952,
+        1953,
+        1954
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "brp",
+      "name": "BRP",
+      "years": [
+        1963,
+        1964
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "bugatti",
+      "name": "Bugatti",
+      "years": [
+        1956
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "christensen",
+      "name": "Christensen",
+      "years": [
+        1959,
+        1960
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "cisitalia",
+      "name": "Cisitalia",
+      "years": [
+        1952
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "connew",
+      "name": "Connew",
+      "years": [
+        1972
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "de-tomaso",
+      "name": "De Tomaso",
+      "years": [
+        1961,
+        1962,
+        1963,
+        1970
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "deidt",
+      "name": "Deidt",
+      "years": [
+        1950,
+        1951,
+        1952
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "del-roy",
+      "name": "Del Roy",
+      "years": [
+        1953
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "derrington-francis",
+      "name": "Derrington-Francis",
+      "years": [
+        1964
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "dunn",
+      "name": "Dunn",
+      "years": [
+        1957,
+        1958,
+        1959
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "eifelland",
+      "name": "Eifelland",
+      "years": [
+        1972
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "elder",
+      "name": "Elder",
+      "years": [
+        1959
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "emeryson",
+      "name": "Emeryson",
+      "years": [
+        1956,
+        1961,
+        1962
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "emw",
+      "name": "EMW",
+      "years": [
+        1953
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "enb",
+      "name": "ENB",
+      "years": [
+        1962
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "epperly",
+      "name": "Epperly",
+      "years": [
+        1955,
+        1957,
+        1958,
+        1959,
+        1960
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "era",
+      "name": "ERA",
+      "years": [
+        1950,
+        1951,
+        1952
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "ewing",
+      "name": "Ewing",
+      "years": [
+        1950,
+        1960
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "ferguson",
+      "name": "Ferguson",
+      "years": [
+        1961
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "frank-williams-racing-cars",
+      "name": "Frank Williams Racing Cars",
+      "years": [
+        1975
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "frazer-nash",
+      "name": "Frazer-Nash",
+      "years": [
+        1952
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "fry",
+      "name": "Fry",
+      "years": [
+        1959
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "gilby",
+      "name": "Gilby",
+      "years": [
+        1961,
+        1962,
+        1963
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "greifzu",
+      "name": "Greifzu",
+      "years": [
+        1953
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "hall",
+      "name": "Hall",
+      "years": [
+        1951
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "heck",
+      "name": "Heck",
+      "years": [
+        1952,
+        1953
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "hill",
+      "name": "Hill",
+      "years": [
+        1975
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "iso-marlboro",
+      "name": "Iso-Marlboro",
+      "years": [
+        1973,
+        1974
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "jbw",
+      "name": "JBW",
+      "years": [
+        1959,
+        1960,
+        1961
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "kauhsen",
+      "name": "Kauhsen",
+      "years": [
+        1979
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "klenk",
+      "name": "Klenk",
+      "years": [
+        1954
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "krakau",
+      "name": "Krakau",
+      "years": [
+        1952
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "kuzma",
+      "name": "Kuzma",
+      "years": [
+        1951,
+        1952,
+        1953,
+        1954,
+        1955,
+        1956,
+        1957,
+        1958,
+        1959,
+        1960
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "lancia",
+      "name": "Lancia",
+      "years": [
+        1954,
+        1955
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "langley",
+      "name": "Langley",
+      "years": [
+        1950
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "lds",
+      "name": "LDS",
+      "years": [
+        1962,
+        1963,
+        1965,
+        1967,
+        1968
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "lec",
+      "name": "LEC",
+      "years": [
+        1977
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "lesovsky",
+      "name": "Lesovsky",
+      "years": [
+        1950,
+        1951,
+        1952,
+        1953,
+        1956,
+        1957,
+        1958,
+        1959,
+        1960
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "leyton-house",
+      "name": "Leyton House",
+      "years": [
+        1990,
+        1991
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "lyncar",
+      "name": "Lyncar",
+      "years": [
+        1974,
+        1975
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "maki",
+      "name": "Maki",
+      "years": [
+        1974,
+        1975,
+        1976
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "marchese",
+      "name": "Marchese",
+      "years": [
+        1950,
+        1951
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "martini",
+      "name": "Martini",
+      "years": [
+        1978
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "maserati",
+      "name": "Maserati",
+      "years": [
+        1950,
+        1951,
+        1952,
+        1953,
+        1954,
+        1955,
+        1956,
+        1957,
+        1958,
+        1959,
+        1960
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "mcguire",
+      "name": "McGuire",
+      "years": [
+        1977
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "merzario",
+      "name": "Merzario",
+      "years": [
+        1978,
+        1979
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "meskowski",
+      "name": "Meskowski",
+      "years": [
+        1960
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "modena",
+      "name": "Modena",
+      "years": [
+        1991
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "moore",
+      "name": "Moore",
+      "years": [
+        1950,
+        1951,
+        1959
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "nacke",
+      "name": "Nacke",
+      "years": [
+        1952
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "nichels",
+      "name": "Nichels",
+      "years": [
+        1950,
+        1954
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "olson",
+      "name": "Olson",
+      "years": [
+        1950
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "osca",
+      "name": "O.S.C.A.",
+      "years": [
+        1951,
+        1952,
+        1953,
+        1958
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "pankratz",
+      "name": "Pankratz",
+      "years": [
+        1954,
+        1955
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "parnelli",
+      "name": "Parnelli",
+      "years": [
+        1974,
+        1975,
+        1976
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "pawl",
+      "name": "Pawl",
+      "years": [
+        1951,
+        1954,
+        1955
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "phillips",
+      "name": "Phillips",
+      "years": [
+        1954,
+        1955,
+        1956,
+        1957,
+        1958,
+        1959,
+        1960
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "politoys",
+      "name": "Politoys",
+      "years": [
+        1972
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "porsche",
+      "name": "Porsche",
+      "years": [
+        1957,
+        1958,
+        1959,
+        1960,
+        1961,
+        1962,
+        1963,
+        1964
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "protos",
+      "name": "Protos",
+      "years": [
+        1967
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "rae",
+      "name": "Rae",
+      "years": [
+        1950
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "rebaque",
+      "name": "Rebaque",
+      "years": [
+        1979
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "reif",
+      "name": "Reif",
+      "years": [
+        1952
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "schroeder",
+      "name": "Schroeder",
+      "years": [
+        1951,
+        1953,
+        1954,
+        1955
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "scirocco",
+      "name": "Scirocco",
+      "years": [
+        1963,
+        1964
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "shannon",
+      "name": "Shannon",
+      "years": [
+        1966
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "sherman",
+      "name": "Sherman",
+      "years": [
+        1951,
+        1952
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "simca-gordini",
+      "name": "Simca-Gordini",
+      "years": [
+        1950,
+        1951,
+        1952,
+        1953
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "snowberger",
+      "name": "Snowberger",
+      "years": [
+        1950
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "stebro",
+      "name": "Stebro",
+      "years": [
+        1963
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "stevens",
+      "name": "Stevens",
+      "years": [
+        1950,
+        1952,
+        1953,
+        1954,
+        1955,
+        1956
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "sutton",
+      "name": "Sutton",
+      "years": [
+        1959
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "tec-mec",
+      "name": "Tec-Mec",
+      "years": [
+        1959
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "tecno",
+      "name": "Tecno",
+      "years": [
+        1969,
+        1972,
+        1973
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "theodore",
+      "name": "Theodore",
+      "years": [
+        1978,
+        1981,
+        1982,
+        1983
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "token",
+      "name": "Token",
+      "years": [
+        1974
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "trevis",
+      "name": "Trevis",
+      "years": [
+        1951,
+        1952,
+        1955,
+        1960
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "trojan",
+      "name": "Trojan",
+      "years": [
+        1974
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "turner",
+      "name": "Turner",
+      "years": [
+        1953
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "venturi",
+      "name": "Venturi",
+      "years": [
+        1992
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "veritas",
+      "name": "Veritas",
+      "years": [
+        1951,
+        1952,
+        1953
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "watson",
+      "name": "Watson",
+      "years": [
+        1950,
+        1951,
+        1952,
+        1953,
+        1956,
+        1957,
+        1958,
+        1959,
+        1960
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "wetteroth",
+      "name": "Wetteroth",
+      "years": [
+        1950
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    },
+    {
+      "id": "wolf-williams",
+      "name": "Wolf-Williams",
+      "years": [
+        1976
+      ],
+      "status": "not-yet-verified",
+      "reason": "尚未核实可绑定本实体的真实历史标志/车徽/时期赛车图；不表示该队没有正式标志。",
+      "candidateSourceUrl": null
+    }
+  ],
+  "coverage": {
+    "asOf": "2026-10-18",
+    "expectedHistorical": 145,
+    "networkErrors": [],
+    "status": "partial-verified-media",
+    "availableHistorical": 49,
+    "availableTotal": 50,
+    "remainingHistorical": 96,
+    "extraIds": [
+      "arrows"
+    ],
+    "countsByImageKind": {
+      "logo": 27,
+      "badge": 11,
+      "period-car-photo": 12
+    },
+    "policy": "历史构造商身份按固定F1DB ID绑定；不以继承队现用队标代替；赛车照片与徽标分开标注。"
+  }
+}

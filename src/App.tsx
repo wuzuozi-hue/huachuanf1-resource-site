@@ -1,0 +1,36 @@
+import {SharePage} from './SharePage';
+import {useEffect,useMemo,useState,type ReactNode} from 'react';
+import {ArrowRight,ArrowUpRight,BookOpen,CalendarDays,ChevronRight,Clock3,Database,Flag,Layers3,Menu,Search,ShieldCheck,Users,Waypoints} from 'lucide-react';
+import {Loading,Tag,useResource} from './components';
+import {circuitZh,driverZh,teamZh,type IndexData,type Row} from './model';
+import {href,readRoute,type Context} from './context';
+import Overview from './Overview';
+import DesignReference from './DesignReference';
+import {Seasons,Entities,Pitstops} from './StatsPages';
+import {Rules,History,Sources,SearchPage} from './ResearchPages';
+const nav=[{id:'overview',label:'档案总览',en:'OVERVIEW',icon:Layers3},{id:'seasons',label:'赛季与比赛',en:'SEASONS',icon:CalendarDays},{id:'drivers',label:'车手档案',en:'DRIVERS',icon:Users},{id:'constructors',label:'车队档案',en:'CONSTRUCTORS',icon:Flag},{id:'circuits',label:'赛道图鉴',en:'CIRCUITS',icon:Waypoints},{id:'rules',label:'规则演变',en:'REGULATIONS',icon:BookOpen},{id:'history',label:'历史与时刻',en:'STORIES',icon:Clock3},{id:'pitstops',label:'进站数据',en:'PIT STOPS',icon:Clock3},{id:'sources',label:'来源与下载',en:'SOURCES',icon:Database}];
+
+export default function App(){
+ const {data:index,error}=useResource<IndexData>('/data/index.json');
+ const {data:editorial}=useResource('/data/editorial.json'),{data:history}=useResource('/data/history.json');
+ const {data:brandMedia}=useResource('/data/brand-media.json'),{data:translations}=useResource('/data/translations.json');
+ const [current,setCurrent]=useState(readRoute),[mobile,setMobile]=useState(false),[search,setSearch]=useState(''),[searchOpen,setSearchOpen]=useState(false);
+ useEffect(()=>{const fn=()=>{setCurrent(readRoute());setMobile(false);};window.addEventListener('hashchange',fn);return()=>window.removeEventListener('hashchange',fn);},[]);
+ const entityId=current.params.get('id'),raceId=current.params.get('race'),seasonYear=current.page==='seasons'?current.params.get('year')||'2026':null;
+ // Tabs and filters update the URL without leaving the current document.
+ useEffect(()=>{window.scrollTo({top:0,left:0,behavior:'instant'});},[current.page,entityId,raceId,seasonYear]);
+ const sources=useMemo(()=>[{id:'f1db',title:`F1DB v${index?.meta.version||''} · 原始数据与发行说明`,publisher:'F1DB',url:`https://github.com/f1db/f1db/releases/tag/v${index?.meta.version||''}`,license:'CC BY 4.0',accessed:index?.meta.verifiedAt} as Row,...(editorial?.sources||[]),...(history?.sources||[]),...(brandMedia?.sources||[]),...(translations?.sources||[])].filter((s,i,a)=>a.findIndex(t=>t.id===s.id)===i),[index,editorial,history,brandMedia,translations]);
+ if(!index)return <div className="initial-loading"><div className="brand-large-f1"><img src="/media/brand/f1-official.svg" alt="F1标志"/><span>F1 Formula 1</span></div><Loading error={error}/></div>;
+ const name=(type:string,id:string)=>{const entities=type==='drivers'?index.drivers:type==='constructors'?index.constructors:index.circuits;const e=entities.find(e=>e.id===id);const translated=translations?.[type]?.[id];return (type==='drivers'?driverZh[id]:type==='constructors'?teamZh[id]:undefined)||(typeof translated==='string'?translated:translated?.zh)||(type==='circuits'?circuitZh[id]:undefined)||e?.zh||e?.name||id||'—';};
+ const link=(type:string,id:string,label?:ReactNode)=>id?<a className="entity-link" href={href(type,{id})}>{label||name(type,id)}</a>:<span>—</span>;
+ const ctx:Context={index,editorial:editorial||{},history:history||{},brandMedia:brandMedia||{},translations:translations||{},sources,name,link,current};
+ const hits=search.trim()?(['drivers','constructors','circuits'] as const).flatMap(type=>index[type].filter(e=>(e.name+' '+e.id+' '+name(type,e.id)+' '+(translations?.[type]?.[e.id]?.aliases||[]).join(' ')).toLowerCase().includes(search.toLowerCase())).slice(0,5).map(e=>({type,e}))):[];
+ const section=nav.find(n=>n.id===current.page)?.label||'档案检索';
+ const title=entityId&&['drivers','constructors','circuits'].includes(current.page)?name(current.page,entityId)+' · '+section:seasonYear?seasonYear+' 赛季'+(raceId?' · 分站赛果':''):section;
+ return <div className="app-shell">
+ <aside className={'sidebar '+(mobile?'mobile-open':'')}><a href="#/overview" className="brand"><img className="f1-brand-mark" src="/media/brand/f1-official.svg" alt="F1标志"/><span>F1 FORMULA 1<small>一级方程式历史档案</small></span></a><div className="sidebar-range"><span className="live-dot"/>1906 — 2026<span>非商业独立研究</span></div><nav aria-label="主导航">{nav.map(n=><a key={n.id} href={href(n.id)} className={current.page===n.id?'active':''}><n.icon size={17}/><span>{n.label}<small>{n.en}</small></span>{current.page===n.id&&<ChevronRight size={14}/>}</a>)}</nav><div className="sidebar-bottom"><span className="tiny-label">ARCHIVE EDITION 001</span><p>速度成为历史。<br/>历史需要证据。</p><a href="#/sources"><ShieldCheck size={14}/>来源、口径与覆盖说明<ArrowUpRight size={12}/></a></div></aside>
+ {mobile&&<button className="mobile-shade" onClick={()=>setMobile(false)} aria-label="关闭导航"/>}
+ <div className="main-shell"><header className="topbar"><div className="breadcrumb"><button className="mobile-menu icon-button" onClick={()=>setMobile(!mobile)} aria-label="打开导航"><Menu size={20}/></button><span>THE GRAND PRIX INDEX</span><ChevronRight size={12}/><b>{nav.find(n=>n.id===current.page)?.label||(current.page==='design-reference'?'视觉方案参考':'档案检索')}</b></div><div className="global-search"><Search size={15}/><input aria-label="搜索车手、车队或赛道" placeholder="搜索车手、车队、赛道…" value={search} onFocus={()=>setSearchOpen(true)} onChange={e=>{setSearch(e.target.value);setSearchOpen(true);}} onKeyDown={e=>{if(e.key==='Escape')setSearchOpen(false);if(e.key==='Enter'){location.hash=href('search',{q:search});setSearchOpen(false);}}}/><kbd>↵</kbd>{searchOpen&&search&&<div className="search-popover">{hits.length?hits.map(({type,e})=><a key={type+e.id} href={href(type,{id:e.id})} onClick={()=>{setSearchOpen(false);setSearch('');}}><span>{name(type,e.id)}<small>{e.name}</small></span><Tag>{type==='drivers'?'车手':type==='constructors'?'车队':'赛道'}</Tag></a>):<p>没有匹配的实体，按回车搜索专题。</p>}<button onClick={()=>{location.hash=href('search',{q:search});setSearchOpen(false);}}>搜索全部档案<ArrowRight size={14}/></button></div>}</div><span className="topbar-date">资料截点 <b>{index.meta.cutoff}</b></span><SharePage title={title}/></header>
+ <main onClick={()=>searchOpen&&setSearchOpen(false)}>{current.page==='design-reference'?<DesignReference {...ctx}/>:current.page==='overview'?<Overview {...ctx}/>:current.page==='seasons'?<Seasons {...ctx}/>:['drivers','constructors','circuits'].includes(current.page)?<Entities {...ctx}/>:current.page==='rules'?<Rules {...ctx}/>:current.page==='history'?<History {...ctx}/>:current.page==='pitstops'?<Pitstops {...ctx}/>:current.page==='sources'?<Sources {...ctx}/>:<SearchPage {...ctx}/>}</main>
+ <footer><div><span className="footer-brand">F1 FORMULA 1</span><span>独立历史研究 · 非商业资料网站</span></div><p>赛果截至 {index.meta.cutoff} {index.meta.latestEvent?.shortNameZh} · 本站核验 {index.meta.verifiedAt} · 历史核验基准 {index.meta.historicalAuditBaseline}{editorial?.researchUpdatedAt&&<> · 专题更新 {editorial.researchUpdatedAt}</>}<br/>本站与 Formula 1、FIA 及各车队无隶属关系。数据及图片按各自许可使用。</p><a href="#/sources">查看来源与版本<ArrowUpRight size={13}/></a></footer></div></div>;
+}

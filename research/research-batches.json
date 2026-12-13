@@ -1,0 +1,53 @@
+{
+  "batches": [
+    {
+      "path": "research/batches/2026-10-23-finances.json",
+      "batchId": "2026-10-23-finances",
+      "sha256": "ce4f2bae588abe5c0e52d6423c86c65778ed6444be2485f5b9f64d3643d93024",
+      "reviewedAt": "2026-10-23",
+      "reviewMethod": "实体及来源关联校验；原始来源研究与编辑复核；非全套深档完成认证"
+    },
+    {
+      "path": "research/batches/2026-10-23-rules-pitstops.json",
+      "batchId": "2026-10-23-rules-pitstops",
+      "sha256": "f1a517c28da5ef4dd8fbe1b3b61735755fb3bebdb7a0ba232758bc9348ea7113",
+      "reviewedAt": "2026-10-23",
+      "reviewMethod": "实体及来源关联校验；原始来源研究与编辑复核；非全套深档完成认证"
+    },
+    {
+      "path": "research/batches/2026-10-23-drivers.json",
+      "batchId": "2026-10-23-driver-biographies",
+      "sha256": "a152d42ee224d02fa578eac8ee86bf5fc7318c0059d2f117a69b3aae12077d17",
+      "reviewedAt": "2026-10-23",
+      "reviewMethod": "实体及来源关联校验；原始来源研究与编辑复核；非全套深档完成认证"
+    },
+    {
+      "path": "research/batches/2026-10-23-teams.json",
+      "batchId": "2026-10-23-teams",
+      "sha256": "4de9f5a3d9d9f276c7eea3edad0e149fdf27938b1fb76890e2eb3e077e790d6e",
+      "reviewedAt": "2026-10-23",
+      "reviewMethod": "实体、来源、日期与数值口径校验；研究说明及编辑复核；摘要不等于完整深档"
+    },
+    {
+      "path": "research/batches/2026-10-23-more-drivers.json",
+      "batchId": "2026-10-23-more-driver-biographies",
+      "sha256": "85fccc824e44872c8b59178df0ac94edbf2eee37ee201e33b1dad3ee06bf047c",
+      "reviewedAt": "2026-10-23",
+      "reviewMethod": "实体、来源、日期与数值口径校验；研究说明及编辑复核；摘要不等于完整深档"
+    },
+    {
+      "path": "research/batches/2026-10-23-historic-drivers.json",
+      "batchId": "2026-10-23-historic-drivers",
+      "sha256": "e3ea75b3ab95e6d6750f328b32a3ecd7b4c619202fc105a91e140095098745be",
+      "reviewedAt": "2026-10-23",
+      "reviewMethod": "实体与来源引用核验；全部摘要编辑审阅及关键原始来源抽核；不认证完整深档完成"
+    },
+    {
+      "path": "research/batches/2026-10-23-remaining-teams.json",
+      "batchId": "2026-10-23-remaining-teams",
+      "sha256": "82874879c2c520c5150ab236c21728b13288594e42eb84f5df0b7cb425c5e5e6",
+      "reviewedAt": "2026-10-23",
+      "reviewMethod": "实体与来源引用核验；全部摘要编辑审阅及关键原始来源抽核；不认证完整深档完成"
+    }
+  ]
+}

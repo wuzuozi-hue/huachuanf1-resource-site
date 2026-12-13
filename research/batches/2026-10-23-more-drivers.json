@@ -1,0 +1,1384 @@
+{
+  "batchId": "2026-10-23-more-driver-biographies",
+  "verifiedAt": "2026-10-23",
+  "scopeNotes": [
+    "本批为有来源的摘要与选定事件，并非完成完整深档。",
+    "家庭source-reviewed只证明已列事实，不表示家庭财务或全部关系查全。",
+    "采用公开本人访谈、车队/厂商/赛事组织官方资料；温克尔霍克日期另用明确署名及页码的州历史研究。",
+    "所有事实发生于2026-10-11及以前；2026-10-23为查阅日期。",
+    "无法读取的登录后内容不转述。Ghinzani原始问答采用搜索返回公开正文，页面打开超时已在来源注明。",
+    "Martini网页出版日内部矛盾，未填具体日月；Sutil早年起步年龄说法略有差异，正文未写具体年龄。"
+  ],
+  "sources": [
+    {
+      "id": "drvm23-sutil-origin",
+      "title": "The First Time — with Sauber's Adrian Sutil",
+      "url": "https://www.formula1.com/en/latest/article/the-first-time-with-saubers-adrian-sutil.eblWrQ41tjamRPdwqLajR",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文",
+      "publishedAt": "2014-06-27",
+      "locator": "本人回忆童年、家人、首个F1席位；开始卡丁车年龄与另一次采访不完全一致，正文仅称少年时期"
+    },
+    {
+      "id": "drvm23-sutil-reserve",
+      "title": "Sutil joins Williams as 2015 reserve driver",
+      "url": "https://www.formula1.com/en/latest/article/sutil-joins-williams-as-2015-reserve-driver.niTqq1yiRFLpXdmkBbqmd.niTqq1yiRFLpXdmkBbqmd",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文",
+      "publishedAt": "2015-03-26"
+    },
+    {
+      "id": "drvm23-glock-return",
+      "title": "Another shot at success: 8 drivers who earned a second chance",
+      "url": "https://www.formula1.com/en/latest/article/another-shot-at-success-8-drivers-who-earned-a-second-chance-to-prove-their.13jdYvydfgcSougwgC6QAC.13jdYvydfgcSougwgC6QAC",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文",
+      "locator": "Timo Glock 小节"
+    },
+    {
+      "id": "drvm23-glock-bmw",
+      "title": "Interview with Timo Glock: I am really up for the DTM",
+      "url": "https://www.press.bmwgroup.com/global/article/detail/T0136604EN/interview-with-timo-glock%3A-%E2%80%9Ci-am-really-up-for-the-dtm-%E2%80%9D?language=en",
+      "publisher": "BMW Group",
+      "accessed": "2026-10-23",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文",
+      "publishedAt": "2013-01-25",
+      "locator": "本人说明父亲、BMW早年支持及资金限制；不把文中five years当作完整参赛赛季数"
+    },
+    {
+      "id": "drvm23-glock-btg",
+      "title": "BEYOND THE GRID: Timo Glock discusses his time in F1 and Brazil 2008",
+      "url": "https://www.formula1.com/en/latest/article/beyond-the-grid-timo-glock-discusses-his-time-in-f1-the-aftermath-of-brazil.GGBU7pHlzdC9L3oBl8NJB.GGBU7pHlzdC9L3oBl8NJB",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文",
+      "publishedAt": "2022-09-13"
+    },
+    {
+      "id": "drvm23-rosa-origin",
+      "title": "LIGHTS TO FLAG: Pedro de la Rosa on his late start in F1",
+      "url": "https://www.formula1.com/en/latest/article/lights-to-flag-pedro-le-la-rosa-on-his-late-start-in-f1-working-for-ron.5I8ItXjOMOHtMHdQk7K6IM.5I8ItXjOMOHtMHdQk7K6IM.5I8ItXjOMOHtMHdQk7K6IM",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文",
+      "publishedAt": "2023-09-10",
+      "locator": "仅使用公开开篇：16岁开始卡丁车、测试与正选交替；未读取登录后全文"
+    },
+    {
+      "id": "drvm23-rosa-podium",
+      "title": "In numbers: the 10 longest waits for a podium in F1 history",
+      "url": "https://www.formula1.com/en/latest/article/in-numbers-the-10-longest-waits-for-a-podium-in-f1-history.5JTHoqgRX5JnOYlYKE094F.5JTHoqgRX5JnOYlYKE094F",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文",
+      "locator": "Pedro de la Rosa 小节"
+    },
+    {
+      "id": "drvm23-rosa-ferrari",
+      "title": "Ferrari retain trio of testers for 2014",
+      "url": "https://www.formula1.com/en/latest/article/ferrari-retain-trio-of-testers-for-2014.6FgP4IPTMHwcfg3jaSnAXW.6FgP4IPTMHwcfg3jaSnAXW",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文",
+      "publishedAt": "2014-02-04"
+    },
+    {
+      "id": "drvm23-diniz-btg",
+      "title": "BEYOND THE GRID: Pedro Diniz talks fear, fiery escapes and partnering a world champion",
+      "url": "https://www.formula1.com/en/latest/article/beyond-the-grid-90s-racer-pedro-diniz-talks-fear-fiery-escapes-and.5FzeCuq6Wsxgsd3ifl9L8e",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文",
+      "publishedAt": "2021-12-01"
+    },
+    {
+      "id": "drvm23-diniz-prost",
+      "title": "Prost sees light at the end of the tunnel",
+      "url": "https://www.autosport.com/f1/news/prost-sees-light-at-the-end-of-the-tunnel-5012229/5012229/",
+      "publisher": "Autosport",
+      "accessed": "2026-10-23",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文",
+      "publishedAt": "2001-02-17",
+      "locator": "2001年原始采访及Diniz本人关于父亲协助交易的回答；不由零售集团体量推算车队注资"
+    },
+    {
+      "id": "drvm23-jos-origin",
+      "title": "Jos Verstappen on passion for motorsport: Started at a very young age",
+      "url": "https://news.verstappen.com/en/article/5657",
+      "publisher": "Verstappen.com",
+      "accessed": "2026-10-23",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文",
+      "publishedAt": "2024-11-18",
+      "locator": "本人回忆祖父废车场及家庭赛车活动"
+    },
+    {
+      "id": "drvm23-jos-f1",
+      "title": "Jos Verstappen on how his F1 career helped shape son Max's",
+      "url": "https://www.formula1.com/en/latest/article/jos-verstappen-on-how-his-f1-career-helped-shape-son-maxs.1VJnvnwxxKo8BrepUpNiHO",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文",
+      "publishedAt": "2019-09-18"
+    },
+    {
+      "id": "drvm23-jos-rally",
+      "title": "Jos on rallying: I have fun when I am leading the field",
+      "url": "https://news.verstappen.com/en/article/5558",
+      "publisher": "Verstappen.com",
+      "accessed": "2026-10-23",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文",
+      "publishedAt": "2024-08-17"
+    },
+    {
+      "id": "drvm23-one-win",
+      "title": "F1's one-win wonders — how many do you remember?",
+      "url": "https://www.formula1.com/en/latest/article/f1s-one-win-wonders-how-many-do-you-remember.ACFv9zfw3goSK4FrEDz28",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文",
+      "locator": "Jarno Trulli — Monaco 2004 小节"
+    },
+    {
+      "id": "drvm23-swap",
+      "title": "Swap shop — drivers who switched teams mid-season",
+      "url": "https://www.formula1.com/en/latest/article/swap-shop-drivers-who-switched-teams-mid-season.8P6knvtOApa0nhSjaGESv",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文",
+      "publishedAt": "2019-08-13",
+      "locator": "Giancarlo Fisichella、Jarno Trulli、JJ Lehto 小节；合计仅简述选定转队事实"
+    },
+    {
+      "id": "drvm23-fisi-origin",
+      "title": "Giancarlo Fisichella looks back on his F1 journey from Minardi to Ferrari",
+      "url": "https://www.formula1.com/en/latest/article/giancarlo-fisichella-looks-back-on-his-f1-journey-from-minardi-to-ferrari.2Uzc9EcgqR9xhYxLDGtnW6.2Uzc9EcgqR9xhYxLDGtnW6",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文",
+      "locator": "公开开篇及A chance with Minardi首段；未转述登录后的未读取内容"
+    },
+    {
+      "id": "drvm23-heidfeld-btg",
+      "title": "Listen to Nick Heidfeld discuss his fastest team mates and toughest rivals",
+      "url": "https://www.formula1.com/en/latest/article/listen-to-nick-heidfeld-discuss-his-fastest-team-mates-his-toughest-rivals.1Fe4UHoErpwj6LZDlELlU0.1Fe4UHoErpwj6LZDlELlU0",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文",
+      "publishedAt": "2020-04-22"
+    },
+    {
+      "id": "drvm23-heidfeld-team",
+      "title": "Kubica did not help himself with comments to press at BMW Sauber, says Heidfeld",
+      "url": "https://www.formula1.com/en/latest/article/kubica-didnt-help-himself-with-comments-to-press-at-bmw-sauber-says-heidfeld.2iI0HOGRXiiQN2sCz1XujK",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文",
+      "publishedAt": "2020-04-27",
+      "locator": "Heidfeld本人回顾；关于队内偏袒的说法必须标为当事人观点，非网站裁定"
+    },
+    {
+      "id": "drvm23-sato-origin",
+      "title": "Racing remains full commitment for Sato",
+      "url": "https://www.indycar.com/news/2015/07/7-29-sato-to-make-100th-indy-car-start",
+      "publisher": "INDYCAR",
+      "accessed": "2026-10-23",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文",
+      "publishedAt": "2015-07-29"
+    },
+    {
+      "id": "drvm23-sato-honda",
+      "title": "I have never washed the milk bottle since",
+      "url": "https://honda.racing/indy-car-series/post/ive-never-washed-the-milk-bottle-since",
+      "publisher": "Honda Racing",
+      "accessed": "2026-10-23",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文",
+      "publishedAt": "2023-05-25"
+    },
+    {
+      "id": "drvm23-lemans26",
+      "title": "All the ex-Formula 1 drivers taking part in the 2026 Le Mans 24 Hours",
+      "url": "https://www.formula1.com/en/latest/article/all-the-ex-formula-1-drivers-taking-part-in-the-2026-le-mans-24-hours.4bdBgNSoZhedPEpDoxXnIr.4bdBgNSoZhedPEpDoxXnIr",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文",
+      "publishedAt": "2026-06-12",
+      "locator": "Kamui Kobayashi及Robert Kubica小节；只取固定已发生经历，不将赛前名单当作最终成绩"
+    },
+    {
+      "id": "drvm23-kubica-family",
+      "title": "Hungarian GP: Thursday press conference",
+      "url": "https://au.motorsport.com/f1/news/hungarian-gp-thursday-press-conference-2006-08-04/1350680/",
+      "publisher": "Motorsport.com：FIA赛前记者会文字实录",
+      "accessed": "2026-10-23",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文",
+      "locator": "Robert Kubica本人回答父母决定于1998年送其赴意大利比赛；原网页标题日期与周四标记不一致，未补写发布日期"
+    },
+    {
+      "id": "drvm23-kubica-return",
+      "title": "Kubica and Williams to part company at the end of 2019",
+      "url": "https://www.formula1.com/en/latest/article/kubica-and-williams-to-part-company-at-the-end-of-2019.sP5AC5N65CUhxOkZ4BDcQ",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文",
+      "publishedAt": "2019-09-19",
+      "locator": "2019年告别Williams公告与F1回顾；不采用后来已被2021代打改变的职业终结猜测"
+    },
+    {
+      "id": "drvm23-warwick-btg",
+      "title": "Derek Warwick on bravery, tragedy and trying to punch Schumacher",
+      "url": "https://www.formula1.com/en/latest/article/derek-warwick-on-bravery-tragedy-and-trying-to-punch-schumacher.7eh4S9OBnBbnF4pdBddaGy",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文",
+      "publishedAt": "2019-07-17"
+    },
+    {
+      "id": "drvm23-warwick-driving",
+      "title": "Are today's F1 cars easier to drive than those from previous eras?",
+      "url": "https://www.formula1.com/en/latest/article/are-todays-f1-cars-easier-to-drive-than-those-from-previous-era.4x47lrnadCc7rS1SdZkH3z",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文",
+      "locator": "The physical challenge；Warwick直接采访对1980年代涡轮赛车的描述"
+    },
+    {
+      "id": "drvm23-daly-interview",
+      "title": "Derek Daly: I survived the hardest crash impact a driver had ever survived",
+      "url": "https://www.irishtimes.com/sport/2026/05/23/derek-daly-i-survived-the-hardest-crash-impact-a-driver-had-ever-survived/",
+      "publisher": "The Irish Times",
+      "accessed": "2026-10-23",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文",
+      "publishedAt": "2026-05-23",
+      "locator": "本人采访；只转述1978—1982与转赴美国经历，不采纳标题的绝对纪录断言"
+    },
+    {
+      "id": "drvm23-daly-family",
+      "title": "Conor Daly — Driver profile",
+      "url": "https://www.indycar.com/drivers/conor-daly",
+      "publisher": "INDYCAR",
+      "accessed": "2026-10-23",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文",
+      "locator": "second-generation racer / son of Derek Daly；不采用2027席位动态信息"
+    },
+    {
+      "id": "drvm23-caffi-family",
+      "title": "Falling In and Out of Formula One",
+      "url": "https://sportscardigest.com/falling-in-and-out-of-formula-one/",
+      "publisher": "Sports Car Digest：Alex Caffi本人第一人称回忆",
+      "accessed": "2026-10-23",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文",
+      "locator": "公开开篇：父亲和叔父爬山赛、父亲驾驶Porsche；未读取订阅后正文，页面无可见日月，日期待复核"
+    },
+    {
+      "id": "drvm23-caffi-results",
+      "title": "1989 Alex Caffi Driver Standings",
+      "url": "https://www.formula1.com/en/results/1989/drivers/ALECAF01/alex-caffi",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文",
+      "locator": "1989-05-07 Monaco第四、1989-06-18 Canada第六"
+    },
+    {
+      "id": "drvm23-gachot-btg",
+      "title": "PODCAST: Bertrand Gachot on the prison sentence that handed Michael Schumacher his F1 debut",
+      "url": "https://www.formula1.com/en/latest/article/podcast-bertrand-gachot-on-the-prison-sentence-that-handed-michael.7hKq7KRszrc0tRerS9BDq6",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文",
+      "publishedAt": "2021-08-25",
+      "locator": "本人访谈公开介绍；区分已报道服刑事实与本人回忆，不推断他人责任"
+    },
+    {
+      "id": "drvm23-lehto-mclaren",
+      "title": "J.J. Lehto — McLaren Heritage",
+      "url": "https://www.mclaren.com/racing/heritage/formula-1/drivers/jj-lehto/",
+      "publisher": "McLaren Racing",
+      "accessed": "2026-10-23",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文",
+      "locator": "本人原名及Keke Rosberg指导，1995 Le Mans；不采用带有评价性的strongest of three"
+    },
+    {
+      "id": "drvm23-modena-interview",
+      "title": "Stefano Modena interview",
+      "url": "https://www.oldracingcars.com/drivers/interview/Stefano-Modena/",
+      "publisher": "OldRacingCars.com：Richard Jenkins本人专访",
+      "accessed": "2026-10-23",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文",
+      "locator": "2019年采访；父亲、Onyx、1987澳大利亚首秀、1989/1991领奖台、Bridgestone工作"
+    },
+    {
+      "id": "drvm23-larini-alfa",
+      "title": "Alfa Romeo and DTM champion Nicola Larini back together at 1000 Miglia 2024",
+      "url": "https://www.media.stellantis.com/em-en/alfa-romeo/press/alfa-romeo-dtm-world-champion-nicola-larini-back-together-at-1000-miglia-2024",
+      "publisher": "Alfa Romeo / Stellantis",
+      "accessed": "2026-10-23",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文",
+      "publishedAt": "2024-06-05",
+      "locator": "1992意大利Superturismo及1993 DTM成绩；不把官方标题的World Champion理解为DTM具有FIA世界锦标赛级别"
+    },
+    {
+      "id": "drvm23-capelli-btg",
+      "title": "Remembering Paul Ricard's greatest underdog performance, with Ivan Capelli",
+      "url": "https://www.formula1.com/en/latest/article/listen-remembering-paul-ricards-greatest-underdog-performance-with-ivan.awaXWHyBRVscNzNH4rQTd.awaXWHyBRVscNzNH4rQTd",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文",
+      "publishedAt": "2021-06-16"
+    },
+    {
+      "id": "drvm23-martini-interview",
+      "title": "Tempered by experience: Pierluigi Martini",
+      "url": "https://www.grandprix.com/features/joe-saward/interview-tempered-by-experience-pierluigi-martini.html",
+      "publisher": "Grandprix.com：Joe Saward原始采访",
+      "accessed": "2026-10-23",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文",
+      "locator": "网页标示1990-03-01，但开篇已回顾Phoenix头排，日期存在内部矛盾；仅采用1983—1989固定经历，不把网页标示日当作已核实出版日"
+    },
+    {
+      "id": "drvm23-ghinzani-interview",
+      "title": "F1: Intervista a Piercarlo Ghinzani — ricordi, occasioni mancate e sostenibilità",
+      "url": "https://www.parlandodisport.it/2026/07/08/f1-intervista-a-piercarlo-ghinzani-ricordi-occasioni-mancate-e-un-presente-dedicato-alla-sostenibilita/",
+      "publisher": "Parlandodisport.it：Andrea Ettori原始访谈",
+      "accessed": "2026-10-23",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文",
+      "publishedAt": "2026-07-08",
+      "locator": "搜索返回的公开问答；正文打开超时。关于Osella预算的内容明确为其个人回忆"
+    },
+    {
+      "id": "drvm23-adamich-academy",
+      "title": "Alfa Romeo Driving Academy: new pages of history on the track",
+      "url": "https://www.media.stellantis.com/me-en/alfa-romeo/press/alfa-romeo-driving-academy-new-pages-of-history-on-the-track",
+      "publisher": "Alfa Romeo / Stellantis",
+      "accessed": "2026-10-23",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文",
+      "publishedAt": "2026-04-20"
+    },
+    {
+      "id": "drvm23-adamich-family",
+      "title": "Alfa Romeo und die Scuderia de Adamich gründen gemeinsame Sportfahrschule",
+      "url": "https://www.media.stellantis.com/de-de/alfa-romeo/press/alfa-romeo-driving-academy-alfa-romeo-und-die-scuderia-de-adamich-gruenden-gemeinsame-sportfahrschule",
+      "publisher": "Alfa Romeo / Stellantis",
+      "accessed": "2026-10-23",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文",
+      "publishedAt": "2026-04-24",
+      "locator": "Langjährige Partnerschaft：儿子Gordon运营Scuderia；未采用未经其他来源核对的生卒年括注"
+    },
+    {
+      "id": "drvm23-surer-interview",
+      "title": "Marc Surer Interview",
+      "url": "https://www.oldracingcars.com/drivers/interview/Marc-Surer/",
+      "publisher": "OldRacingCars.com：Richard Jenkins本人专访",
+      "accessed": "2026-10-23",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文",
+      "locator": "开篇农场家庭、工程学习与赛车开销；瑞士赛车限制的本人经验不视为2026现行法律说明"
+    },
+    {
+      "id": "drvm23-bmw-juniors",
+      "title": "Generation game: BMW Junior Team and Marc Surer test BMW race cars from throughout the ages",
+      "url": "https://www.press.bmwgroup.com/global/article/detail/T0317794EN/generation-game%3A-bmw-junior-team-and-marc-surer-test-bmw-race-cars-from-throughout-the-ages?language=en",
+      "publisher": "BMW Group",
+      "accessed": "2026-10-23",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文",
+      "locator": "1977年三位BMW Junior：Eddie Cheever、Marc Surer、Manfred Winkelhock"
+    },
+    {
+      "id": "drvm23-surer-title",
+      "title": "The BMW M Story: 40 Years BMW M GmbH",
+      "url": "https://www.press.bmwgroup.com/middle-east/article/detail/T0126947EN/the-bmw-m-story-40-years-bmw-m-gmbh?language=en",
+      "publisher": "BMW Group",
+      "accessed": "2026-10-23",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文",
+      "locator": "Formula 2：1979 Marc Surer，March-BMW"
+    },
+    {
+      "id": "drvm23-winkelhock-family",
+      "title": "Under the Lid — Markus Winkelhock",
+      "url": "https://www.24hseries.com/news/under-the-lid-markus-winkelhock",
+      "publisher": "CREVENTIC / 24H SERIES",
+      "accessed": "2026-10-23",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文",
+      "publishedAt": "2019-06-18",
+      "locator": "Markus本人采访；父亲Manfred、叔父Joachim及沿用父亲头盔设计；不采用原稿错误的年龄30"
+    },
+    {
+      "id": "drvm23-winkelhock-life",
+      "title": "Manfred Winkelhock — Baden-Württembergische Biographien",
+      "url": "https://www.leo-bw.de/fr/detail/-/Detail/details/PERSON/kgl_biographien/1012770567/Winkelhock%20Manfred",
+      "publisher": "LEO-BW：巴登-符腾堡州历史信息系统",
+      "accessed": "2026-10-23",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文",
+      "locator": "Klaus Schlütter，Baden-Württembergische Biographien 8（2022），368—370页；1985-08-11事故与1985-08-12死亡日期分开"
+    },
+    {
+      "id": "drvm23-lammers-btg",
+      "title": "BEYOND THE GRID: Jan Lammers on his astonishing F1 return, winning Le Mans and becoming a Zandvoort hero",
+      "url": "https://www.formula1.com/en/latest/article/beyond-the-grid-jan-lammers-on-his-astonishing-f1-return-winning-le-mans-and.7mefVDUsxefrDGPqCfmzY3",
+      "publisher": "Formula 1",
+      "accessed": "2026-10-23",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文",
+      "publishedAt": "2022-09-07"
+    },
+    {
+      "id": "drvm23-lammers-aco",
+      "title": "24 Hours of Le Mans: Jan Lammers — My 1988 win will always stick in my mind",
+      "url": "https://www.24h-lemans.com/en/news/24-hours-of-le-mans-jan-lammers-my-1988-win-will-always-stick-in-my-mind-45239",
+      "publisher": "ACO / 24h Le Mans",
+      "accessed": "2026-10-23",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文",
+      "publishedAt": "2017-01-25"
+    },
+    {
+      "id": "drvm23-jos-father",
+      "title": "Jos Verstappen: My racing career was all to make Max",
+      "url": "https://news.verstappen.com/en/article/3823",
+      "publisher": "Verstappen.com",
+      "accessed": "2026-10-23",
+      "license": "版权所有；仅链接与简短事实转述，不转载原图或大段原文",
+      "publishedAt": "2019-09-19",
+      "locator": "本人回顾父亲经营卡丁车队及Max童年随行"
+    }
+  ],
+  "profiles": [
+    {
+      "id": "profile-adrian-sutil",
+      "entityType": "driver",
+      "entityId": "adrian-sutil",
+      "title": "苏蒂尔：从Spyker到后备岗位",
+      "summary": "2007年代表Spyker进入F1，2014年转至Sauber，2015年进入Williams后备阵容。",
+      "family": "本人回忆兄弟早年观看F1，自己获得首个F1席位后立即致电家人。父母职业、资产及培养费用本批未核实。",
+      "familyStatus": "verified-public-biography",
+      "sections": [
+        {
+          "title": "较晚建立的赛车目标",
+          "text": "少年时期才开始卡丁车，随后把F1视为职业目标。2014年采访回忆在圣诞前两天获知首个F1席位，把消息视为送给家人的节日礼物。",
+          "sourceIds": [
+            "drvm23-sutil-origin"
+          ]
+        },
+        {
+          "title": "正选与后备分开",
+          "text": "Williams于2015年3月26日宣布其为后备，职责包括模拟器及熟悉车队，为必要时代打做准备；后备任期不自动计为Williams正赛效力年份。",
+          "sourceIds": [
+            "drvm23-sutil-reserve"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "drvm23-sutil-origin",
+        "drvm23-sutil-reserve"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "source-reviewed",
+        "technical": "not-applicable",
+        "events": "selected-records"
+      }
+    },
+    {
+      "id": "profile-timo-glock",
+      "entityType": "driver",
+      "entityId": "timo-glock",
+      "title": "格洛克：两度进入F1与2008年巴西站之后",
+      "summary": "2004年临时代打得分，经历美国赛车及GP2后于2008年回到F1。",
+      "family": "父亲影响其赛车兴趣。2013年BMW本人专访明确表示，若没有BMW在青年阶段的支持，他缺少继续晋升的资金；不据此估算家庭净资产。",
+      "familyStatus": "verified-public-biography",
+      "sections": [
+        {
+          "title": "GP2冠军带来的第二次机会",
+          "text": "2004年Jordan加拿大站代打获第七，2005年无F1席位后转战Champ Car，再于2007年夺得GP2冠军。2008—2009年效力Toyota并取得三个领奖台。",
+          "sourceIds": [
+            "drvm23-glock-return"
+          ]
+        },
+        {
+          "title": "离开后列F1阵容",
+          "text": "在Virgin/Marussia参加三个赛季后，2013年转入BMW的DTM项目。2022年本人回顾了2008年巴西收官战以及赛后面对的辱骂，不能把他在湿滑赛道被超越直接解释为故意操纵冠军。",
+          "sourceIds": [
+            "drvm23-glock-bmw",
+            "drvm23-glock-btg"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "drvm23-glock-return",
+        "drvm23-glock-bmw",
+        "drvm23-glock-btg"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "source-reviewed",
+        "technical": "not-applicable",
+        "events": "selected-records"
+      }
+    },
+    {
+      "id": "profile-pedro-de-la-rosa",
+      "entityType": "driver",
+      "entityId": "pedro-de-la-rosa",
+      "title": "德拉罗萨：测试车手与正赛席位之间",
+      "summary": "16岁才开始卡丁车，此后在F1的正选、后备和开发工作之间多次转换。",
+      "family": "家庭背景资料本批未核实",
+      "familyStatus": "not-reviewed",
+      "sections": [
+        {
+          "title": "2006年匈牙利领奖台",
+          "text": "1999年随Arrows首秀，之后效力Jaguar并于2003年转任McLaren测试。2006年Montoya离队后获正选机会，在匈牙利取得第二名，是其唯一F1领奖台。",
+          "sourceIds": [
+            "drvm23-rosa-podium"
+          ]
+        },
+        {
+          "title": "开发工作是另一段职业经历",
+          "text": "2014年Ferrari确认继续留用他与Gené、Rigon进行开发及模拟器工作。为Ferrari开展测试不能等同于代表Ferrari参加大奖赛。",
+          "sourceIds": [
+            "drvm23-rosa-ferrari"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "drvm23-rosa-origin",
+        "drvm23-rosa-podium",
+        "drvm23-rosa-ferrari"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "pending",
+        "technical": "not-applicable",
+        "events": "selected-records"
+      }
+    },
+    {
+      "id": "profile-pedro-diniz",
+      "entityType": "driver",
+      "entityId": "pedro-diniz",
+      "title": "迪尼兹：正赛车手到车队经营者",
+      "summary": "在1990年代至2000年参加98场大奖赛，随后参与Prost车队经营。",
+      "family": "父亲经营巴西连锁超市。Diniz在2001年原始采访中承认父亲协助达成Prost交易并给予经营建议；未披露金额，不把家族企业规模代作注资额。",
+      "familyStatus": "verified-public-biography",
+      "sections": [
+        {
+          "title": "风险与心理压力",
+          "text": "2021年本人访谈回顾阿根廷赛车起火及德国翻车经历对自己的影响，也谈到通过冥想与瑜伽应对压力。这些是本人感受，不是医学诊断。",
+          "sourceIds": [
+            "drvm23-diniz-btg"
+          ]
+        },
+        {
+          "title": "转到维修区另一侧",
+          "text": "2001年进入Prost管理层时强调由自己负责业务，并承认父亲的帮助。角色变化需要与此前Ligier、Arrows及Sauber正赛经历分开。",
+          "sourceIds": [
+            "drvm23-diniz-prost"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "drvm23-diniz-btg",
+        "drvm23-diniz-prost"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "source-reviewed",
+        "technical": "not-applicable",
+        "events": "selected-records"
+      }
+    },
+    {
+      "id": "profile-jos-verstappen",
+      "entityType": "driver",
+      "entityId": "jos-verstappen",
+      "title": "老维斯塔潘：从F1正选到儿子的赛车导师",
+      "summary": "1994年与Michael Schumacher搭档Benetton，后来把大量精力用于培养Max。",
+      "family": "本人回忆祖父经营废车场，幼时常在那里接触机械；父亲后来经营卡丁车队。其子Max也成为F1车手，家庭资产及培养总额本批未核实。",
+      "familyStatus": "verified-public-biography",
+      "sections": [
+        {
+          "title": "快速晋升与F1经历",
+          "text": "1993年Footwork试车后引起多队兴趣，最终于1994年代表Benetton首秀。F1官方回顾记载其大奖赛生涯超过100次发车、两次领奖台。",
+          "sourceIds": [
+            "drvm23-jos-f1"
+          ]
+        },
+        {
+          "title": "重返驾驶席",
+          "text": "培养Max之后再次寻找个人比赛项目，于2022年2月参加首场比利时拉力锦标赛，后来与领航员Renaud Jamoul继续参赛；拉力成绩不计入F1统计。",
+          "sourceIds": [
+            "drvm23-jos-rally"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "drvm23-jos-origin",
+        "drvm23-jos-f1",
+        "drvm23-jos-rally",
+        "drvm23-jos-father"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "source-reviewed",
+        "technical": "not-applicable",
+        "events": "selected-records"
+      }
+    },
+    {
+      "id": "profile-jarno-trulli",
+      "entityType": "driver",
+      "entityId": "jarno-trulli",
+      "title": "特鲁利：摩纳哥首胜与季中转队",
+      "summary": "以2004年Monaco胜利留下代表作，职业生涯多次经历季中换队。",
+      "family": "家庭背景资料本批未核实",
+      "familyStatus": "not-reviewed",
+      "sections": [
+        {
+          "title": "首季就换车队",
+          "text": "1997年由Minardi起步，随后替补受伤的Panis进入Prost；2004年则从Renault提前离队，在该季最后两站为Toyota出赛。",
+          "sourceIds": [
+            "drvm23-swap"
+          ]
+        },
+        {
+          "title": "Monaco 2004",
+          "text": "在多次安全车介入的比赛中从杆位获胜，成为其唯一F1大奖赛胜利。随后在Toyota虽再取得杆位和领奖台，却未再获正赛冠军。",
+          "sourceIds": [
+            "drvm23-one-win"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "drvm23-one-win",
+        "drvm23-swap"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "pending",
+        "technical": "not-applicable",
+        "events": "selected-records"
+      }
+    },
+    {
+      "id": "profile-giancarlo-fisichella",
+      "entityType": "driver",
+      "entityId": "giancarlo-fisichella",
+      "title": "费斯切拉：从罗马卡丁车到法拉利席位",
+      "summary": "经历14个F1赛季、三场胜利，2009年在Force India高光后转入Ferrari。",
+      "family": "父亲热爱F1，八岁时带他到罗马郊外的赛道体验。父亲职业、家庭资产与培养金额本批未核实。",
+      "familyStatus": "verified-public-biography",
+      "sections": [
+        {
+          "title": "多年正赛生涯",
+          "text": "F1本人访谈概述其从Minardi走向Ferrari的职业过程；三场大奖赛胜利分别来自Jordan与Renault时期，而不是后来的Ferrari代打。",
+          "sourceIds": [
+            "drvm23-fisi-origin"
+          ]
+        },
+        {
+          "title": "2009年季中机会",
+          "text": "Massa受伤后Ferrari先由Badoer代打，再转向刚为Force India在Spa取得杆位和领奖台的Fisichella。代打公告与实际参赛区间分开记录。",
+          "sourceIds": [
+            "drvm23-swap"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "drvm23-fisi-origin",
+        "drvm23-swap"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "source-reviewed",
+        "technical": "not-applicable",
+        "events": "selected-records"
+      }
+    },
+    {
+      "id": "profile-nick-heidfeld",
+      "entityType": "driver",
+      "entityId": "nick-heidfeld",
+      "title": "海德菲尔德：稳定的领奖台竞争者",
+      "summary": "在183次F1正赛发车中取得13个领奖台，始终未获大奖赛胜利。",
+      "family": "家庭背景资料本批未核实",
+      "familyStatus": "not-reviewed",
+      "sections": [
+        {
+          "title": "队友比较需要上下文",
+          "text": "曾与Räikkönen、Webber及Kubica同队。本人2020年访谈比较不同队友的排位、正赛与整体能力；评价与本站逐年积分比较分栏。",
+          "sourceIds": [
+            "drvm23-heidfeld-btg",
+            "drvm23-heidfeld-team"
+          ]
+        },
+        {
+          "title": "BMW Sauber的不同叙述",
+          "text": "Heidfeld回忆Kubica曾向媒体表示车队偏向德国车手，并明确否认。这是Heidfeld在2020年的单方回顾，未作为已经独立裁定的队内偏袒事实。",
+          "sourceIds": [
+            "drvm23-heidfeld-team"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "drvm23-heidfeld-btg",
+        "drvm23-heidfeld-team"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "pending",
+        "technical": "not-applicable",
+        "events": "selected-records"
+      }
+    },
+    {
+      "id": "profile-takuma-sato",
+      "entityType": "driver",
+      "entityId": "takuma-sato",
+      "title": "佐藤琢磨：从铃鹿观众到印第500双冠",
+      "summary": "F1之后转向INDYCAR，2017年成为首位赢得印第500的日本车手。",
+      "family": "童年与父亲在东京家中观看印第500电视转播，1987年又与父亲赴Suzuka观看F1。父母职业和培养资金本批未核实。",
+      "familyStatus": "verified-public-biography",
+      "sections": [
+        {
+          "title": "较晚进入职业赛车道路",
+          "text": "曾在自行车运动取得全国冠军，20岁时通过Honda赛车学校走向赛车职业；早年观看Suzuka大奖赛形成的目标因此逐渐实现。",
+          "sourceIds": [
+            "drvm23-sato-honda",
+            "drvm23-sato-origin"
+          ]
+        },
+        {
+          "title": "美国赛车的代表胜利",
+          "text": "先后赢得2017年和2020年Indianapolis 500，2017年以0.2011秒优势击败Castroneves。这些胜利不属于1950—1960年计入F1世锦赛的Indy 500。",
+          "sourceIds": [
+            "drvm23-sato-honda"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "drvm23-sato-origin",
+        "drvm23-sato-honda"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "source-reviewed",
+        "technical": "not-applicable",
+        "events": "selected-records"
+      }
+    },
+    {
+      "id": "profile-kamui-kobayashi",
+      "entityType": "driver",
+      "entityId": "kamui-kobayashi",
+      "title": "小林可梦伟：铃鹿领奖台与耐力赛新角色",
+      "summary": "在Toyota、Sauber及Caterham参加F1，后来回到Toyota的世界耐力赛项目。",
+      "family": "家庭背景资料本批未核实",
+      "familyStatus": "not-reviewed",
+      "sections": [
+        {
+          "title": "2012年主场高光",
+          "text": "在2009—2014年间参加75场F1正赛，2012年Suzuka第三名是其大奖赛生涯唯一领奖台。效力Sauber的三个赛季与其余车队区间分开统计。",
+          "sourceIds": [
+            "drvm23-lemans26"
+          ]
+        },
+        {
+          "title": "勒芒胜利",
+          "text": "离开F1后随Toyota征战WEC，并赢得2021年Le Mans 24小时赛。该耐力赛冠军不并入F1胜场或WDC。",
+          "sourceIds": [
+            "drvm23-lemans26"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "drvm23-lemans26"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "pending",
+        "technical": "not-applicable",
+        "events": "selected-records"
+      }
+    },
+    {
+      "id": "profile-robert-kubica",
+      "entityType": "driver",
+      "entityId": "robert-kubica",
+      "title": "库比卡：受伤、回归与耐力赛的胜利",
+      "summary": "2008年加拿大站取得F1首胜，严重拉力赛伤势后于2019年重返正选。",
+      "family": "在2006年赛前记者会中，Kubica确认父母尤其父亲决定于1998年送他赴意大利卡丁车赛，以获得本国之外的比赛机会。家庭资产与培养总额本批未核实。",
+      "familyStatus": "verified-public-biography",
+      "sections": [
+        {
+          "title": "2006年晋升与2008年胜利",
+          "text": "2006年季中接替Villeneuve进入BMW Sauber，2008年在Montreal取得唯一F1胜利。之后转入Renault，2011年拉力赛事故中断正赛生涯。",
+          "sourceIds": [
+            "drvm23-kubica-return"
+          ]
+        },
+        {
+          "title": "回归与跨赛事成功",
+          "text": "2018年任Williams后备开发，2019年重返正选，2021年另有Alfa Romeo临时代打。2025年随AF Corse赢得Le Mans 24小时赛，是另一赛事体系的总冠军。",
+          "sourceIds": [
+            "drvm23-kubica-return",
+            "drvm23-lemans26"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "drvm23-kubica-family",
+        "drvm23-kubica-return",
+        "drvm23-lemans26"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "source-reviewed",
+        "technical": "not-applicable",
+        "events": "selected-records"
+      }
+    },
+    {
+      "id": "profile-derek-warwick",
+      "entityType": "driver",
+      "entityId": "derek-warwick",
+      "title": "沃里克：涡轮时代的竞争与家庭失落",
+      "summary": "F1生涯146次正赛发车、四个领奖台，曾代表Renault、Lotus等车队。",
+      "family": "F1本人访谈介绍其弟弟在赛车中遇难对家庭及职业的影响。父母职业、家庭资产和培养经费本批未核实，不扩展未经核对的事故细节。",
+      "familyStatus": "verified-public-biography",
+      "sections": [
+        {
+          "title": "从stock car走向F1",
+          "text": "早期经历来自stock car赛事，随后进入F1。他在2019年访谈回顾错失队友席位、赛车事故以及保持参赛意愿的过程。",
+          "sourceIds": [
+            "drvm23-warwick-btg"
+          ]
+        },
+        {
+          "title": "车手对技术时代的直接见证",
+          "text": "在F1原始采访中认为1980年代涡轮赛车的体力负担很大，转向、换挡及动力输出都极具挑战。这是车手经验评价，不能当作各年代赛车难度的统一客观排名。",
+          "sourceIds": [
+            "drvm23-warwick-driving"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "drvm23-warwick-btg",
+        "drvm23-warwick-driving"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "source-reviewed",
+        "technical": "not-applicable",
+        "events": "selected-records"
+      }
+    },
+    {
+      "id": "profile-derek-daly",
+      "entityType": "driver",
+      "entityId": "derek-daly",
+      "title": "戴利：五个F1赛季之后的美国赛车生涯",
+      "summary": "1978—1982年参加F1，后赴美国继续赛车及媒体工作。",
+      "family": "儿子Conor也成为职业车手；INDYCAR官方简介确认其为第二代赛车手。Derek父母职业及家庭经济本批未核实。",
+      "familyStatus": "verified-public-biography",
+      "sections": [
+        {
+          "title": "Williams时期与转型决定",
+          "text": "本人2026年采访回顾1982年在Williams的挫折，以及决定赴美国重新开始。对车队支持程度的感受属于本人回忆，不视为队方承认的偏袒。",
+          "sourceIds": [
+            "drvm23-daly-interview"
+          ]
+        },
+        {
+          "title": "伤后回归美国赛场",
+          "text": "在美国经历严重Michigan事故后恢复，随后仍重返Indianapolis 500。原采访说回归时赛车靴为踝关节活动受限作调整；不采用标题中的绝对冲击纪录。",
+          "sourceIds": [
+            "drvm23-daly-interview"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "drvm23-daly-interview",
+        "drvm23-daly-family"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "source-reviewed",
+        "technical": "not-applicable",
+        "events": "selected-records"
+      }
+    },
+    {
+      "id": "profile-alex-caffi",
+      "entityType": "driver",
+      "entityId": "alex-caffi",
+      "title": "卡菲：爬山赛家庭与小车队的积分机会",
+      "summary": "效力过Dallara及Arrows，在Monaco取得职业代表成绩。",
+      "family": "本人第一人称回忆父亲和叔父均参加赛车，家庭参与爬山赛；父亲偏爱Porsche，驾驶过911及906。家庭资产与培养费用本批未核实。",
+      "familyStatus": "verified-public-biography",
+      "sections": [
+        {
+          "title": "赛车家庭中的童年",
+          "text": "成长于意大利，却因父亲的比赛经历对Porsche有强烈印象；本人把Jim Clark及Jackie Stewart列为欣赏的车手。这里只使用公开回忆开篇。",
+          "sourceIds": [
+            "drvm23-caffi-family"
+          ]
+        },
+        {
+          "title": "1989年的积分",
+          "text": "1989年5月7日代表Dallara在Monaco第四，取得3分；6月18日在加拿大第六再得1分。当年只有前六名得分，与现代前十名制度不同。",
+          "sourceIds": [
+            "drvm23-caffi-results"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "drvm23-caffi-family",
+        "drvm23-caffi-results"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "source-reviewed",
+        "technical": "not-applicable",
+        "events": "selected-records"
+      }
+    },
+    {
+      "id": "profile-bertrand-gachot",
+      "entityType": "driver",
+      "entityId": "bertrand-gachot",
+      "title": "加肖：勒芒胜利与1991年的席位转折",
+      "summary": "1991年随Mazda赢得Le Mans，同年因服刑缺席比利时大奖赛。",
+      "family": "家庭背景资料本批未核实",
+      "familyStatus": "not-reviewed",
+      "sections": [
+        {
+          "title": "1991年的跨赛事成功",
+          "text": "与Johnny Herbert、Volker Weidler驾驶Mazda赢得Le Mans 24小时赛，同时为新成立的Jordan参加F1。两种比赛成绩分别归档。",
+          "sourceIds": [
+            "drvm23-gachot-btg"
+          ]
+        },
+        {
+          "title": "比利时站席位变化",
+          "text": "2021年本人访谈回顾因伦敦出租车冲突案服刑而无法参加1991年Belgian GP，Jordan因此启用Michael Schumacher。这一席位变化是事实，不推断其本可取得的比赛结果。",
+          "sourceIds": [
+            "drvm23-gachot-btg"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "drvm23-gachot-btg"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "pending",
+        "technical": "not-applicable",
+        "events": "selected-records"
+      }
+    },
+    {
+      "id": "profile-jj-lehto",
+      "entityType": "driver",
+      "entityId": "jj-lehto",
+      "title": "莱托：F1席位变化与迈凯伦勒芒首胜",
+      "summary": "在F1参加过Onyx、Scuderia Italia、Sauber及Benetton项目，后来成为Le Mans冠军。",
+      "family": "家庭背景资料本批未核实",
+      "familyStatus": "not-reviewed",
+      "sections": [
+        {
+          "title": "姓名与导师",
+          "text": "原名Jyrki Järvilehto；Keke Rosberg建议采用J.J. Lehto这一便于国际使用的名字。早期在卡丁车、越野摩托及Formula Ford之间寻找道路。",
+          "sourceIds": [
+            "drvm23-lehto-mclaren"
+          ]
+        },
+        {
+          "title": "F1受伤与耐力赛转向",
+          "text": "1994年测试颈部受伤影响Benetton赛季，年底又为Sauber参加最后两站。1995年驾驶McLaren F1 GTR赢得Le Mans，不能把车型名称F1误当作赛事类别。",
+          "sourceIds": [
+            "drvm23-swap",
+            "drvm23-lehto-mclaren"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "drvm23-lehto-mclaren",
+        "drvm23-swap"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "pending",
+        "technical": "not-applicable",
+        "events": "selected-records"
+      }
+    },
+    {
+      "id": "profile-stefano-modena",
+      "entityType": "driver",
+      "entityId": "stefano-modena",
+      "title": "莫德纳：F3000冠军与轮胎开发工作",
+      "summary": "1987年F3000冠军，随后经历Brabham、Tyrrell等F1车队，退役后从事轮胎开发。",
+      "family": "父亲参加卡丁车并擅长机械，在儿子达到年龄后转为其技师及顾问。Modena在本人采访中明确感谢这种帮助；培养金额与家庭资产未核实。",
+      "familyStatus": "verified-public-biography",
+      "sections": [
+        {
+          "title": "1987年紧急首秀",
+          "text": "通过Marlboro获Brabham澳大利亚站机会，尚未充分适应涡轮F1的踏板、转向及体力负担，最终因疲劳无法继续比赛。这是本人对首秀的回忆。",
+          "sourceIds": [
+            "drvm23-modena-interview"
+          ]
+        },
+        {
+          "title": "领奖台之后的技术岗位",
+          "text": "1989年Monaco第三、1991年Canada第二是F1代表结果。2001年结束比赛生涯后与Bridgestone合作开发公路车轮胎，后来转向品牌营销职责。",
+          "sourceIds": [
+            "drvm23-modena-interview"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "drvm23-modena-interview"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "source-reviewed",
+        "technical": "not-applicable",
+        "events": "selected-records"
+      }
+    },
+    {
+      "id": "profile-nicola-larini",
+      "entityType": "driver",
+      "entityId": "nicola-larini",
+      "title": "拉里尼：F1之外的房车冠军道路",
+      "summary": "以Alfa Romeo的Superturismo及DTM冠军经历建立跨赛事履历。",
+      "family": "家庭背景资料本批未核实",
+      "familyStatus": "not-reviewed",
+      "sections": [
+        {
+          "title": "1992—1993年连续冠军",
+          "text": "1992年驾驶155 GTA夺得意大利Superturismo冠军；1993年转战DTM，驾驶155 V6 TI在20场比赛中赢得10场并夺车手冠军。",
+          "sourceIds": [
+            "drvm23-larini-alfa"
+          ]
+        },
+        {
+          "title": "赛事类别要明确",
+          "text": "Alfa Romeo官方回顾同时记载厂商冠军及Nannini的两场胜利。这些房车比赛成绩与Larini的F1积分、领奖台和效力年限分开；品牌宣传标题不改变DTM赛事级别。",
+          "sourceIds": [
+            "drvm23-larini-alfa"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "drvm23-larini-alfa"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "pending",
+        "technical": "not-applicable",
+        "events": "selected-records"
+      }
+    },
+    {
+      "id": "profile-ivan-capelli",
+      "entityType": "driver",
+      "entityId": "ivan-capelli",
+      "title": "卡佩利：Leyton House的Paul Ricard突破",
+      "summary": "1990年法国站为Leyton House获得第二名，是小车队挑战强队的代表赛事。",
+      "family": "家庭背景资料本批未核实",
+      "familyStatus": "not-reviewed",
+      "sections": [
+        {
+          "title": "从未能排上发车格到领奖台",
+          "text": "1990年Mexico未能取得正赛资格，下一站却驾驶Adrian Newey设计的CG901在Paul Ricard第二完赛，仅败于Prost。",
+          "sourceIds": [
+            "drvm23-capelli-btg"
+          ]
+        },
+        {
+          "title": "策略与团队工作",
+          "text": "本人回忆技术负责人Gustav Brunner从周五起围绕不换胎策略寻找设定，使两辆Leyton House一度处于前列；Gugelmin退赛后，他守住第二。1992年转入Ferrari后的经历另作分段。",
+          "sourceIds": [
+            "drvm23-capelli-btg"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "drvm23-capelli-btg"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "pending",
+        "technical": "not-applicable",
+        "events": "selected-records"
+      }
+    },
+    {
+      "id": "profile-pierluigi-martini",
+      "entityType": "driver",
+      "entityId": "pierluigi-martini",
+      "title": "马蒂尼：从受挫新秀到Minardi的重要积分来源",
+      "summary": "1985年艰难赛季后通过F3000重建，1988年重返Minardi即取得车队首个世锦赛积分。",
+      "family": "家庭背景资料本批未核实",
+      "familyStatus": "not-reviewed",
+      "sections": [
+        {
+          "title": "向下一级重新开始",
+          "text": "本人原始采访回顾1985年赛车可靠性及开发困难，之后返回Pavesi参加F3000，1986年列年度第二，重新积累信心。",
+          "sourceIds": [
+            "drvm23-martini-interview"
+          ]
+        },
+        {
+          "title": "1988—1989年的团队成绩",
+          "text": "1988年Detroit重返F1首战第六，为Minardi取得首个积分。1989年Silverstone与Luis Pérez-Sala分列第五、第六，使车队在预排位压力下获得关键成绩。",
+          "sourceIds": [
+            "drvm23-martini-interview"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "drvm23-martini-interview"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "pending",
+        "technical": "not-applicable",
+        "events": "selected-records"
+      }
+    },
+    {
+      "id": "profile-piercarlo-ghinzani",
+      "entityType": "driver",
+      "entityId": "piercarlo-ghinzani",
+      "title": "金扎尼：小车队预算中的F1生涯",
+      "summary": "在Osella等小车队参赛，Dallas第五名成为其代表性F1成绩。",
+      "family": "家庭背景资料本批未核实",
+      "familyStatus": "not-reviewed",
+      "sections": [
+        {
+          "title": "本人记忆中的Dallas",
+          "text": "2026年原始访谈把Osella的Dallas第五名，与欧洲F3冠军、Lancia及Porsche耐力赛成绩并列为难忘经历。跨赛事成绩分别统计。",
+          "sourceIds": [
+            "drvm23-ghinzani-interview"
+          ]
+        },
+        {
+          "title": "资金限制的当事人叙述",
+          "text": "Ghinzani回忆Kyalami事故毁车使预算受损，并认为1986年Osella只有足以维持较低级别赛事的经费。该定性评价不是公开审计的预算金额，未将其转换为财务数字。",
+          "sourceIds": [
+            "drvm23-ghinzani-interview"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "drvm23-ghinzani-interview"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "pending",
+        "technical": "not-applicable",
+        "events": "selected-records"
+      }
+    },
+    {
+      "id": "profile-andrea-de-adamich",
+      "entityType": "driver",
+      "entityId": "andrea-de-adamich",
+      "title": "德阿达米奇：从赛车手到安全驾驶教育",
+      "summary": "在F1及Alfa Romeo耐力赛之后，建立长期安全与性能驾驶培训项目。",
+      "family": "Alfa Romeo官方资料说明儿子Gordon负责Scuderia de Adamich的运营。父母背景、家族资产及培养资金本批未核实。",
+      "familyStatus": "verified-public-biography",
+      "sections": [
+        {
+          "title": "赛场之外的持续合作",
+          "text": "Alfa Romeo官方回顾其Nürburgring 1000公里胜利及与品牌的长期联系；耐力赛胜利不纳入F1大奖赛冠军。",
+          "sourceIds": [
+            "drvm23-adamich-academy"
+          ]
+        },
+        {
+          "title": "1991年起的驾驶培训",
+          "text": "1991年建立International Safe Driving Center，并与Alfa Romeo长期合作，基地位于Varano de’ Melegari。2026年4月公布升级为Alfa Romeo Driving Academy的合作安排。",
+          "sourceIds": [
+            "drvm23-adamich-academy",
+            "drvm23-adamich-family"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "drvm23-adamich-academy",
+        "drvm23-adamich-family"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "source-reviewed",
+        "technical": "not-applicable",
+        "events": "selected-records"
+      }
+    },
+    {
+      "id": "profile-marc-surer",
+      "entityType": "driver",
+      "entityId": "marc-surer",
+      "title": "苏雷尔：农场少年与BMW青年计划",
+      "summary": "1979年驾驶March-BMW夺得欧洲F2冠军，之后进入F1。",
+      "family": "本人说自己是农民之子，幼年学会开拖拉机；父亲也有工程背景，但起初并不支持赛车。他曾因无法同时承担学习和赛车成本而中断机械工程学习。家庭资产未核实。",
+      "familyStatus": "verified-public-biography",
+      "sections": [
+        {
+          "title": "1977年的BMW青年队",
+          "text": "与Eddie Cheever、Manfred Winkelhock同属1977年BMW Junior Team，在BMW 320 Group 5中比赛，后来获得1979年F2冠军。",
+          "sourceIds": [
+            "drvm23-bmw-juniors",
+            "drvm23-surer-title"
+          ]
+        },
+        {
+          "title": "跨国赛车的经济障碍",
+          "text": "在本人采访中回顾，瑞士当时的场地赛车限制让参赛及吸引本地赞助更加困难，必须跨国寻找机会。这是其当年经历，不作为2026年瑞士现行法规说明。",
+          "sourceIds": [
+            "drvm23-surer-interview"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "drvm23-surer-interview",
+        "drvm23-bmw-juniors",
+        "drvm23-surer-title"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "source-reviewed",
+        "technical": "not-applicable",
+        "events": "selected-records"
+      }
+    },
+    {
+      "id": "profile-manfred-winkelhock",
+      "entityType": "driver",
+      "entityId": "manfred-winkelhock",
+      "title": "曼弗雷德·温克尔霍克：BMW青年队与多线参赛",
+      "summary": "BMW青年计划成员，1980年代同时参加F1、房车与耐力赛。",
+      "family": "儿子Markus也是车手，曾在2007年Spyker唯一一次F1出赛中领跑；在本人访谈中说明沿用父亲的头盔配色。家庭经济和早期培养金额本批未核实。",
+      "familyStatus": "verified-public-biography",
+      "sections": [
+        {
+          "title": "BMW培养与多赛事道路",
+          "text": "1977年与Cheever、Surer驾驶BMW 320组成青年阵容；以后在F2、F1、房车和耐力赛之间发展，不能只用F1积分评价全部职业成绩。",
+          "sourceIds": [
+            "drvm23-bmw-juniors",
+            "drvm23-winkelhock-life"
+          ]
+        },
+        {
+          "title": "1985年的事故日期",
+          "text": "州历史资料分列1985年8月11日Mosport耐力赛事故与8月12日去世。事故发生日和死亡日不同，未合并成一个日期。",
+          "sourceIds": [
+            "drvm23-winkelhock-life"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "drvm23-bmw-juniors",
+        "drvm23-winkelhock-family",
+        "drvm23-winkelhock-life"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "source-reviewed",
+        "technical": "not-applicable",
+        "events": "selected-records"
+      }
+    },
+    {
+      "id": "profile-jan-lammers",
+      "entityType": "driver",
+      "entityId": "jan-lammers",
+      "title": "拉默斯：十年后的F1回归与勒芒胜利",
+      "summary": "1979年在Shadow进入F1，1982年后离开，1992年又代表March回归。",
+      "family": "家庭背景资料本批未核实",
+      "familyStatus": "not-reviewed",
+      "sections": [
+        {
+          "title": "参赛间隔不算连续服役",
+          "text": "早期在Shadow、ATS及Theodore等队寻找机会，1982年离开F1，直至1992年重返March；两段之间十年不能计算为连续正赛任期。",
+          "sourceIds": [
+            "drvm23-lammers-btg"
+          ]
+        },
+        {
+          "title": "1988年Le Mans",
+          "text": "与Andy Wallace、Johnny Dumfries驾驶Jaguar XJR-9 LM获胜，结束Porsche连续七年的胜利。本人ACO采访回忆1970年曾见过电影拍摄及Steve McQueen，后来赢得同一赛事令其难忘。",
+          "sourceIds": [
+            "drvm23-lammers-aco"
+          ]
+        }
+      ],
+      "sourceIds": [
+        "drvm23-lammers-btg",
+        "drvm23-lammers-aco"
+      ],
+      "researchStatus": "sourced-biography-summary",
+      "verifiedAt": "2026-10-23",
+      "coverage": {
+        "biography": "source-reviewed",
+        "family": "pending",
+        "technical": "not-applicable",
+        "events": "selected-records"
+      }
+    }
+  ],
+  "personnel": [],
+  "finances": [],
+  "rules": [],
+  "lineages": [],
+  "events": []
+}

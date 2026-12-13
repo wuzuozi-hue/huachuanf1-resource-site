@@ -1,0 +1,38 @@
+/* Shared reading scale and restrained interaction across the archive. */
+.page-title h1{font-size:clamp(28px,3vw,36px);line-height:1.25}
+.page-title>p,.profile-card p,.event-card p,.data-note,.chart-caption{font-size:14px;line-height:1.75}
+.section-heading h2{font-size:clamp(21px,2vw,26px);line-height:1.35}
+.eyebrow,.page-title>.eyebrow,.tag{font-size:10px;letter-spacing:.08em}
+.secondary-line,.photo-credit,.chart-caption,.entity-ribbon,.filter-count{font-size:12px;line-height:1.6}
+.stat>span,.stat>small,.select-label,.checkbox,.filter-bar select,.select-label select,.filter-search input{font-size:12px}
+.stat>strong{font-variant-numeric:tabular-nums}
+.tabs button,.filter-bar button,.pagination button{min-height:40px;font-size:13px}
+.featured-entity>a,.circuit-card,.story-card,.gp-race-card{transition:border-color .18s ease,background-color .18s ease,transform .18s ease}
+.featured-entity>a:hover,.circuit-card:hover,.story-card:hover{transform:translateY(-2px);border-color:#e9d3a470}
+button:focus-visible,a:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid #e9d3a4;outline-offset:3px}
+.data-table th,.data-table td{font-size:13px;line-height:1.55}
+.data-table td{font-variant-numeric:tabular-nums}
+.data-table td[data-column="position"],.data-table td[data-column="points"],.data-table td[data-column="wins"],.data-table td[data-column="poles"],.data-table td[data-column="laps"]{text-align:right}
+.data-table th[data-column="position"] button,.data-table th[data-column="points"] button,.data-table th[data-column="wins"] button,.data-table th[data-column="poles"] button,.data-table th[data-column="laps"] button{margin-left:auto}
+.data-table tbody tr:hover{background:#ffffff08}
+.table-mobile-details{display:none}
+.entity-heading.team-showcase{padding:32px 5%;border:1px solid #e9d3a42b;border-radius:7px;background:radial-gradient(ellipse at 85% 20%,#34495a,#162738 64%,#122131)}
+.team-showcase .entity-brand{width:min(35%,240px)}
+.team-showcase .team-logo.large{width:100%;height:170px}
+.driver-showcase .driver-monogram.portrait{display:flex;flex-direction:column;gap:12px;mask-image:none;-webkit-mask-image:none;background:#24384c;color:#e9d3a4}
+.driver-showcase .driver-monogram.portrait small{font:12px 'Microsoft YaHei',sans-serif;color:#b7c5d4}
+.race-feature{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:24px 30px;margin:8px 0 20px;min-height:155px;border-radius:6px;background:radial-gradient(ellipse at 85% 50%,#32485b,#182a3b 55%,#122131);border:1px solid #e9d3a42b}
+.race-feature h2{font-size:22px;margin:10px 0;color:#f2eee5}.race-feature p{font-size:13px;color:#d9cfb9;margin:0}
+.race-feature img{width:min(38%,260px);height:125px;object-fit:contain;opacity:.8}
+.data-note,.entity-ribbon,.calendar-status{border-color:#e9d3a426}
+@media(max-width:700px){
+ .page-title h1{font-size:28px}.section-heading h2{font-size:21px}.page-title>p,.profile-card p,.event-card p,.data-note{font-size:13px}
+ .data-table th:nth-child(n+4),.data-table td:nth-child(n+4){display:none}
+ .data-table table{min-width:0;width:100%}.data-table th,.data-table td{font-size:12px;padding:10px 8px}
+ .table-mobile-details{display:block;margin-top:7px;font-size:11px}.table-mobile-details summary{color:#e9d3a4;cursor:pointer;min-height:32px}
+ .table-mobile-details>div{display:flex;flex-direction:column;gap:2px;margin:8px 0;color:#aebdcc}.table-mobile-details b{font-weight:400;color:#e9edf2}
+ .tabs button,.filter-bar button,.pagination button{min-height:44px}
+ .entity-heading.team-showcase{padding:22px;gap:14px}.team-showcase .entity-brand{width:35%}.team-showcase .team-logo.large{height:100px}
+ .race-feature{padding:20px;min-height:125px}.race-feature h2{font-size:18px}.race-feature img{height:90px}
+}
+@media(prefers-reduced-motion:reduce){.featured-entity>a,.circuit-card,.story-card,.gp-race-card{transition:none}.featured-entity>a:hover,.circuit-card:hover,.story-card:hover{transform:none}}

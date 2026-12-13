@@ -1,0 +1,11 @@
+import React from 'react';
+import {createRoot} from 'react-dom/client';
+import App from './App';
+import './style.css';
+import './race-weekend.css';
+import './weekend-timetable.css';
+import './points-chart.css';
+import './midnight-theme.css';
+import './reading-refinements.css';
+import './sharing.css';
+createRoot(document.getElementById('root')!).render(<React.StrictMode><App/></React.StrictMode>);

@@ -1,0 +1,12 @@
+/* Portraits stay alongside the actual driver in both season and race views. */
+.race-driver-person{display:inline-flex;align-items:center;gap:10px;min-width:0;max-width:100%;color:inherit;text-decoration:none;font-size:13px;font-weight:500;line-height:1.45}
+.race-driver-person:hover{color:var(--gold,#e9d3a4)}
+.race-driver-person .driver-photo.small,.race-driver-person .driver-monogram.small{width:38px;height:44px;flex:0 0 38px;border-radius:4px;object-fit:cover}
+.race-driver-person .driver-monogram.small{font-size:10px}
+.race-driver-person>span:last-child:not(.driver-monogram){min-width:0}
+.race-driver-list{display:flex;flex-direction:column;align-items:flex-start;gap:8px}
+.race-driver-missing{color:var(--muted)}
+.race-drivers-mobile{display:none}
+.race-summary .race-driver-person{font-size:14px}
+.race-summary .race-driver-person .driver-photo.small,.race-summary .race-driver-person .driver-monogram.small{width:46px;height:52px;flex-basis:46px}
+@media(max-width:700px){.race-driver-person{font-size:12px;gap:8px}.race-driver-person .driver-photo.small,.race-driver-person .driver-monogram.small{width:34px;height:40px;flex-basis:34px}.table-mobile-details .race-driver-list{gap:7px}.race-drivers-mobile{display:grid;gap:8px;margin-top:12px}.race-drivers-mobile>div{display:grid;grid-template-columns:32px minmax(0,1fr);align-items:center;gap:6px}.race-drivers-mobile small{font-size:10px;color:#b5c2d0}}

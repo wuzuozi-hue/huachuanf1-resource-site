@@ -1,0 +1,1761 @@
+{
+  "schemaVersion": 1,
+  "verifiedAt": "2026-10-28",
+  "language": "zh-CN",
+  "reviewScope": "美国站最终正赛、排位、正式发车格、赛后积分和相关处罚的独立官方来源核验；并非整个赛季逐站审计。",
+  "event": {
+    "year": 2026,
+    "round": 18,
+    "name": "美国大奖赛",
+    "officialName": "FORMULA 1 MSC CRUISES UNITED STATES GRAND PRIX 2026",
+    "circuit": "Circuit of The Americas",
+    "city": "Austin",
+    "weekendStartDate": "2026-10-23",
+    "raceDate": "2026-10-25",
+    "datePrecision": "day",
+    "laps": 56,
+    "sourceIds": [
+      "fia-doc57",
+      "f1-results"
+    ]
+  },
+  "timeMetadataNote": "PDF 封面日期/时间按文件原样记录；FIA 目录另行标记 CET 发布时间。二者不混用，未擅自把未标时区的 PDF 时间转换成 UTC。",
+  "directoryUrl": "https://www.fia.com/documents/championships/fia-formula-one-world-championship-14/season/season-2026-2072/event/United%20States%20Grand%20Prix",
+  "sources": [
+    {
+      "id": "fia-doc57",
+      "title": "FIA 最终正赛分类",
+      "url": "https://www.fia.com/system/files/decision-document/2026_united_states_grand_prix_-_final_race_classification.pdf",
+      "documentNumber": 57,
+      "documentDate": "2026-10-25",
+      "documentTime": "19:00",
+      "directoryPublished": "26.10.26 01:03 CET",
+      "dataPages": [
+        2
+      ],
+      "cachedFile": "final_race_classification.pdf",
+      "sha256": "0a002be313cb17b2659d6a8f81f4dfc5ba7807fafbdf0568bcc20ada1f58adaa"
+    },
+    {
+      "id": "fia-doc43",
+      "title": "FIA 最终排位分类",
+      "url": "https://www.fia.com/system/files/decision-document/2026_united_states_grand_prix_-_final_qualifying_classification.pdf",
+      "documentNumber": 43,
+      "documentDate": "2026-10-24",
+      "documentTime": "19:20",
+      "directoryPublished": "25.10.26 02:20 CET",
+      "dataPages": [
+        2
+      ],
+      "cachedFile": "final_qualifying_classification.pdf",
+      "sha256": "8b57dc5ac451ed6421a99dcbf1eb2084748231e8b4e2ed435c56a2a56ffa29c4"
+    },
+    {
+      "id": "fia-doc50",
+      "title": "FIA 正式发车格",
+      "url": "https://www.fia.com/system/files/decision-document/2026_united_states_grand_prix_-_final_starting_grid.pdf",
+      "documentNumber": 50,
+      "documentDate": "2026-10-25",
+      "documentTime": "14:00",
+      "directoryPublished": "25.10.26 20:00 CET",
+      "dataPages": [
+        2
+      ],
+      "cachedFile": "final_starting_grid.pdf",
+      "sha256": "68175d2f0e065da67b78ef38486b0d0aca4e8e370c7b35266614c0afb7bd0454"
+    },
+    {
+      "id": "fia-doc58",
+      "title": "FIA 赛后锦标赛积分",
+      "url": "https://www.fia.com/system/files/decision-document/2026_united_states_grand_prix_-_championship_points.pdf",
+      "documentNumber": 58,
+      "documentDate": "2026-10-25",
+      "documentTime": "19:05",
+      "directoryPublished": "26.10.26 01:05 CET",
+      "dataPages": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "cachedFile": "championship_points.pdf",
+      "sha256": "ed553b49be683bd8bf30a1447962a3d679f8cbd369b4e9eb99a9a2bb6457a2d3"
+    },
+    {
+      "id": "fia-doc53",
+      "title": "Russell 赛道外获利处罚",
+      "url": "https://www.fia.com/system/files/decision-document/2026_united_states_grand_prix_-_infringement_-_car_63_-_leaving_the_track_and_gaining_an_advantage.pdf",
+      "documentNumber": 53,
+      "documentDate": "2026-10-25",
+      "documentTime": "16:23",
+      "directoryPublished": "25.10.26 22:59 CET",
+      "dataPages": [
+        1
+      ]
+    },
+    {
+      "id": "fia-doc52",
+      "title": "Bearman 引发碰撞处罚",
+      "url": "https://www.fia.com/system/files/decision-document/2026_united_states_grand_prix_-_infringement_-_car_87_-_causing_a_collision.pdf",
+      "documentNumber": 52,
+      "documentDate": "2026-10-25",
+      "documentTime": "16:23",
+      "directoryPublished": "25.10.26 22:29 CET",
+      "dataPages": [
+        1
+      ]
+    },
+    {
+      "id": "fia-doc51",
+      "title": "Bortoleto 涉嫌赛道外获利裁决",
+      "url": "https://www.fia.com/system/files/decision-document/2026_united_states_grand_prix_-_decision_-_car_5_-_alleged_leaving_the_track_and_gaining_and_advantage.pdf",
+      "documentNumber": 51,
+      "documentDate": "2026-10-25",
+      "documentTime": "16:13",
+      "directoryPublished": "25.10.26 22:59 CET",
+      "dataPages": [
+        1
+      ]
+    },
+    {
+      "id": "fia-doc48",
+      "title": "Stroll 封闭停车区违规处罚",
+      "url": "https://www.fia.com/system/files/decision-document/2026_united_states_grand_prix_-_infringement_-_car_18_-_changes_made_during_parc_ferme.pdf",
+      "documentNumber": 48,
+      "documentDate": "2026-10-25",
+      "documentTime": "12:30",
+      "directoryPublished": "25.10.26 18:48 CET",
+      "dataPages": [
+        1
+      ]
+    },
+    {
+      "id": "fia-doc38",
+      "title": "Bortoleto FP3 阻挡 Hamilton 裁决",
+      "url": "https://www.fia.com/system/files/decision-document/2026_united_states_grand_prix_-_infringement_-_car_5_-_impeding_of_car_44.pdf",
+      "documentNumber": 38,
+      "documentDate": "2026-10-24",
+      "documentTime": "16:02",
+      "directoryPublished": "24.10.26 23:03 CET",
+      "dataPages": [
+        1
+      ]
+    },
+    {
+      "id": "fia-doc37",
+      "title": "Hadjar FP3 不规律驾驶裁决",
+      "url": "https://www.fia.com/system/files/decision-document/2026_united_states_grand_prix_-_infringement_-_car_6_-_driving_erratically.pdf",
+      "documentNumber": 37,
+      "documentDate": "2026-10-24",
+      "documentTime": "15:48",
+      "directoryPublished": "24.10.26 22:49 CET",
+      "dataPages": [
+        1
+      ]
+    },
+    {
+      "id": "f1-results",
+      "title": "F1 官方美国站正赛结果",
+      "url": "https://www.formula1.com/en/results/2026/races/1297/united-states/race-result"
+    },
+    {
+      "id": "f1-fastest-laps",
+      "title": "F1 官方美国站最快圈",
+      "url": "https://www.formula1.com/en/results/2026/races/1297/united-states/fastest-laps"
+    },
+    {
+      "id": "f1-pit-stops",
+      "title": "F1 官方美国站进站表（仅索引，未转录）",
+      "url": "https://www.formula1.com/en/results/2026/races/1297/united-states/pit-stop-summary"
+    },
+    {
+      "id": "f1-race-report",
+      "title": "F1 官方美国站赛报",
+      "publishedAt": "2026-10-25T21:54:00Z",
+      "url": "https://www.formula1.com/en/latest/article/antonelli-surges-to-dominant-victory-in-united-states-grand-prix-ahead-of-leclerc-and-verstappen.6kmBQv9FNTW7LzkDj8S34j"
+    },
+    {
+      "id": "f1-title-status",
+      "title": "F1 官方 Antonelli 美国站赛后采访及争冠形势",
+      "publishedAt": "2026-10-25T22:56:00Z",
+      "url": "https://www.formula1.com/en/latest/article/it-was-the-result-we-needed-antonelli-hoping-to-win-title-very-soon-after-perfect-us-gp.3pukItI57EWP9AtzrExMek"
+    }
+  ],
+  "entrants": {
+    "mercedes": "Mercedes-AMG PETRONAS F1 Team",
+    "ferrari": "Scuderia Ferrari HP",
+    "red-bull": "Oracle Red Bull Racing",
+    "mclaren": "McLaren Mastercard F1 Team",
+    "racing-bulls": "Visa Cash App Racing Bulls F1 Team",
+    "alpine": "BWT Alpine F1 Team",
+    "audi": "Audi Revolut F1 Team",
+    "haas": "TGR Haas F1 Team",
+    "aston-martin": "Aston Martin Aramco F1 Team",
+    "williams": "Atlassian Williams F1 Team",
+    "cadillac": "Cadillac Formula 1 Team"
+  },
+  "raceResults": [
+    {
+      "order": 1,
+      "position": 1,
+      "positionText": "1",
+      "driverId": "kimi-antonelli",
+      "driverName": "Kimi Antonelli",
+      "carNumber": 12,
+      "constructorId": "mercedes",
+      "entrant": "Mercedes-AMG PETRONAS F1 Team",
+      "laps": 56,
+      "elapsedTime": "1:35:16.650",
+      "gap": null,
+      "points": 25,
+      "fastestLap": "1:39.086",
+      "fastestLapOn": 55,
+      "status": "classified",
+      "retirementReason": null,
+      "sourceIds": [
+        "fia-doc57",
+        "f1-results"
+      ],
+      "fastestLapSourceIds": [
+        "fia-doc57"
+      ]
+    },
+    {
+      "order": 2,
+      "position": 2,
+      "positionText": "2",
+      "driverId": "charles-leclerc",
+      "driverName": "Charles Leclerc",
+      "carNumber": 16,
+      "constructorId": "ferrari",
+      "entrant": "Scuderia Ferrari HP",
+      "laps": 56,
+      "elapsedTime": "1:35:29.728",
+      "gap": "+13.078s",
+      "points": 18,
+      "fastestLap": "1:37.976",
+      "fastestLapOn": 42,
+      "status": "classified",
+      "retirementReason": null,
+      "sourceIds": [
+        "fia-doc57",
+        "f1-results"
+      ],
+      "fastestLapSourceIds": [
+        "fia-doc57"
+      ]
+    },
+    {
+      "order": 3,
+      "position": 3,
+      "positionText": "3",
+      "driverId": "max-verstappen",
+      "driverName": "Max Verstappen",
+      "carNumber": 3,
+      "constructorId": "red-bull",
+      "entrant": "Oracle Red Bull Racing",
+      "laps": 56,
+      "elapsedTime": "1:35:34.135",
+      "gap": "+17.485s",
+      "points": 15,
+      "fastestLap": "1:39.231",
+      "fastestLapOn": 54,
+      "status": "classified",
+      "retirementReason": null,
+      "sourceIds": [
+        "fia-doc57",
+        "f1-results"
+      ],
+      "fastestLapSourceIds": [
+        "fia-doc57"
+      ]
+    },
+    {
+      "order": 4,
+      "position": 4,
+      "positionText": "4",
+      "driverId": "lewis-hamilton",
+      "driverName": "Lewis Hamilton",
+      "carNumber": 44,
+      "constructorId": "ferrari",
+      "entrant": "Scuderia Ferrari HP",
+      "laps": 56,
+      "elapsedTime": "1:35:35.165",
+      "gap": "+18.515s",
+      "points": 12,
+      "fastestLap": "1:38.457",
+      "fastestLapOn": 48,
+      "status": "classified",
+      "retirementReason": null,
+      "sourceIds": [
+        "fia-doc57",
+        "f1-results"
+      ],
+      "fastestLapSourceIds": [
+        "fia-doc57"
+      ]
+    },
+    {
+      "order": 5,
+      "position": 5,
+      "positionText": "5",
+      "driverId": "lando-norris",
+      "driverName": "Lando Norris",
+      "carNumber": 1,
+      "constructorId": "mclaren",
+      "entrant": "McLaren Mastercard F1 Team",
+      "laps": 56,
+      "elapsedTime": "1:35:47.171",
+      "gap": "+30.521s",
+      "points": 10,
+      "fastestLap": "1:39.811",
+      "fastestLapOn": 43,
+      "status": "classified",
+      "retirementReason": null,
+      "sourceIds": [
+        "fia-doc57",
+        "f1-results"
+      ],
+      "fastestLapSourceIds": [
+        "fia-doc57"
+      ]
+    },
+    {
+      "order": 6,
+      "position": 6,
+      "positionText": "6",
+      "driverId": "isack-hadjar",
+      "driverName": "Isack Hadjar",
+      "carNumber": 6,
+      "constructorId": "red-bull",
+      "entrant": "Oracle Red Bull Racing",
+      "laps": 56,
+      "elapsedTime": "1:35:51.023",
+      "gap": "+34.373s",
+      "points": 8,
+      "fastestLap": "1:39.399",
+      "fastestLapOn": 44,
+      "status": "classified",
+      "retirementReason": null,
+      "sourceIds": [
+        "fia-doc57",
+        "f1-results"
+      ],
+      "fastestLapSourceIds": [
+        "fia-doc57"
+      ]
+    },
+    {
+      "order": 7,
+      "position": 7,
+      "positionText": "7",
+      "driverId": "oscar-piastri",
+      "driverName": "Oscar Piastri",
+      "carNumber": 81,
+      "constructorId": "mclaren",
+      "entrant": "McLaren Mastercard F1 Team",
+      "laps": 56,
+      "elapsedTime": "1:36:09.324",
+      "gap": "+52.674s",
+      "points": 6,
+      "fastestLap": "1:40.328",
+      "fastestLapOn": 19,
+      "status": "classified",
+      "retirementReason": null,
+      "sourceIds": [
+        "fia-doc57",
+        "f1-results"
+      ],
+      "fastestLapSourceIds": [
+        "fia-doc57"
+      ]
+    },
+    {
+      "order": 8,
+      "position": 8,
+      "positionText": "8",
+      "driverId": "george-russell",
+      "driverName": "George Russell",
+      "carNumber": 63,
+      "constructorId": "mercedes",
+      "entrant": "Mercedes-AMG PETRONAS F1 Team",
+      "laps": 56,
+      "elapsedTime": "1:36:10.953",
+      "gap": "+54.303s",
+      "points": 4,
+      "fastestLap": "1:39.928",
+      "fastestLapOn": 29,
+      "status": "classified",
+      "retirementReason": null,
+      "sourceIds": [
+        "fia-doc57",
+        "f1-results"
+      ],
+      "fastestLapSourceIds": [
+        "fia-doc57"
+      ]
+    },
+    {
+      "order": 9,
+      "position": 9,
+      "positionText": "9",
+      "driverId": "liam-lawson",
+      "driverName": "Liam Lawson",
+      "carNumber": 30,
+      "constructorId": "racing-bulls",
+      "entrant": "Visa Cash App Racing Bulls F1 Team",
+      "laps": 56,
+      "elapsedTime": "1:36:35.833",
+      "gap": "+79.183s",
+      "points": 2,
+      "fastestLap": "1:39.652",
+      "fastestLapOn": 56,
+      "status": "classified",
+      "retirementReason": null,
+      "sourceIds": [
+        "fia-doc57",
+        "f1-results"
+      ],
+      "fastestLapSourceIds": [
+        "fia-doc57"
+      ]
+    },
+    {
+      "order": 10,
+      "position": 10,
+      "positionText": "10",
+      "driverId": "pierre-gasly",
+      "driverName": "Pierre Gasly",
+      "carNumber": 10,
+      "constructorId": "alpine",
+      "entrant": "BWT Alpine F1 Team",
+      "laps": 56,
+      "elapsedTime": "1:36:44.166",
+      "gap": "+87.516s",
+      "points": 1,
+      "fastestLap": "1:40.193",
+      "fastestLapOn": 55,
+      "status": "classified",
+      "retirementReason": null,
+      "sourceIds": [
+        "fia-doc57",
+        "f1-results"
+      ],
+      "fastestLapSourceIds": [
+        "fia-doc57"
+      ]
+    },
+    {
+      "order": 11,
+      "position": 11,
+      "positionText": "11",
+      "driverId": "nico-hulkenberg",
+      "driverName": "Nico Hulkenberg",
+      "carNumber": 27,
+      "constructorId": "audi",
+      "entrant": "Audi Revolut F1 Team",
+      "laps": 56,
+      "elapsedTime": "1:36:51.595",
+      "gap": "+94.945s",
+      "points": 0,
+      "fastestLap": "1:40.323",
+      "fastestLapOn": 53,
+      "status": "classified",
+      "retirementReason": null,
+      "sourceIds": [
+        "fia-doc57",
+        "f1-results"
+      ],
+      "fastestLapSourceIds": [
+        "fia-doc57"
+      ]
+    },
+    {
+      "order": 12,
+      "position": 12,
+      "positionText": "12",
+      "driverId": "arvid-lindblad",
+      "driverName": "Arvid Lindblad",
+      "carNumber": 41,
+      "constructorId": "racing-bulls",
+      "entrant": "Visa Cash App Racing Bulls F1 Team",
+      "laps": 55,
+      "elapsedTime": "1:35:22.994",
+      "gap": "+1 lap",
+      "points": 0,
+      "fastestLap": "1:39.422",
+      "fastestLapOn": 43,
+      "status": "classified",
+      "retirementReason": null,
+      "sourceIds": [
+        "fia-doc57",
+        "f1-results"
+      ],
+      "fastestLapSourceIds": [
+        "fia-doc57"
+      ]
+    },
+    {
+      "order": 13,
+      "position": 13,
+      "positionText": "13",
+      "driverId": "gabriel-bortoleto",
+      "driverName": "Gabriel Bortoleto",
+      "carNumber": 5,
+      "constructorId": "audi",
+      "entrant": "Audi Revolut F1 Team",
+      "laps": 55,
+      "elapsedTime": "1:35:30.847",
+      "gap": "+1 lap",
+      "points": 0,
+      "fastestLap": "1:38.393",
+      "fastestLapOn": 53,
+      "status": "classified",
+      "retirementReason": null,
+      "sourceIds": [
+        "fia-doc57",
+        "f1-results"
+      ],
+      "fastestLapSourceIds": [
+        "fia-doc57"
+      ]
+    },
+    {
+      "order": 14,
+      "position": 14,
+      "positionText": "14",
+      "driverId": "esteban-ocon",
+      "driverName": "Esteban Ocon",
+      "carNumber": 31,
+      "constructorId": "haas",
+      "entrant": "TGR Haas F1 Team",
+      "laps": 55,
+      "elapsedTime": "1:35:37.692",
+      "gap": "+1 lap",
+      "points": 0,
+      "fastestLap": "1:41.418",
+      "fastestLapOn": 23,
+      "status": "classified",
+      "retirementReason": null,
+      "sourceIds": [
+        "fia-doc57",
+        "f1-results"
+      ],
+      "fastestLapSourceIds": [
+        "fia-doc57"
+      ]
+    },
+    {
+      "order": 15,
+      "position": 15,
+      "positionText": "15",
+      "driverId": "lance-stroll",
+      "driverName": "Lance Stroll",
+      "carNumber": 18,
+      "constructorId": "aston-martin",
+      "entrant": "Aston Martin Aramco F1 Team",
+      "laps": 55,
+      "elapsedTime": "1:36:06.068",
+      "gap": "+1 lap",
+      "points": 0,
+      "fastestLap": "1:40.189",
+      "fastestLapOn": 43,
+      "status": "classified",
+      "retirementReason": null,
+      "sourceIds": [
+        "fia-doc57",
+        "f1-results"
+      ],
+      "fastestLapSourceIds": [
+        "fia-doc57"
+      ]
+    },
+    {
+      "order": 16,
+      "position": 16,
+      "positionText": "16",
+      "driverId": "fernando-alonso",
+      "driverName": "Fernando Alonso",
+      "carNumber": 14,
+      "constructorId": "aston-martin",
+      "entrant": "Aston Martin Aramco F1 Team",
+      "laps": 55,
+      "elapsedTime": "1:36:17.318",
+      "gap": "+1 lap",
+      "points": 0,
+      "fastestLap": "1:39.841",
+      "fastestLapOn": 53,
+      "status": "classified",
+      "retirementReason": null,
+      "sourceIds": [
+        "fia-doc57",
+        "f1-results"
+      ],
+      "fastestLapSourceIds": [
+        "fia-doc57"
+      ]
+    },
+    {
+      "order": 17,
+      "position": 17,
+      "positionText": "17",
+      "driverId": "alexander-albon",
+      "driverName": "Alexander Albon",
+      "carNumber": 23,
+      "constructorId": "williams",
+      "entrant": "Atlassian Williams F1 Team",
+      "laps": 55,
+      "elapsedTime": "1:36:18.826",
+      "gap": "+1 lap",
+      "points": 0,
+      "fastestLap": "1:41.132",
+      "fastestLapOn": 33,
+      "status": "classified",
+      "retirementReason": null,
+      "sourceIds": [
+        "fia-doc57",
+        "f1-results"
+      ],
+      "fastestLapSourceIds": [
+        "fia-doc57"
+      ]
+    },
+    {
+      "order": 18,
+      "position": 18,
+      "positionText": "18",
+      "driverId": "carlos-sainz",
+      "driverName": "Carlos Sainz",
+      "carNumber": 55,
+      "constructorId": "williams",
+      "entrant": "Atlassian Williams F1 Team",
+      "laps": 55,
+      "elapsedTime": "1:36:19.485",
+      "gap": "+1 lap",
+      "points": 0,
+      "fastestLap": "1:40.353",
+      "fastestLapOn": 41,
+      "status": "classified",
+      "retirementReason": null,
+      "sourceIds": [
+        "fia-doc57",
+        "f1-results"
+      ],
+      "fastestLapSourceIds": [
+        "fia-doc57"
+      ]
+    },
+    {
+      "order": 19,
+      "position": 19,
+      "positionText": "19",
+      "driverId": "sergio-perez",
+      "driverName": "Sergio Perez",
+      "carNumber": 11,
+      "constructorId": "cadillac",
+      "entrant": "Cadillac Formula 1 Team",
+      "laps": 55,
+      "elapsedTime": "1:36:39.459",
+      "gap": "+1 lap",
+      "points": 0,
+      "fastestLap": "1:41.680",
+      "fastestLapOn": 55,
+      "status": "classified",
+      "retirementReason": null,
+      "sourceIds": [
+        "fia-doc57",
+        "f1-results"
+      ],
+      "fastestLapSourceIds": [
+        "fia-doc57"
+      ]
+    },
+    {
+      "order": 20,
+      "position": null,
+      "positionText": "NC",
+      "driverId": "valtteri-bottas",
+      "driverName": "Valtteri Bottas",
+      "carNumber": 77,
+      "constructorId": "cadillac",
+      "entrant": "Cadillac Formula 1 Team",
+      "laps": 48,
+      "elapsedTime": "1:23:44.928",
+      "gap": "DNF",
+      "points": 0,
+      "fastestLap": "1:42.012",
+      "fastestLapOn": 32,
+      "status": "not_classified",
+      "retirementReason": null,
+      "sourceIds": [
+        "fia-doc57",
+        "f1-results"
+      ],
+      "fastestLapSourceIds": [
+        "fia-doc57"
+      ]
+    },
+    {
+      "order": 21,
+      "position": null,
+      "positionText": "NC",
+      "driverId": "franco-colapinto",
+      "driverName": "Franco Colapinto",
+      "carNumber": 43,
+      "constructorId": "alpine",
+      "entrant": "BWT Alpine F1 Team",
+      "laps": 35,
+      "elapsedTime": "1:01:15.142",
+      "gap": "DNF",
+      "points": 0,
+      "fastestLap": "1:41.087",
+      "fastestLapOn": 33,
+      "status": "not_classified",
+      "retirementReason": null,
+      "sourceIds": [
+        "fia-doc57",
+        "f1-results"
+      ],
+      "fastestLapSourceIds": [
+        "fia-doc57"
+      ]
+    },
+    {
+      "order": 22,
+      "position": null,
+      "positionText": "NC",
+      "driverId": "oliver-bearman",
+      "driverName": "Oliver Bearman",
+      "carNumber": 87,
+      "constructorId": "haas",
+      "entrant": "TGR Haas F1 Team",
+      "laps": 24,
+      "elapsedTime": "42:43.096",
+      "gap": "DNF",
+      "points": 0,
+      "fastestLap": "1:42.107",
+      "fastestLapOn": 4,
+      "status": "not_classified",
+      "retirementReason": null,
+      "sourceIds": [
+        "fia-doc57",
+        "f1-results"
+      ],
+      "fastestLapSourceIds": [
+        "fia-doc57"
+      ]
+    }
+  ],
+  "qualifying": [
+    {
+      "position": 1,
+      "driverId": "kimi-antonelli",
+      "q1": "1:35.390",
+      "q2": "1:34.278",
+      "q3": "1:34.035",
+      "q3NoTime": false,
+      "sourceIds": [
+        "fia-doc43"
+      ]
+    },
+    {
+      "position": 2,
+      "driverId": "max-verstappen",
+      "q1": "1:35.215",
+      "q2": "1:34.471",
+      "q3": "1:34.214",
+      "q3NoTime": false,
+      "sourceIds": [
+        "fia-doc43"
+      ]
+    },
+    {
+      "position": 3,
+      "driverId": "isack-hadjar",
+      "q1": "1:35.286",
+      "q2": "1:34.887",
+      "q3": "1:34.250",
+      "q3NoTime": false,
+      "sourceIds": [
+        "fia-doc43"
+      ]
+    },
+    {
+      "position": 4,
+      "driverId": "charles-leclerc",
+      "q1": "1:35.200",
+      "q2": "1:34.198",
+      "q3": "1:34.267",
+      "q3NoTime": false,
+      "sourceIds": [
+        "fia-doc43"
+      ]
+    },
+    {
+      "position": 5,
+      "driverId": "lewis-hamilton",
+      "q1": "1:35.355",
+      "q2": "1:34.833",
+      "q3": "1:34.311",
+      "q3NoTime": false,
+      "sourceIds": [
+        "fia-doc43"
+      ]
+    },
+    {
+      "position": 6,
+      "driverId": "george-russell",
+      "q1": "1:35.730",
+      "q2": "1:34.305",
+      "q3": "1:34.476",
+      "q3NoTime": false,
+      "sourceIds": [
+        "fia-doc43"
+      ]
+    },
+    {
+      "position": 7,
+      "driverId": "oscar-piastri",
+      "q1": "1:35.842",
+      "q2": "1:34.818",
+      "q3": "1:34.803",
+      "q3NoTime": false,
+      "sourceIds": [
+        "fia-doc43"
+      ]
+    },
+    {
+      "position": 8,
+      "driverId": "lando-norris",
+      "q1": "1:35.029",
+      "q2": "1:34.539",
+      "q3": "1:35.049",
+      "q3NoTime": false,
+      "sourceIds": [
+        "fia-doc43"
+      ]
+    },
+    {
+      "position": 9,
+      "driverId": "arvid-lindblad",
+      "q1": "1:35.755",
+      "q2": "1:34.950",
+      "q3": "1:36.049",
+      "q3NoTime": false,
+      "sourceIds": [
+        "fia-doc43"
+      ]
+    },
+    {
+      "position": 10,
+      "driverId": "liam-lawson",
+      "q1": "1:35.662",
+      "q2": "1:35.058",
+      "q3": null,
+      "q3NoTime": true,
+      "sourceIds": [
+        "fia-doc43"
+      ]
+    },
+    {
+      "position": 11,
+      "driverId": "pierre-gasly",
+      "q1": "1:35.969",
+      "q2": "1:35.080",
+      "q3": null,
+      "q3NoTime": false,
+      "sourceIds": [
+        "fia-doc43"
+      ]
+    },
+    {
+      "position": 12,
+      "driverId": "nico-hulkenberg",
+      "q1": "1:35.704",
+      "q2": "1:35.158",
+      "q3": null,
+      "q3NoTime": false,
+      "sourceIds": [
+        "fia-doc43"
+      ]
+    },
+    {
+      "position": 13,
+      "driverId": "gabriel-bortoleto",
+      "q1": "1:35.632",
+      "q2": "1:35.691",
+      "q3": null,
+      "q3NoTime": false,
+      "sourceIds": [
+        "fia-doc43"
+      ]
+    },
+    {
+      "position": 14,
+      "driverId": "franco-colapinto",
+      "q1": "1:35.898",
+      "q2": "1:35.722",
+      "q3": null,
+      "q3NoTime": false,
+      "sourceIds": [
+        "fia-doc43"
+      ]
+    },
+    {
+      "position": 15,
+      "driverId": "fernando-alonso",
+      "q1": "1:36.240",
+      "q2": "1:35.818",
+      "q3": null,
+      "q3NoTime": false,
+      "sourceIds": [
+        "fia-doc43"
+      ]
+    },
+    {
+      "position": 16,
+      "driverId": "oliver-bearman",
+      "q1": "1:36.175",
+      "q2": "1:36.031",
+      "q3": null,
+      "q3NoTime": false,
+      "sourceIds": [
+        "fia-doc43"
+      ]
+    },
+    {
+      "position": 17,
+      "driverId": "esteban-ocon",
+      "q1": "1:36.531",
+      "q2": null,
+      "q3": null,
+      "q3NoTime": false,
+      "sourceIds": [
+        "fia-doc43"
+      ]
+    },
+    {
+      "position": 18,
+      "driverId": "lance-stroll",
+      "q1": "1:36.677",
+      "q2": null,
+      "q3": null,
+      "q3NoTime": false,
+      "sourceIds": [
+        "fia-doc43"
+      ]
+    },
+    {
+      "position": 19,
+      "driverId": "carlos-sainz",
+      "q1": "1:36.770",
+      "q2": null,
+      "q3": null,
+      "q3NoTime": false,
+      "sourceIds": [
+        "fia-doc43"
+      ]
+    },
+    {
+      "position": 20,
+      "driverId": "alexander-albon",
+      "q1": "1:36.967",
+      "q2": null,
+      "q3": null,
+      "q3NoTime": false,
+      "sourceIds": [
+        "fia-doc43"
+      ]
+    },
+    {
+      "position": 21,
+      "driverId": "sergio-perez",
+      "q1": "1:37.433",
+      "q2": null,
+      "q3": null,
+      "q3NoTime": false,
+      "sourceIds": [
+        "fia-doc43"
+      ]
+    },
+    {
+      "position": 22,
+      "driverId": "valtteri-bottas",
+      "q1": "1:37.523",
+      "q2": null,
+      "q3": null,
+      "q3NoTime": false,
+      "sourceIds": [
+        "fia-doc43"
+      ]
+    }
+  ],
+  "startingGrid": [
+    {
+      "driverId": "kimi-antonelli",
+      "position": 1,
+      "startType": "grid",
+      "sourceIds": [
+        "fia-doc50"
+      ]
+    },
+    {
+      "driverId": "max-verstappen",
+      "position": 2,
+      "startType": "grid",
+      "sourceIds": [
+        "fia-doc50"
+      ]
+    },
+    {
+      "driverId": "isack-hadjar",
+      "position": 3,
+      "startType": "grid",
+      "sourceIds": [
+        "fia-doc50"
+      ]
+    },
+    {
+      "driverId": "charles-leclerc",
+      "position": 4,
+      "startType": "grid",
+      "sourceIds": [
+        "fia-doc50"
+      ]
+    },
+    {
+      "driverId": "lewis-hamilton",
+      "position": 5,
+      "startType": "grid",
+      "sourceIds": [
+        "fia-doc50"
+      ]
+    },
+    {
+      "driverId": "george-russell",
+      "position": 6,
+      "startType": "grid",
+      "sourceIds": [
+        "fia-doc50"
+      ]
+    },
+    {
+      "driverId": "oscar-piastri",
+      "position": 7,
+      "startType": "grid",
+      "sourceIds": [
+        "fia-doc50"
+      ]
+    },
+    {
+      "driverId": "lando-norris",
+      "position": 8,
+      "startType": "grid",
+      "sourceIds": [
+        "fia-doc50"
+      ]
+    },
+    {
+      "driverId": "liam-lawson",
+      "position": 9,
+      "startType": "grid",
+      "sourceIds": [
+        "fia-doc50"
+      ]
+    },
+    {
+      "driverId": "pierre-gasly",
+      "position": 10,
+      "startType": "grid",
+      "sourceIds": [
+        "fia-doc50"
+      ]
+    },
+    {
+      "driverId": "nico-hulkenberg",
+      "position": 11,
+      "startType": "grid",
+      "sourceIds": [
+        "fia-doc50"
+      ]
+    },
+    {
+      "driverId": "fernando-alonso",
+      "position": 12,
+      "startType": "grid",
+      "sourceIds": [
+        "fia-doc50"
+      ]
+    },
+    {
+      "driverId": "oliver-bearman",
+      "position": 13,
+      "startType": "grid",
+      "sourceIds": [
+        "fia-doc50"
+      ]
+    },
+    {
+      "driverId": "arvid-lindblad",
+      "position": 14,
+      "startType": "grid",
+      "sourceIds": [
+        "fia-doc50"
+      ]
+    },
+    {
+      "driverId": "esteban-ocon",
+      "position": 15,
+      "startType": "grid",
+      "sourceIds": [
+        "fia-doc50"
+      ]
+    },
+    {
+      "driverId": "carlos-sainz",
+      "position": 16,
+      "startType": "grid",
+      "sourceIds": [
+        "fia-doc50"
+      ]
+    },
+    {
+      "driverId": "alexander-albon",
+      "position": 17,
+      "startType": "grid",
+      "sourceIds": [
+        "fia-doc50"
+      ]
+    },
+    {
+      "driverId": "sergio-perez",
+      "position": 18,
+      "startType": "grid",
+      "sourceIds": [
+        "fia-doc50"
+      ]
+    },
+    {
+      "driverId": "valtteri-bottas",
+      "position": 19,
+      "startType": "grid",
+      "sourceIds": [
+        "fia-doc50"
+      ]
+    },
+    {
+      "driverId": "franco-colapinto",
+      "position": 20,
+      "startType": "grid",
+      "sourceIds": [
+        "fia-doc50"
+      ]
+    },
+    {
+      "driverId": "gabriel-bortoleto",
+      "position": 21,
+      "startType": "grid",
+      "sourceIds": [
+        "fia-doc50"
+      ]
+    },
+    {
+      "driverId": "lance-stroll",
+      "position": null,
+      "startType": "pit_lane",
+      "sourceIds": [
+        "fia-doc50",
+        "fia-doc48"
+      ]
+    }
+  ],
+  "pole": {
+    "driverId": "kimi-antonelli",
+    "time": "1:34.035",
+    "averageSpeedKmh": 211.057,
+    "sourceIds": [
+      "fia-doc43",
+      "fia-doc50"
+    ]
+  },
+  "fastestLap": {
+    "driverId": "charles-leclerc",
+    "time": "1:37.976",
+    "lap": 42,
+    "averageSpeedKmh": 202.567,
+    "pointsAwarded": 0,
+    "sourceIds": [
+      "fia-doc57",
+      "f1-fastest-laps"
+    ],
+    "note": "FIA 最终分类中 Leclerc 为18分；最快圈未增加积分。"
+  },
+  "driverStandings": [
+    {
+      "position": 1,
+      "driverId": "kimi-antonelli",
+      "points": 365,
+      "sourceIds": [
+        "fia-doc58"
+      ],
+      "page": 2
+    },
+    {
+      "position": 2,
+      "driverId": "george-russell",
+      "points": 242,
+      "sourceIds": [
+        "fia-doc58"
+      ],
+      "page": 2
+    },
+    {
+      "position": 3,
+      "driverId": "lewis-hamilton",
+      "points": 241,
+      "sourceIds": [
+        "fia-doc58"
+      ],
+      "page": 2
+    },
+    {
+      "position": 4,
+      "driverId": "max-verstappen",
+      "points": 236,
+      "sourceIds": [
+        "fia-doc58"
+      ],
+      "page": 2
+    },
+    {
+      "position": 5,
+      "driverId": "charles-leclerc",
+      "points": 233,
+      "sourceIds": [
+        "fia-doc58"
+      ],
+      "page": 2
+    },
+    {
+      "position": 6,
+      "driverId": "lando-norris",
+      "points": 211,
+      "sourceIds": [
+        "fia-doc58"
+      ],
+      "page": 2
+    },
+    {
+      "position": 7,
+      "driverId": "oscar-piastri",
+      "points": 144,
+      "sourceIds": [
+        "fia-doc58"
+      ],
+      "page": 2
+    },
+    {
+      "position": 8,
+      "driverId": "isack-hadjar",
+      "points": 105,
+      "sourceIds": [
+        "fia-doc58"
+      ],
+      "page": 2
+    },
+    {
+      "position": 9,
+      "driverId": "liam-lawson",
+      "points": 77,
+      "sourceIds": [
+        "fia-doc58"
+      ],
+      "page": 2
+    },
+    {
+      "position": 10,
+      "driverId": "pierre-gasly",
+      "points": 42,
+      "sourceIds": [
+        "fia-doc58"
+      ],
+      "page": 2
+    },
+    {
+      "position": 11,
+      "driverId": "arvid-lindblad",
+      "points": 38,
+      "sourceIds": [
+        "fia-doc58"
+      ],
+      "page": 2
+    },
+    {
+      "position": 12,
+      "driverId": "franco-colapinto",
+      "points": 27,
+      "sourceIds": [
+        "fia-doc58"
+      ],
+      "page": 2
+    },
+    {
+      "position": 13,
+      "driverId": "oliver-bearman",
+      "points": 23,
+      "sourceIds": [
+        "fia-doc58"
+      ],
+      "page": 2
+    },
+    {
+      "position": 14,
+      "driverId": "nico-hulkenberg",
+      "points": 13,
+      "sourceIds": [
+        "fia-doc58"
+      ],
+      "page": 3
+    },
+    {
+      "position": 15,
+      "driverId": "gabriel-bortoleto",
+      "points": 10,
+      "sourceIds": [
+        "fia-doc58"
+      ],
+      "page": 3
+    },
+    {
+      "position": 16,
+      "driverId": "esteban-ocon",
+      "points": 7,
+      "sourceIds": [
+        "fia-doc58"
+      ],
+      "page": 3
+    },
+    {
+      "position": 17,
+      "driverId": "fernando-alonso",
+      "points": 7,
+      "sourceIds": [
+        "fia-doc58"
+      ],
+      "page": 3
+    },
+    {
+      "position": 18,
+      "driverId": "carlos-sainz",
+      "points": 7,
+      "sourceIds": [
+        "fia-doc58"
+      ],
+      "page": 3
+    },
+    {
+      "position": 19,
+      "driverId": "alexander-albon",
+      "points": 5,
+      "sourceIds": [
+        "fia-doc58"
+      ],
+      "page": 3
+    },
+    {
+      "position": 20,
+      "driverId": "yuki-tsunoda",
+      "points": 1,
+      "sourceIds": [
+        "fia-doc58"
+      ],
+      "page": 3
+    },
+    {
+      "position": 21,
+      "driverId": "lance-stroll",
+      "points": 0,
+      "sourceIds": [
+        "fia-doc58"
+      ],
+      "page": 3
+    },
+    {
+      "position": 22,
+      "driverId": "valtteri-bottas",
+      "points": 0,
+      "sourceIds": [
+        "fia-doc58"
+      ],
+      "page": 3
+    },
+    {
+      "position": 23,
+      "driverId": "sergio-perez",
+      "points": 0,
+      "sourceIds": [
+        "fia-doc58"
+      ],
+      "page": 3
+    }
+  ],
+  "constructorStandings": [
+    {
+      "position": 1,
+      "constructorId": "mercedes",
+      "entrant": "Mercedes-AMG PETRONAS F1 Team",
+      "points": 607,
+      "sourceIds": [
+        "fia-doc58"
+      ],
+      "page": 4
+    },
+    {
+      "position": 2,
+      "constructorId": "ferrari",
+      "entrant": "Scuderia Ferrari HP",
+      "points": 474,
+      "sourceIds": [
+        "fia-doc58"
+      ],
+      "page": 4
+    },
+    {
+      "position": 3,
+      "constructorId": "red-bull",
+      "entrant": "Oracle Red Bull Racing",
+      "points": 355,
+      "sourceIds": [
+        "fia-doc58"
+      ],
+      "page": 4
+    },
+    {
+      "position": 4,
+      "constructorId": "mclaren",
+      "entrant": "McLaren Mastercard F1 Team",
+      "points": 355,
+      "sourceIds": [
+        "fia-doc58"
+      ],
+      "page": 4
+    },
+    {
+      "position": 5,
+      "constructorId": "racing-bulls",
+      "entrant": "Visa Cash App Racing Bulls F1 Team",
+      "points": 102,
+      "sourceIds": [
+        "fia-doc58"
+      ],
+      "page": 4
+    },
+    {
+      "position": 6,
+      "constructorId": "alpine",
+      "entrant": "BWT Alpine F1 Team",
+      "points": 69,
+      "sourceIds": [
+        "fia-doc58"
+      ],
+      "page": 4
+    },
+    {
+      "position": 7,
+      "constructorId": "haas",
+      "entrant": "TGR Haas F1 Team",
+      "points": 30,
+      "sourceIds": [
+        "fia-doc58"
+      ],
+      "page": 4
+    },
+    {
+      "position": 8,
+      "constructorId": "audi",
+      "entrant": "Audi Revolut F1 Team",
+      "points": 23,
+      "sourceIds": [
+        "fia-doc58"
+      ],
+      "page": 4
+    },
+    {
+      "position": 9,
+      "constructorId": "williams",
+      "entrant": "Atlassian Williams F1 Team",
+      "points": 12,
+      "sourceIds": [
+        "fia-doc58"
+      ],
+      "page": 4
+    },
+    {
+      "position": 10,
+      "constructorId": "aston-martin",
+      "entrant": "Aston Martin Aramco F1 Team",
+      "points": 7,
+      "sourceIds": [
+        "fia-doc58"
+      ],
+      "page": 5
+    },
+    {
+      "position": 11,
+      "constructorId": "cadillac",
+      "entrant": "Cadillac Formula 1 Team",
+      "points": 0,
+      "sourceIds": [
+        "fia-doc58"
+      ],
+      "page": 5
+    }
+  ],
+  "championshipStatus": {
+    "asOfEvent": "2026 United States Grand Prix",
+    "wdc": {
+      "officiallyConfirmed": false,
+      "championDriverId": null,
+      "leaderDriverId": "kimi-antonelli",
+      "leaderPoints": 365,
+      "lead": 123,
+      "status": "尚未锁定",
+      "sourceIds": [
+        "f1-race-report",
+        "f1-title-status",
+        "fia-doc58"
+      ],
+      "note": "F1 官方赛报明确美国站未锁定 WDC；赛后采访文章仍讨论在下一站墨西哥城加冕的条件。"
+    },
+    "wcc": {
+      "officiallyConfirmed": false,
+      "championConstructorId": null,
+      "leaderConstructorId": "mercedes",
+      "leaderPoints": 607,
+      "lead": 133,
+      "status": "尚未锁定",
+      "sourceIds": [
+        "fia-doc58"
+      ],
+      "verification": "基于已发布积分与剩余赛程的数学判断，未找到本次赛后官方宣布 WCC 冠军的公告。",
+      "reason": "积分表还有五场正赛待赛；即不计冲刺赛，单队五场可得215分，大于当前133分差距。"
+    }
+  },
+  "qualifications": [
+    {
+      "id": "ongoing-technical-checks",
+      "scope": "race_final_classification",
+      "sourceIds": [
+        "fia-doc57"
+      ],
+      "page": 2,
+      "note": "最终分类仍附例行技术检查持续进行的限定。"
+    },
+    {
+      "id": "audi-italy-appeal-intention",
+      "scope": "both_championship_standings",
+      "sourceIds": [
+        "fia-doc58"
+      ],
+      "pages": [
+        3,
+        5
+      ],
+      "note": "积分表附 Audi Revolut F1 Team 就意大利大奖赛赛会干事第69号文件提交上诉意向通知的限定。这里只记录该通知，不把上诉结果推断为已经裁决。"
+    }
+  ],
+  "penaltiesAndDecisions": [
+    {
+      "driverId": "george-russell",
+      "session": "race",
+      "decision": "time_penalty",
+      "seconds": 5,
+      "incidentTime": "15:04",
+      "rule": "ISC Appendix L, Chapter IV, Article 2(c)",
+      "description": "防守 Piastri 时在第12弯离开赛道并获得持续优势；首圈情形获减轻处罚。",
+      "sourceIds": [
+        "fia-doc53"
+      ],
+      "applicationNote": "采用最终分类，不再在公布用时上重复追加罚时。"
+    },
+    {
+      "driverId": "oliver-bearman",
+      "session": "race",
+      "decision": "time_penalty",
+      "seconds": 10,
+      "incidentTime": "15:06",
+      "description": "与 Gasly 的碰撞被判由 Bearman 负主要责任。",
+      "sourceIds": [
+        "fia-doc52"
+      ],
+      "corner": null,
+      "cornerMissingReason": "source_conflict",
+      "applicationNote": "原文件 Fact 与 Reason 的弯号不一致，见 sourceConflicts；最终分类为 NC。"
+    },
+    {
+      "driverId": "gabriel-bortoleto",
+      "session": "race",
+      "decision": "no_further_action",
+      "incidentTime": "15:06",
+      "description": "第11弯与 Colapinto 争位时离开赛道；证据不足以确认弯心前轴先后，不再采取行动。",
+      "sourceIds": [
+        "fia-doc51"
+      ]
+    },
+    {
+      "driverId": "lance-stroll",
+      "session": "qualifying",
+      "decision": "pit_lane_start",
+      "description": "封闭停车区更改设定和动力单元、且在许可时间外作业，要求维修区起步。",
+      "sourceIds": [
+        "fia-doc48",
+        "fia-doc50"
+      ]
+    },
+    {
+      "driverId": "franco-colapinto",
+      "decision": "grid_penalty",
+      "places": 10,
+      "description": "额外动力单元部件，发车格文件引用第14号裁决。",
+      "sourceIds": [
+        "fia-doc50"
+      ],
+      "referencedDecisionNumbers": [
+        14
+      ]
+    },
+    {
+      "driverId": "gabriel-bortoleto",
+      "decision": "grid_penalty",
+      "places": 80,
+      "description": "额外动力单元部件，发车格文件引用第15及35号裁决。",
+      "sourceIds": [
+        "fia-doc50"
+      ],
+      "referencedDecisionNumbers": [
+        15,
+        35
+      ]
+    },
+    {
+      "driverId": "arvid-lindblad",
+      "decision": "grid_penalty",
+      "places": 5,
+      "description": "额外动力单元部件，发车格文件引用第19号裁决。",
+      "sourceIds": [
+        "fia-doc50"
+      ],
+      "referencedDecisionNumbers": [
+        19
+      ]
+    },
+    {
+      "driverId": "gabriel-bortoleto",
+      "session": "practice_3",
+      "decision": "warning",
+      "incidentTime": "13:22",
+      "rule": "FIA F1 Regulations B4.1.1",
+      "description": "第12弯阻挡 Hamilton；仅警告，没有额外发车罚退。",
+      "sourceIds": [
+        "fia-doc38"
+      ]
+    },
+    {
+      "driverId": "isack-hadjar",
+      "session": "practice_3",
+      "decision": "formal_warning",
+      "incidentTime": "13:29",
+      "rule": "FIA F1 Regulations B1.8.5",
+      "description": "与 Albon 相关事件后不规律驾驶，被正式警告。",
+      "sourceIds": [
+        "fia-doc37"
+      ]
+    }
+  ],
+  "sourceConflicts": [
+    {
+      "field": "fastestLapOn",
+      "status": "记录来源差异，未确认原因",
+      "preferredSourceId": "fia-doc57",
+      "comparisonSourceId": "f1-fastest-laps",
+      "note": "部分未完成冠军全部圈数的车手，F1 网页显示圈序比 FIA 最终分类 ON 列多1。时间值一致；不擅自推断两来源的计圈定义。整体最快圈 Leclerc 第42圈没有差异。",
+      "values": [
+        {
+          "driverId": "gabriel-bortoleto",
+          "fia": 53,
+          "f1Website": 54
+        },
+        {
+          "driverId": "arvid-lindblad",
+          "fia": 43,
+          "f1Website": 44
+        },
+        {
+          "driverId": "fernando-alonso",
+          "fia": 53,
+          "f1Website": 54
+        },
+        {
+          "driverId": "lance-stroll",
+          "fia": 43,
+          "f1Website": 44
+        },
+        {
+          "driverId": "carlos-sainz",
+          "fia": 41,
+          "f1Website": 42
+        },
+        {
+          "driverId": "franco-colapinto",
+          "fia": 33,
+          "f1Website": 34
+        },
+        {
+          "driverId": "alexander-albon",
+          "fia": 33,
+          "f1Website": 34
+        },
+        {
+          "driverId": "sergio-perez",
+          "fia": 55,
+          "f1Website": 56
+        },
+        {
+          "driverId": "valtteri-bottas",
+          "fia": 32,
+          "f1Website": 33
+        }
+      ]
+    },
+    {
+      "field": "bearmanCollisionCorner",
+      "sourceIds": [
+        "fia-doc52"
+      ],
+      "page": 1,
+      "status": "同一文档内部差异",
+      "factField": "Turn 13",
+      "reasonField": "Turn 11",
+      "handling": "暂不确定填入具体弯号，保留10秒罚时裁决。"
+    }
+  ],
+  "validation": {
+    "raceDriverCount": 22,
+    "classifiedCount": 19,
+    "notClassifiedCount": 3,
+    "qualifyingCount": 22,
+    "gridCount": 21,
+    "pitLaneCount": 1,
+    "driverStandingCount": 23,
+    "constructorStandingCount": 11,
+    "racePointsTotal": 101,
+    "raceResultsCrossCheck": "22人顺序、圈数、积分以及F1公布的差距字段与FIA最终分类一致。",
+    "pdfReview": "四份主要 FIA PDF 已缓存并计算SHA256；已读取全部文字，另对正赛成绩页、车手积分首页、车队积分首页进行本地图像复核。",
+    "noSprintResultInvented": true,
+    "remainingLimitations": [
+      "具体退赛机械原因未由最终成绩表提供，未填造。",
+      "本次只核验美国站后的官方积分快照，不自动修订此前各站争议或申诉。",
+      "进站来源已定位，但未在此研究任务中转录逐次记录。"
+    ]
+  }
+}

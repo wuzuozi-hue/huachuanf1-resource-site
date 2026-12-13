@@ -1,0 +1,15 @@
+{
+  "url": "/media/brand/f1-official.svg",
+  "sourceUrl": "https://www.formula1.com/en/racing/2026",
+  "assetSourceUrl": "https://media.formula1.com/image/upload/v1677237319/etc/designs/fom-website/images/f1_logo.svg",
+  "creator": "Formula 1 / Formula One Licensing B.V.",
+  "licenseName": "Copyright and trademark reserved",
+  "displayAllowed": true,
+  "displayPolicy": "editorial-brand-identification",
+  "caption": "F1官方来源的真实标志；作为非商业独立历史资料网站的品牌识别，不表示官方运营或合作。",
+  "accessed": "2026-10-19",
+  "favicon": {
+    "url": "/media/brand/f1-favicon.svg",
+    "assetSourceUrl": "https://www.formula1.com/assets/racing/_next/static/media/f1-logo.43a01c6b.svg"
+  }
+}
