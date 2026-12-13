@@ -1,0 +1,9 @@
+Grand Prix Atlas | F1DB v2026.23.0 | cutoff 2026-12-06
+Source: https://github.com/f1db/f1db/releases/tag/v2026.23.0
+License: CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Attribution: F1DB by Marcel Overdijk and contributors; circuit SVG assets by Jules Roy. Adapted by Grand Prix Atlas.
+Status: F1DB 导入；未经逐条人工及官方档案全面复核
+Points retain period scoring systems; standings and raw earned points are different concepts.
+Pit-stop duration definition is unverified, never label it pure tyre-change time.
+Non-championship/prehistory coverage is a separate research register.
+Raw archive SHA256: 4507ecb6ccdaba59a65432bcf2645bee9473a5d7ee04e70295c420a57a353780
